@@ -3,7 +3,7 @@
  "name": "Ligue 1",
  "country": "France",
  "season": 2026,
- "updated": "2026-11-28T20:38:29.574635+00:00",
+ "updated": "2026-11-28T21:08:37.430828+00:00",
  "matches_used": 715,
  "fixtures": [
   {
@@ -5082,11 +5082,11 @@
     },
     "away": {
      "fh": 47.52778337623154,
-     "sh": 57.25850680512734,
+     "sh": 57.25850680512733,
      "any": 77.57259110255316
     },
     "match_fh": 67.03286701263056,
-    "match_sh": 78.84743668492061
+    "match_sh": 78.8474366849206
    },
    "players": {
     "home": {
@@ -6336,8 +6336,8 @@
    "goals": {
     "home": {
      "fh": 41.9432961240776,
-     "sh": 57.25850680512734,
-     "any": 75.18569786370526
+     "sh": 57.25850680512733,
+     "any": 75.18569786370524
     },
     "away": {
      "fh": 48.7651386552274,
@@ -6345,7 +6345,7 @@
      "any": 80.55344009102765
     },
     "match_fh": 70.25472826782594,
-    "match_sh": 83.77715902420748
+    "match_sh": 83.77715902420746
    },
    "players": {
     "home": {
@@ -8849,12 +8849,12 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 3.5,
+     "goals_lost_pct": 5.1,
      "defence_hit_pct": 0.0,
      "key_out": []
     },
     "away": {
-     "goals_lost_pct": 15.0,
+     "goals_lost_pct": 21.5,
      "defence_hit_pct": 0.0,
      "key_out": [
       "E. Diop",
@@ -8863,13 +8863,13 @@
      ]
     }
    },
-   "home_pct": 50.7,
-   "draw_pct": 27.1,
-   "away_pct": 22.2,
-   "xg_home": 1.58,
-   "xg_away": 0.97,
-   "over25": 46.9,
-   "btts": 50.3,
+   "home_pct": 51.9,
+   "draw_pct": 27.4,
+   "away_pct": 20.7,
+   "xg_home": 1.56,
+   "xg_away": 0.9,
+   "over25": 44.4,
+   "btts": 47.7,
    "cards5": 37.0,
    "cards": {
     "exp": 3.99,
@@ -9793,27 +9793,27 @@
     "away": {
      "scorers": [
       {
-       "id": 386276,
-       "name": "Paris Josua  Brunner",
-       "p": 19.4,
-       "gl": 4,
-       "as": 0,
-       "ap": 9,
+       "id": 161622,
+       "name": "M. Abline",
+       "p": 9.7,
+       "gl": 1,
+       "as": 1,
+       "ap": 10,
        "price": {
-        "odd": 3.0,
+        "odd": 3.1,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.0
+         "Bet365": 3.1
         }
        }
       },
       {
-       "id": 374361,
-       "name": "E. Diop",
-       "p": 10.7,
-       "gl": 3,
-       "as": 1,
-       "ap": 6,
+       "id": 462278,
+       "name": "M. Detourbet",
+       "p": 4.7,
+       "gl": 0,
+       "as": 0,
+       "ap": 9,
        "price": {
         "odd": 6.0,
         "bookie": "Bet365",
@@ -9850,22 +9850,6 @@
      },
      "cap": [
       {
-       "id": 386276,
-       "name": "Paris Josua  Brunner",
-       "pos": "Attacker",
-       "g": 19.4,
-       "a": 2.6,
-       "inv": 21.5
-      },
-      {
-       "id": 374361,
-       "name": "E. Diop",
-       "pos": "Midfielder",
-       "g": 10.7,
-       "a": 6.8,
-       "inv": 16.7
-      },
-      {
        "id": 161622,
        "name": "M. Abline",
        "pos": "Attacker",
@@ -9880,6 +9864,22 @@
        "g": 2.6,
        "a": 9.1,
        "inv": 11.5
+      },
+      {
+       "id": 231,
+       "name": "J. Teze",
+       "pos": "Defender",
+       "g": 0.7,
+       "a": 9.9,
+       "inv": 10.6
+      },
+      {
+       "id": 175,
+       "name": "E. Dier",
+       "pos": "Defender",
+       "g": 4.0,
+       "a": 6.0,
+       "inv": 9.8
       }
      ]
     }
@@ -9887,10 +9887,22 @@
    "injuries": {
     "home": [
      {
+      "id": 162189,
+      "name": "M. Bidstrup",
+      "type": "Missing Fixture",
+      "reason": "Foot Injury"
+     },
+     {
       "id": 392671,
       "name": "L. Diarra",
       "type": "Missing Fixture",
       "reason": "Injury"
+     },
+     {
+      "id": 68,
+      "name": "C. Mata",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
      },
      {
       "id": 162590,
@@ -9909,20 +9921,26 @@
       "name": "P. Sulc",
       "type": "Missing Fixture",
       "reason": "Knee Injury"
-     },
-     {
-      "id": 68,
-      "name": "C. Mata",
-      "type": "Questionable",
-      "reason": "Muscle Injury"
      }
     ],
     "away": [
+     {
+      "id": 386276,
+      "name": "P. Brunner",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
      {
       "id": 419035,
       "name": "M. Coulibaly",
       "type": "Missing Fixture",
       "reason": "Suspended"
+     },
+     {
+      "id": 374361,
+      "name": "E. Diop",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
      },
      {
       "id": 135775,
@@ -9946,24 +9964,12 @@
       "id": 7313,
       "name": "P. Kohn",
       "type": "Missing Fixture",
-      "reason": "Inactive"
-     },
-     {
-      "id": 386276,
-      "name": "P. Brunner",
-      "type": "Questionable",
-      "reason": "Injury"
-     },
-     {
-      "id": 374361,
-      "name": "E. Diop",
-      "type": "Questionable",
-      "reason": "Injury"
+      "reason": "Muscle Injury"
      },
      {
       "id": 47480,
       "name": "M. Salisu",
-      "type": "Questionable",
+      "type": "Missing Fixture",
       "reason": "Knee Injury"
      }
     ]
