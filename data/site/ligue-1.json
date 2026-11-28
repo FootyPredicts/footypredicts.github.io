@@ -3,7 +3,7 @@
  "name": "Ligue 1",
  "country": "France",
  "season": 2026,
- "updated": "2026-11-28T20:08:29.819785+00:00",
+ "updated": "2026-11-28T20:38:29.574635+00:00",
  "matches_used": 715,
  "fixtures": [
   {
@@ -7131,25 +7131,28 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.7,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 0.8,
+     "defence_hit_pct": 2.0,
+     "key_out": [
+      "R. Nicolaisen"
+     ]
     },
     "away": {
-     "goals_lost_pct": 5.5,
-     "defence_hit_pct": 4.0,
+     "goals_lost_pct": 4.8,
+     "defence_hit_pct": 7.5,
      "key_out": [
+      "B. Samba",
       "C. Cresswell"
      ]
     }
    },
-   "home_pct": 47.1,
-   "draw_pct": 23.9,
-   "away_pct": 29.1,
-   "xg_home": 1.89,
-   "xg_away": 1.46,
-   "over25": 65.0,
-   "btts": 65.9,
+   "home_pct": 47.6,
+   "draw_pct": 23.4,
+   "away_pct": 29.0,
+   "xg_home": 1.95,
+   "xg_away": 1.5,
+   "over25": 67.0,
+   "btts": 67.3,
    "cards5": 38.7,
    "cards": {
     "exp": 4.08,
@@ -8315,15 +8318,15 @@
       "name": "R. Messali",
       "type": "Missing Fixture",
       "reason": "Thigh Injury"
+     },
+     {
+      "id": 15793,
+      "name": "R. Nicolaisen",
+      "type": "Questionable",
+      "reason": "Injury"
      }
     ],
     "away": [
-     {
-      "id": 24147,
-      "name": "M. Camara",
-      "type": "Missing Fixture",
-      "reason": "Injury"
-     },
      {
       "id": 278392,
       "name": "C. Cresswell",
@@ -8341,6 +8344,18 @@
       "name": "A. Thomasson",
       "type": "Missing Fixture",
       "reason": "Red Card"
+     },
+     {
+      "id": 24147,
+      "name": "M. Camara",
+      "type": "Questionable",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 21628,
+      "name": "B. Samba",
+      "type": "Questionable",
+      "reason": "Injury"
      }
     ]
    },
