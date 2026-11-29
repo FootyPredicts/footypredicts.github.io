@@ -3,1606 +3,9 @@
  "name": "Bundesliga",
  "country": "Germany",
  "season": 2026,
- "updated": "2026-11-29T17:08:27.113210+00:00",
+ "updated": "2026-11-29T17:38:09.322512+00:00",
  "matches_used": 712,
  "fixtures": [
-  {
-   "id": 1575233,
-   "kickoff": "2026-11-29T14:30:00",
-   "round": "Regular Season - 11",
-   "home": "SC Freiburg",
-   "away": "RB Leipzig",
-   "referee": "R. Braun",
-   "ref_cards": 4.33,
-   "ref_games": 15,
-   "pick": "Home",
-   "model_pick": "Home",
-   "call_reason": "",
-   "low_data": false,
-   "market": {
-    "home": 37.1,
-    "draw": 25.6,
-    "away": 37.3
-   },
-   "injury_effect": {
-    "home": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
-    },
-    "away": {
-     "goals_lost_pct": 0.3,
-     "defence_hit_pct": 6.0,
-     "key_out": [
-      "C. Lukeba",
-      "M. Estève"
-     ]
-    }
-   },
-   "home_pct": 39.9,
-   "draw_pct": 23.9,
-   "away_pct": 36.2,
-   "xg_home": 1.77,
-   "xg_away": 1.68,
-   "over25": 67.1,
-   "btts": 68.3,
-   "cards5": 30.1,
-   "cards": {
-    "exp": 3.6,
-    "home": 1.96,
-    "away": 1.64,
-    "over": {
-     "2.5": 66.9,
-     "3.5": 47.2,
-     "4.5": 30.1,
-     "5.5": 17.5,
-     "6.5": 9.4
-    }
-   },
-   "form": {
-    "home": {
-     "played": 5,
-     "win": 80.0,
-     "over25": 80.0,
-     "btts": 60.0
-    },
-    "away": {
-     "played": 5,
-     "win": 40.0,
-     "over25": 60.0,
-     "btts": 60.0
-    }
-   },
-   "venue": {
-    "home": {
-     "games": [
-      {
-       "date": "30/08/2026",
-       "home": "SC Freiburg",
-       "away": "Werder Bremen",
-       "hg": 4,
-       "ag": 1,
-       "ht": [
-        2,
-        0
-       ],
-       "ref": "D. Siebert",
-       "sx": {
-        "h": {
-         "pos": 53.0,
-         "xg": 2.37,
-         "sh": 19.0,
-         "sot": 5.0,
-         "co": 6.0,
-         "fo": 13.0,
-         "of": 0.0,
-         "sv": 2.0,
-         "yc": 1.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 47.0,
-         "xg": 0.54,
-         "sh": 9.0,
-         "sot": 3.0,
-         "co": 5.0,
-         "fo": 16.0,
-         "of": 1.0,
-         "sv": 1.0,
-         "yc": 1.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Y. Suzuki",
-         "t": "h",
-         "m": 29
-        },
-        {
-         "n": "I. Matanovic",
-         "t": "h",
-         "m": 45
-        },
-        {
-         "n": "Y. Suzuki",
-         "t": "h",
-         "m": 48
-        },
-        {
-         "n": "Y. Suzuki",
-         "t": "h",
-         "m": 55
-        },
-        {
-         "n": "D. Stalmach",
-         "t": "a",
-         "m": 76
-        }
-       ],
-       "cards": [
-        {
-         "n": "Ludovit Reis",
-         "t": "a",
-         "m": 48,
-         "r": false
-        },
-        {
-         "n": "Keisuke Goto",
-         "t": "h",
-         "m": 88,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "12/09/2026",
-       "home": "SC Freiburg",
-       "away": "Borussia Mönchengladbach",
-       "hg": 5,
-       "ag": 0,
-       "ht": [
-        2,
-        0
-       ],
-       "ref": "R. Hempel",
-       "sx": {
-        "h": {
-         "pos": 61.0,
-         "xg": 2.6,
-         "sh": 19.0,
-         "sot": 9.0,
-         "co": 6.0,
-         "fo": 7.0,
-         "of": 1.0,
-         "sv": 0.0,
-         "pp": 90.0,
-         "yc": 1.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 39.0,
-         "xg": 0.19,
-         "sh": 5.0,
-         "sot": 0.0,
-         "co": 2.0,
-         "fo": 16.0,
-         "of": 1.0,
-         "sv": 4.0,
-         "pp": 80.0,
-         "yc": 4.0,
-         "rc": 1.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Yannick Engelhardt",
-         "t": "h",
-         "m": 23
-        },
-        {
-         "n": "Igor Matanović",
-         "t": "h",
-         "m": 29
-        },
-        {
-         "n": "Igor Matanović",
-         "t": "h",
-         "m": 77
-        },
-        {
-         "n": "Yannick Engelhardt",
-         "t": "h",
-         "m": 79
-        },
-        {
-         "n": "Maximilian Eggestein",
-         "t": "h",
-         "m": 86
-        }
-       ],
-       "cards": [
-        {
-         "n": "Tim Kleindienst",
-         "t": "a",
-         "m": 13,
-         "r": false
-        },
-        {
-         "n": "Kevin Diks",
-         "t": "a",
-         "m": 14,
-         "r": false
-        },
-        {
-         "n": "Tim Kleindienst",
-         "t": "a",
-         "m": 52,
-         "r": false
-        },
-        {
-         "n": "Tim Kleindienst",
-         "t": "a",
-         "m": 52,
-         "r": true
-        },
-        {
-         "n": "Cyriaque Irié",
-         "t": "h",
-         "m": 90,
-         "r": false
-        },
-        {
-         "n": "Joe Scally",
-         "t": "a",
-         "m": 90,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "11/10/2026",
-       "home": "SC Freiburg",
-       "away": "FC Schalke 04",
-       "hg": 2,
-       "ag": 1,
-       "ht": [
-        1,
-        1
-       ],
-       "ref": "M. Petersen",
-       "sx": {
-        "h": {
-         "pos": 51.0,
-         "xg": 1.15,
-         "sh": 10.0,
-         "sot": 4.0,
-         "co": 7.0,
-         "fo": 11.0,
-         "of": 0.0,
-         "sv": 0.0,
-         "yc": 1.0,
-         "rc": 1.0
-        },
-        "a": {
-         "pos": 49.0,
-         "xg": 0.32,
-         "sh": 5.0,
-         "sot": 1.0,
-         "co": 2.0,
-         "fo": 13.0,
-         "of": 5.0,
-         "sv": 3.0,
-         "yc": 1.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "M. Eggestein",
-         "t": "h",
-         "m": 10
-        },
-        {
-         "n": "K. Karaman",
-         "t": "a",
-         "m": 30
-        },
-        {
-         "n": "K. Goto",
-         "t": "h",
-         "m": 85
-        }
-       ],
-       "cards": [
-        {
-         "n": "Yuito Suzuki",
-         "t": "h",
-         "m": 49,
-         "r": false
-        },
-        {
-         "n": "Matthias Ginter",
-         "t": "h",
-         "m": 57,
-         "r": false
-        },
-        {
-         "n": "Yuito Suzuki",
-         "t": "h",
-         "m": 64,
-         "r": false
-        },
-        {
-         "n": "Yuito Suzuki",
-         "t": "h",
-         "m": 64,
-         "r": true
-        },
-        {
-         "n": "Hwang Hee-chan",
-         "t": "a",
-         "m": 87,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "25/10/2026",
-       "home": "SC Freiburg",
-       "away": "Bayern München",
-       "hg": 1,
-       "ag": 3,
-       "ht": [
-        0,
-        2
-       ],
-       "ref": "F. Zwayer",
-       "sx": {
-        "h": {
-         "pos": 44.0,
-         "xg": 1.08,
-         "sh": 16.0,
-         "sot": 4.0,
-         "co": 5.0,
-         "fo": 9.0,
-         "of": 1.0,
-         "sv": 6.0,
-         "yc": 3.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 56.0,
-         "xg": 2.96,
-         "sh": 17.0,
-         "sot": 9.0,
-         "co": 6.0,
-         "fo": 11.0,
-         "of": 1.0,
-         "sv": 4.0,
-         "yc": 1.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Dayot Upamecano",
-         "t": "a",
-         "m": 16
-        },
-        {
-         "n": "Serge Gnabry",
-         "t": "a",
-         "m": 42
-        },
-        {
-         "n": "Michael Olise",
-         "t": "a",
-         "m": 90
-        }
-       ],
-       "cards": [
-        {
-         "n": "Lucas Höler",
-         "t": "h",
-         "m": 25,
-         "r": false
-        },
-        {
-         "n": "Jan-Niklas Beste",
-         "t": "h",
-         "m": 55,
-         "r": false
-        },
-        {
-         "n": "Jonathan Tah",
-         "t": "a",
-         "m": 65,
-         "r": false
-        },
-        {
-         "n": "Maximilian Eggestein",
-         "t": "h",
-         "m": 85,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "08/11/2026",
-       "home": "SC Freiburg",
-       "away": "Union Berlin",
-       "hg": 2,
-       "ag": 0,
-       "ht": [
-        0,
-        0
-       ],
-       "ref": "S. Stegemann",
-       "sx": {
-        "h": {
-         "pos": 59.0,
-         "xg": 2.62,
-         "sh": 20.0,
-         "sot": 9.0,
-         "co": 5.0,
-         "fo": 10.0,
-         "of": 0.0,
-         "sv": 1.0,
-         "yc": 2.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 41.0,
-         "xg": 0.37,
-         "sh": 4.0,
-         "sot": 0.0,
-         "co": 1.0,
-         "fo": 17.0,
-         "of": 3.0,
-         "sv": 8.0,
-         "yc": 2.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Yuito Suzuki",
-         "t": "h",
-         "m": 67
-        }
-       ],
-       "cards": [
-        {
-         "n": "Igor Matanović",
-         "t": "h",
-         "m": 2,
-         "r": false
-        },
-        {
-         "n": "Zeno Van Den Bosch",
-         "t": "a",
-         "m": 19,
-         "r": false
-        },
-        {
-         "n": "Yannick Engelhardt",
-         "t": "h",
-         "m": 27,
-         "r": false
-        },
-        {
-         "n": "Woo-Yeong Jeong",
-         "t": "a",
-         "m": 89,
-         "r": false
-        }
-       ]
-      }
-     ],
-     "played": 5,
-     "w": 4,
-     "d": 0,
-     "l": 1,
-     "last5": "WWWLW",
-     "gf": 2.8,
-     "ga": 1.0,
-     "cs": 40,
-     "fts": 0,
-     "sh": 16.8,
-     "sot": 6.2,
-     "co": 5.8,
-     "yc": 1.6
-    },
-    "away": {
-     "games": [
-      {
-       "date": "05/09/2026",
-       "home": "Werder Bremen",
-       "away": "RB Leipzig",
-       "hg": 3,
-       "ag": 1,
-       "ht": [
-        1,
-        0
-       ],
-       "ref": "B. Brand",
-       "sx": {
-        "h": {
-         "pos": 29.0,
-         "xg": 0.95,
-         "sh": 12.0,
-         "sot": 7.0,
-         "co": 2.0,
-         "fo": 13.0,
-         "of": 4.0,
-         "sv": 3.0,
-         "yc": 1.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 71.0,
-         "xg": 1.5,
-         "sh": 19.0,
-         "sot": 5.0,
-         "co": 7.0,
-         "fo": 8.0,
-         "of": 1.0,
-         "sv": 4.0,
-         "yc": 0.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "E. Dinkci",
-         "t": "h",
-         "m": 4
-        },
-        {
-         "n": "N. Fullkrug",
-         "t": "h",
-         "m": 68
-        },
-        {
-         "n": "M. Grull",
-         "t": "h",
-         "m": 80
-        },
-        {
-         "n": "R. Baku",
-         "t": "a",
-         "m": 90
-        }
-       ],
-       "cards": [
-        {
-         "n": "Chuki",
-         "t": "h",
-         "m": 23,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "20/09/2026",
-       "home": "Bayer Leverkusen",
-       "away": "RB Leipzig",
-       "hg": 2,
-       "ag": 0,
-       "ht": [
-        1,
-        0
-       ],
-       "ref": "R. Schroder",
-       "sx": {
-        "h": {
-         "pos": 51.0,
-         "xg": 2.27,
-         "sh": 18.0,
-         "sot": 6.0,
-         "co": 9.0,
-         "fo": 14.0,
-         "of": 1.0,
-         "sv": 3.0,
-         "yc": 2.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 49.0,
-         "xg": 0.97,
-         "sh": 12.0,
-         "sot": 3.0,
-         "co": 6.0,
-         "fo": 8.0,
-         "of": 1.0,
-         "sv": 4.0,
-         "yc": 3.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "P. Schick",
-         "t": "h",
-         "m": 44
-        },
-        {
-         "n": "M. Gutierrez",
-         "t": "h",
-         "m": 57
-        }
-       ],
-       "cards": [
-        {
-         "n": "Antonio Nusa",
-         "t": "a",
-         "m": 11,
-         "r": false
-        },
-        {
-         "n": "Neil El Aynaoui",
-         "t": "a",
-         "m": 74,
-         "r": false
-        },
-        {
-         "n": "Edmond Tapsoba",
-         "t": "h",
-         "m": 81,
-         "r": false
-        },
-        {
-         "n": "Afonso Moreira",
-         "t": "h",
-         "m": 90,
-         "r": false
-        },
-        {
-         "n": "Benjamin Henrichs",
-         "t": "a",
-         "m": 90,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "17/10/2026",
-       "home": "Bayern München",
-       "away": "RB Leipzig",
-       "hg": 6,
-       "ag": 1,
-       "ht": [
-        3,
-        0
-       ],
-       "ref": "T. Stieler",
-       "sx": {
-        "h": {
-         "pos": 62.0,
-         "xg": 3.48,
-         "sh": 29.0,
-         "sot": 17.0,
-         "co": 11.0,
-         "fo": 15.0,
-         "of": 4.0,
-         "sv": 3.0,
-         "yc": 1.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 38.0,
-         "xg": 0.9,
-         "sh": 12.0,
-         "sot": 4.0,
-         "co": 3.0,
-         "fo": 6.0,
-         "of": 2.0,
-         "sv": 11.0,
-         "yc": 0.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Luis Díaz",
-         "t": "h",
-         "m": 12
-        },
-        {
-         "n": "Aleksandar Pavlović",
-         "t": "h",
-         "m": 26
-        },
-        {
-         "n": "Michael Olise",
-         "t": "h",
-         "m": 34
-        },
-        {
-         "n": "Luis Díaz",
-         "t": "h",
-         "m": 47
-        },
-        {
-         "n": "Harry Kane",
-         "t": "h",
-         "m": 53
-        },
-        {
-         "n": "Luis Díaz",
-         "t": "h",
-         "m": 69
-        },
-        {
-         "n": "Andrija Maksimović",
-         "t": "a",
-         "m": 90
-        }
-       ],
-       "cards": [
-        {
-         "n": "Konrad Laimer",
-         "t": "h",
-         "m": 51,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "31/10/2026",
-       "home": "FC Schalke 04",
-       "away": "RB Leipzig",
-       "hg": 0,
-       "ag": 2,
-       "ht": [
-        0,
-        1
-       ],
-       "ref": "M. Burda",
-       "sx": {
-        "h": {
-         "pos": 40.0,
-         "xg": 0.58,
-         "sh": 6.0,
-         "sot": 1.0,
-         "co": 3.0,
-         "fo": 16.0,
-         "of": 1.0,
-         "sv": 8.0,
-         "yc": 2.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 60.0,
-         "xg": 3.3,
-         "sh": 18.0,
-         "sot": 10.0,
-         "co": 7.0,
-         "fo": 16.0,
-         "of": 4.0,
-         "sv": 1.0,
-         "yc": 0.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Antonio Nusa",
-         "t": "a",
-         "m": 37
-        },
-        {
-         "n": "Rômulo José Cardoso da Cruz",
-         "t": "a",
-         "m": 78
-        }
-       ],
-       "cards": [
-        {
-         "n": "Timo Becker",
-         "t": "h",
-         "m": 51,
-         "r": false
-        },
-        {
-         "n": "Adil Aouchiche",
-         "t": "h",
-         "m": 86,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "21/11/2026",
-       "home": "Union Berlin",
-       "away": "RB Leipzig",
-       "hg": 1,
-       "ag": 5,
-       "ht": [
-        1,
-        1
-       ],
-       "ref": "C. Dingert",
-       "sx": {
-        "h": {
-         "pos": 33.0,
-         "xg": 1.06,
-         "sh": 13.0,
-         "sot": 8.0,
-         "co": 4.0,
-         "fo": 10.0,
-         "of": 2.0,
-         "sv": 5.0,
-         "yc": 2.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 67.0,
-         "xg": 6.26,
-         "sh": 32.0,
-         "sot": 10.0,
-         "co": 8.0,
-         "fo": 12.0,
-         "of": 1.0,
-         "sv": 6.0,
-         "yc": 2.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Antonio Nusa",
-         "t": "a",
-         "m": 18
-        },
-        {
-         "n": "Michel Aebischer",
-         "t": "h",
-         "m": 41
-        },
-        {
-         "n": "Rômulo José Cardoso da Cruz",
-         "t": "a",
-         "m": 50
-        },
-        {
-         "n": "Brajan Gruda",
-         "t": "a",
-         "m": 72
-        },
-        {
-         "n": "Rocco Reitz",
-         "t": "a",
-         "m": 76
-        },
-        {
-         "n": "Ridle Baku",
-         "t": "a",
-         "m": 89
-        }
-       ],
-       "cards": [
-        {
-         "n": "Brajan Gruda",
-         "t": "a",
-         "m": 5,
-         "r": false
-        },
-        {
-         "n": "András Schäfer",
-         "t": "h",
-         "m": 9,
-         "r": false
-        },
-        {
-         "n": "Ezechiel Banzuzi",
-         "t": "a",
-         "m": 13,
-         "r": false
-        },
-        {
-         "n": "Zeno Van Den Bosch",
-         "t": "h",
-         "m": 17,
-         "r": false
-        }
-       ]
-      }
-     ],
-     "played": 5,
-     "w": 2,
-     "d": 0,
-     "l": 3,
-     "last5": "LLLWW",
-     "gf": 1.8,
-     "ga": 2.4,
-     "cs": 20,
-     "fts": 20,
-     "sh": 18.6,
-     "sot": 6.4,
-     "co": 6.2,
-     "yc": 1.0
-    }
-   },
-   "goals": {
-    "home": {
-     "fh": 45.450443617975644,
-     "sh": 63.65527873127015,
-     "any": 80.17411577962461
-    },
-    "away": {
-     "fh": 54.24266969329914,
-     "sh": 68.95389938947241,
-     "any": 85.79413319629022
-    },
-    "match_fh": 75.0395793054371,
-    "match_sh": 88.71638126829431
-   },
-   "players": {
-    "home": {
-     "scorers": [
-      {
-       "id": 202696,
-       "name": "I. Matanović",
-       "p": 30.2,
-       "gl": 5,
-       "as": 1,
-       "ap": 10,
-       "price": {
-        "odd": 2.5,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 2.5
-        }
-       }
-      },
-      {
-       "id": 199143,
-       "name": "Y. Suzuki",
-       "p": 22.3,
-       "gl": 5,
-       "as": 0,
-       "ap": 9,
-       "price": {
-        "odd": 3.0,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 3.0
-        }
-       }
-      }
-     ],
-     "bookings": [
-      {
-       "id": 199143,
-       "name": "Y. Suzuki",
-       "p": 24.2,
-       "yc": 3,
-       "rc": 0,
-       "ap": 9,
-       "price": null
-      },
-      {
-       "id": 178709,
-       "name": "Y. Engelhardt",
-       "p": 19.2,
-       "yc": 2,
-       "rc": 0,
-       "ap": 9,
-       "price": null
-      }
-     ],
-     "defender": {
-      "id": 2915,
-      "name": "M. Ginter",
-      "sot": 2
-     },
-     "cap": [
-      {
-       "id": 202696,
-       "name": "I. Matanović",
-       "pos": "Attacker",
-       "g": 30.2,
-       "a": 8.7,
-       "inv": 36.3
-      },
-      {
-       "id": 286710,
-       "name": "D. Scherhant",
-       "pos": "Midfielder",
-       "g": 14.0,
-       "a": 18.9,
-       "inv": 30.3
-      },
-      {
-       "id": 199143,
-       "name": "Y. Suzuki",
-       "pos": "Midfielder",
-       "g": 22.3,
-       "a": 3.2,
-       "inv": 24.8
-      },
-      {
-       "id": 2915,
-       "name": "M. Ginter",
-       "pos": "Defender",
-       "g": 2.8,
-       "a": 18.4,
-       "inv": 20.7
-      }
-     ]
-    },
-    "away": {
-     "scorers": [
-      {
-       "id": 326102,
-       "name": "Rômulo",
-       "p": 23.9,
-       "gl": 6,
-       "as": 0,
-       "ap": 8,
-       "price": null
-      },
-      {
-       "id": 269,
-       "name": "C. Nkunku",
-       "p": 21.7,
-       "gl": 5,
-       "as": 3,
-       "ap": 8,
-       "price": {
-        "odd": 2.62,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 2.62
-        }
-       }
-      }
-     ],
-     "bookings": [
-      {
-       "id": 277003,
-       "name": "N. El Aynaoui",
-       "p": 19.1,
-       "yc": 2,
-       "rc": 0,
-       "ap": 9,
-       "price": null
-      },
-      {
-       "id": 314511,
-       "name": "A. Nusa",
-       "p": 15.7,
-       "yc": 2,
-       "rc": 0,
-       "ap": 10,
-       "price": null
-      }
-     ],
-     "defender": {
-      "id": 25917,
-      "name": "R. Baku",
-      "sot": 5
-     },
-     "cap": [
-      {
-       "id": 314511,
-       "name": "A. Nusa",
-       "pos": "Attacker",
-       "g": 21.2,
-       "a": 28.2,
-       "inv": 43.4
-      },
-      {
-       "id": 269,
-       "name": "C. Nkunku",
-       "pos": "Attacker",
-       "g": 21.7,
-       "a": 15.2,
-       "inv": 33.6
-      },
-      {
-       "id": 328225,
-       "name": "B. Gruda",
-       "pos": "Attacker",
-       "g": 11.5,
-       "a": 23.5,
-       "inv": 32.3
-      },
-      {
-       "id": 326102,
-       "name": "Rômulo",
-       "pos": "Attacker",
-       "g": 23.9,
-       "a": 2.5,
-       "inv": 25.8
-      }
-     ]
-    }
-   },
-   "injuries": {
-    "home": [],
-    "away": [
-     {
-      "id": 392270,
-      "name": "M. Guiu",
-      "type": "Missing Fixture",
-      "reason": "Hamstring Injury"
-     },
-     {
-      "id": 162761,
-      "name": "C. Lukeba",
-      "type": "Missing Fixture",
-      "reason": "Knee Injury"
-     },
-     {
-      "id": 380978,
-      "name": "A. Ouedraogo",
-      "type": "Missing Fixture",
-      "reason": "Shoulder Injury"
-     },
-     {
-      "id": 179400,
-      "name": "M. Esteve",
-      "type": "Questionable",
-      "reason": "Thigh Injury"
-     }
-    ]
-   },
-   "lineup_confirmed": true,
-   "previous": [
-    {
-     "date": "16/05/2026",
-     "home": "SC Freiburg",
-     "away": "RB Leipzig",
-     "hg": 4,
-     "ag": 1,
-     "ht": [
-      2,
-      1
-     ],
-     "ref": "S. Stegemann",
-     "sx": {
-      "h": {
-       "pos": 41.0,
-       "xg": 1.41,
-       "sh": 11.0,
-       "sot": 5.0,
-       "co": 1.0,
-       "fo": 13.0,
-       "of": 1.0,
-       "sv": 5.0,
-       "pp": 81.0,
-       "yc": 0.0,
-       "rc": 0.0
-      },
-      "a": {
-       "pos": 59.0,
-       "xg": 1.24,
-       "sh": 14.0,
-       "sot": 6.0,
-       "co": 2.0,
-       "fo": 7.0,
-       "of": 1.0,
-       "sv": 1.0,
-       "pp": 88.0,
-       "yc": 1.0,
-       "rc": 0.0
-      }
-     },
-     "goals": [
-      {
-       "n": "J. Beste",
-       "t": "h",
-       "m": 24
-      },
-      {
-       "n": "I. Matanovic",
-       "t": "h",
-       "m": 26
-      },
-      {
-       "n": "A. Ouedraogo",
-       "t": "a",
-       "m": 33
-      },
-      {
-       "n": "M. Ginter",
-       "t": "h",
-       "m": 47
-      },
-      {
-       "n": "D. Scherhant",
-       "t": "h",
-       "m": 75
-      }
-     ],
-     "cards": [
-      {
-       "n": "Christoph Baumgartner",
-       "t": "a",
-       "m": 77,
-       "r": false
-      }
-     ]
-    },
-    {
-     "date": "14/01/2026",
-     "home": "RB Leipzig",
-     "away": "SC Freiburg",
-     "hg": 2,
-     "ag": 0,
-     "ht": [
-      0,
-      0
-     ],
-     "ref": "R. Hartmann",
-     "sx": {
-      "h": {
-       "pos": 64.0,
-       "xg": 2.48,
-       "sh": 21.0,
-       "sot": 7.0,
-       "co": 7.0,
-       "fo": 12.0,
-       "of": 0.0,
-       "sv": 1.0,
-       "pp": 88.0,
-       "yc": 0.0,
-       "rc": 0.0
-      },
-      "a": {
-       "pos": 36.0,
-       "xg": 0.17,
-       "sh": 3.0,
-       "sot": 1.0,
-       "co": 2.0,
-       "fo": 16.0,
-       "of": 2.0,
-       "sv": 5.0,
-       "pp": 76.0,
-       "yc": 4.0,
-       "rc": 0.0
-      }
-     },
-     "goals": [
-      {
-       "n": "W. Orban",
-       "t": "h",
-       "m": 53
-      },
-      {
-       "n": "Romulo Cardoso",
-       "t": "h",
-       "m": 56
-      }
-     ],
-     "cards": [
-      {
-       "n": "Yuito Suzuki",
-       "t": "a",
-       "m": 14,
-       "r": false
-      },
-      {
-       "n": "Philipp Treu",
-       "t": "a",
-       "m": 52,
-       "r": false
-      },
-      {
-       "n": "Jan-Niklas Beste",
-       "t": "a",
-       "m": 77,
-       "r": false
-      },
-      {
-       "n": "Maximilian Eggestein",
-       "t": "a",
-       "m": 90,
-       "r": false
-      }
-     ]
-    },
-    {
-     "date": "08/03/2025",
-     "home": "SC Freiburg",
-     "away": "RB Leipzig",
-     "hg": 0,
-     "ag": 0,
-     "ht": [
-      0,
-      0
-     ],
-     "ref": "S. Jablonski",
-     "sx": {
-      "h": {
-       "pos": 53.0,
-       "xg": 0.51,
-       "sh": 10.0,
-       "sot": 2.0,
-       "co": 2.0,
-       "fo": 6.0,
-       "of": 3.0,
-       "sv": 3.0,
-       "pp": 80.0,
-       "yc": 0.0,
-       "rc": 0.0
-      },
-      "a": {
-       "pos": 47.0,
-       "xg": 1.54,
-       "sh": 18.0,
-       "sot": 3.0,
-       "co": 6.0,
-       "fo": 11.0,
-       "of": 3.0,
-       "sv": 2.0,
-       "pp": 82.0,
-       "yc": 3.0,
-       "rc": 0.0
-      }
-     },
-     "goals": [],
-     "cards": [
-      {
-       "n": "Willi Orbán",
-       "t": "a",
-       "m": 50,
-       "r": false
-      },
-      {
-       "n": "Nicolas Seiwald",
-       "t": "a",
-       "m": 63,
-       "r": false
-      },
-      {
-       "n": "David Raum",
-       "t": "a",
-       "m": 87,
-       "r": false
-      }
-     ]
-    },
-    {
-     "date": "26/10/2024",
-     "home": "RB Leipzig",
-     "away": "SC Freiburg",
-     "hg": 3,
-     "ag": 1,
-     "ht": [
-      0,
-      1
-     ],
-     "ref": "S. Jablonski",
-     "sx": {
-      "h": {
-       "pos": 43.0,
-       "xg": 1.84,
-       "sh": 12.0,
-       "sot": 9.0,
-       "co": 3.0,
-       "fo": 9.0,
-       "of": 1.0,
-       "sv": 4.0,
-       "pp": 81.0,
-       "yc": 3.0,
-       "rc": 0.0
-      },
-      "a": {
-       "pos": 57.0,
-       "xg": 1.73,
-       "sh": 15.0,
-       "sot": 5.0,
-       "co": 3.0,
-       "fo": 7.0,
-       "of": 1.0,
-       "sv": 6.0,
-       "pp": 85.0,
-       "yc": 2.0,
-       "rc": 0.0
-      }
-     },
-     "goals": [
-      {
-       "n": "R. Doan",
-       "t": "a",
-       "m": 15
-      },
-      {
-       "n": "W. Orbán",
-       "t": "h",
-       "m": 47
-      },
-      {
-       "n": "L. Geertruida",
-       "t": "h",
-       "m": 58
-      },
-      {
-       "n": "L. Openda",
-       "t": "h",
-       "m": 78
-      }
-     ],
-     "cards": [
-      {
-       "n": "Lutsharel Geertruida",
-       "t": "h",
-       "m": 37,
-       "r": false
-      },
-      {
-       "n": "Chukwubuike Adamu",
-       "t": "a",
-       "m": 38,
-       "r": false
-      },
-      {
-       "n": "Philipp Lienhart",
-       "t": "a",
-       "m": 46,
-       "r": false
-      },
-      {
-       "n": "Loïs Openda",
-       "t": "h",
-       "m": 79,
-       "r": false
-      },
-      {
-       "n": "Arthur Vermeeren",
-       "t": "h",
-       "m": 88,
-       "r": false
-      }
-     ]
-    }
-   ],
-   "odds": {
-    "home": {
-     "odd": 2.71,
-     "bookie": "1xBet",
-     "books": {
-      "William Hill": 2.45,
-      "Bet365": 2.55,
-      "Betfair": 2.55,
-      "BetVictor": 2.45
-     }
-    },
-    "draw": {
-     "odd": 3.9,
-     "bookie": "1xBet",
-     "books": {
-      "William Hill": 3.5,
-      "Bet365": 3.7,
-      "Betfair": 3.6,
-      "BetVictor": 3.7
-     }
-    },
-    "away": {
-     "odd": 2.63,
-     "bookie": "Pinnacle",
-     "books": {
-      "William Hill": 2.5,
-      "Bet365": 2.55,
-      "Betfair": 2.5,
-      "BetVictor": 2.38
-     }
-    },
-    "over25": {
-     "odd": 1.53,
-     "bookie": "Pinnacle",
-     "books": {
-      "Bet365": 1.5,
-      "Betfair": 1.44,
-      "BetVictor": 1.47
-     }
-    },
-    "under25": {
-     "odd": 2.65,
-     "bookie": "Betano",
-     "books": {
-      "Bet365": 2.62,
-      "Betfair": 2.55,
-      "BetVictor": 2.44
-     }
-    },
-    "btts_yes": {
-     "odd": 1.42,
-     "bookie": "Betano",
-     "books": {
-      "William Hill": 1.4,
-      "Bet365": 1.4,
-      "Betfair": 1.36,
-      "BetVictor": 1.4
-     }
-    },
-    "btts_no": {
-     "odd": 3.0,
-     "bookie": "Betfair",
-     "books": {
-      "William Hill": 2.75,
-      "Bet365": 2.75,
-      "Betfair": 3.0,
-      "BetVictor": 2.7
-     }
-    },
-    "cards_over45": {
-     "odd": 2.87,
-     "bookie": "Pinnacle",
-     "books": {}
-    },
-    "cards": {
-     "2.5": {
-      "over": {
-       "odd": 1.44,
-       "bookie": "Betano",
-       "books": {}
-      },
-      "under": {
-       "odd": 3.22,
-       "bookie": "Pinnacle",
-       "books": {}
-      }
-     },
-     "3.5": {
-      "over": {
-       "odd": 1.95,
-       "bookie": "Betano",
-       "books": {
-        "Bet365": 1.83
-       }
-      },
-      "under": {
-       "odd": 1.98,
-       "bookie": "Pinnacle",
-       "books": {
-        "Bet365": 1.83
-       }
-      }
-     },
-     "4.5": {
-      "over": {
-       "odd": 2.87,
-       "bookie": "Pinnacle",
-       "books": {}
-      },
-      "under": {
-       "odd": 1.4,
-       "bookie": "Pinnacle",
-       "books": {}
-      }
-     },
-     "5.5": {
-      "over": {
-       "odd": 4.3,
-       "bookie": "Betano",
-       "books": {}
-      },
-      "under": {
-       "odd": 1.19,
-       "bookie": "Betano",
-       "books": {}
-      }
-     },
-     "6.5": {
-      "over": {
-       "odd": 6.5,
-       "bookie": "Betano",
-       "books": {}
-      },
-      "under": {
-       "odd": 1.09,
-       "bookie": "Betano",
-       "books": {}
-      }
-     }
-    }
-   }
-  },
   {
    "id": 1575232,
    "kickoff": "2026-11-29T16:30:00",
@@ -15243,6 +13646,1113 @@
       "Bet365": 2.75,
       "Betfair": 2.88,
       "BetVictor": 2.88
+     }
+    },
+    "cards_over45": null,
+    "cards": {
+     "2.5": {
+      "over": null,
+      "under": null
+     },
+     "3.5": {
+      "over": null,
+      "under": null
+     },
+     "4.5": {
+      "over": null,
+      "under": null
+     },
+     "5.5": {
+      "over": null,
+      "under": null
+     },
+     "6.5": {
+      "over": null,
+      "under": null
+     }
+    }
+   }
+  },
+  {
+   "id": 1575246,
+   "kickoff": "2026-12-06T14:30:00",
+   "round": "Regular Season - 12",
+   "home": "FC Schalke 04",
+   "away": "Borussia Dortmund",
+   "referee": "",
+   "ref_cards": null,
+   "ref_games": null,
+   "pick": "Away",
+   "model_pick": "Away",
+   "call_reason": "",
+   "low_data": true,
+   "market": {
+    "home": 21.7,
+    "draw": 23.4,
+    "away": 54.9
+   },
+   "injury_effect": {
+    "home": {
+     "goals_lost_pct": 0.0,
+     "defence_hit_pct": 0.0,
+     "key_out": []
+    },
+    "away": {
+     "goals_lost_pct": 0.0,
+     "defence_hit_pct": 0.0,
+     "key_out": []
+    }
+   },
+   "home_pct": 8.5,
+   "draw_pct": 23.9,
+   "away_pct": 67.6,
+   "xg_home": 0.45,
+   "xg_away": 1.7,
+   "over25": 36.2,
+   "btts": 30.2,
+   "cards5": 28.3,
+   "cards": {
+    "exp": 3.5,
+    "home": 1.52,
+    "away": 1.99,
+    "over": {
+     "2.5": 65.2,
+     "3.5": 45.3,
+     "4.5": 28.3,
+     "5.5": 16.2,
+     "6.5": 8.5
+    }
+   },
+   "form": {
+    "home": {
+     "played": 5,
+     "win": 0.0,
+     "over25": 0.0,
+     "btts": 0.0
+    },
+    "away": {
+     "played": 5,
+     "win": 60.0,
+     "over25": 40.0,
+     "btts": 40.0
+    }
+   },
+   "venue": {
+    "home": {
+     "games": [
+      {
+       "date": "05/09/2026",
+       "home": "FC Schalke 04",
+       "away": "Bayern München",
+       "hg": 0,
+       "ag": 0,
+       "ht": [
+        0,
+        0
+       ],
+       "ref": "R. Schroder",
+       "sx": {
+        "h": {
+         "pos": 17.0,
+         "xg": 0.21,
+         "sh": 4.0,
+         "sot": 1.0,
+         "co": 0.0,
+         "fo": 5.0,
+         "of": 0.0,
+         "sv": 5.0,
+         "pp": 59.0,
+         "yc": 2.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 83.0,
+         "xg": 1.94,
+         "sh": 15.0,
+         "sot": 5.0,
+         "co": 11.0,
+         "fo": 12.0,
+         "of": 1.0,
+         "sv": 1.0,
+         "pp": 92.0,
+         "yc": 2.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [],
+       "cards": [
+        {
+         "n": "Eric Ebimbe",
+         "t": "h",
+         "m": 31,
+         "r": false
+        },
+        {
+         "n": "Dayot Upamecano",
+         "t": "a",
+         "m": 35,
+         "r": false
+        },
+        {
+         "n": "Aleksandar Pavlović",
+         "t": "a",
+         "m": 72,
+         "r": false
+        },
+        {
+         "n": "Nikola Katić",
+         "t": "h",
+         "m": 73,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "20/09/2026",
+       "home": "FC Schalke 04",
+       "away": "SV Elversberg",
+       "hg": 0,
+       "ag": 0,
+       "ht": [
+        0,
+        0
+       ],
+       "ref": "R. Braun",
+       "sx": {
+        "h": {
+         "pos": 41.0,
+         "xg": 1.01,
+         "sh": 13.0,
+         "sot": 1.0,
+         "co": 4.0,
+         "fo": 10.0,
+         "of": 2.0,
+         "sv": 1.0,
+         "pp": 73.0,
+         "yc": 1.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 59.0,
+         "xg": 1.01,
+         "sh": 11.0,
+         "sot": 1.0,
+         "co": 4.0,
+         "fo": 10.0,
+         "of": 2.0,
+         "sv": 2.0,
+         "pp": 82.0,
+         "yc": 2.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [],
+       "cards": [
+        {
+         "n": "Felix Keidel",
+         "t": "a",
+         "m": 26,
+         "r": false
+        },
+        {
+         "n": "Noah Darvich",
+         "t": "a",
+         "m": 36,
+         "r": false
+        },
+        {
+         "n": "Hasan Kuruçay",
+         "t": "h",
+         "m": 62,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "17/10/2026",
+       "home": "FC Schalke 04",
+       "away": "FSV Mainz 05",
+       "hg": 0,
+       "ag": 1,
+       "ht": [
+        0,
+        1
+       ],
+       "ref": "R. Hempel",
+       "sx": {
+        "h": {
+         "pos": 46.0,
+         "xg": 0.33,
+         "sh": 9.0,
+         "sot": 3.0,
+         "co": 4.0,
+         "fo": 12.0,
+         "of": 3.0,
+         "sv": 5.0,
+         "yc": 0.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 54.0,
+         "xg": 1.53,
+         "sh": 10.0,
+         "sot": 6.0,
+         "co": 1.0,
+         "fo": 20.0,
+         "of": 7.0,
+         "sv": 3.0,
+         "yc": 2.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Phillip Tietz",
+         "t": "a",
+         "m": 24
+        }
+       ],
+       "cards": [
+        {
+         "n": "Nadiem Amiri",
+         "t": "a",
+         "m": 42,
+         "r": false
+        },
+        {
+         "n": "Kaishu Sano",
+         "t": "a",
+         "m": 45,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "31/10/2026",
+       "home": "FC Schalke 04",
+       "away": "RB Leipzig",
+       "hg": 0,
+       "ag": 2,
+       "ht": [
+        0,
+        1
+       ],
+       "ref": "M. Burda",
+       "sx": {
+        "h": {
+         "pos": 40.0,
+         "xg": 0.58,
+         "sh": 6.0,
+         "sot": 1.0,
+         "co": 3.0,
+         "fo": 16.0,
+         "of": 1.0,
+         "sv": 8.0,
+         "yc": 2.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 60.0,
+         "xg": 3.3,
+         "sh": 18.0,
+         "sot": 10.0,
+         "co": 7.0,
+         "fo": 16.0,
+         "of": 4.0,
+         "sv": 1.0,
+         "yc": 0.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Antonio Nusa",
+         "t": "a",
+         "m": 37
+        },
+        {
+         "n": "Rômulo José Cardoso da Cruz",
+         "t": "a",
+         "m": 78
+        }
+       ],
+       "cards": [
+        {
+         "n": "Timo Becker",
+         "t": "h",
+         "m": 51,
+         "r": false
+        },
+        {
+         "n": "Adil Aouchiche",
+         "t": "h",
+         "m": 86,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "21/11/2026",
+       "home": "FC Schalke 04",
+       "away": "VfB Stuttgart",
+       "hg": 0,
+       "ag": 0,
+       "ht": [
+        0,
+        0
+       ],
+       "ref": "D. Siebert",
+       "sx": {
+        "h": {
+         "pos": 43.0,
+         "xg": 1.91,
+         "sh": 21.0,
+         "sot": 7.0,
+         "co": 4.0,
+         "fo": 9.0,
+         "of": 2.0,
+         "sv": 3.0,
+         "yc": 0.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 57.0,
+         "xg": 2.52,
+         "sh": 15.0,
+         "sot": 4.0,
+         "co": 5.0,
+         "fo": 11.0,
+         "of": 2.0,
+         "sv": 7.0,
+         "yc": 1.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [],
+       "cards": [
+        {
+         "n": "Maximilian Mittelstädt",
+         "t": "a",
+         "m": 65,
+         "r": false
+        }
+       ]
+      }
+     ],
+     "played": 5,
+     "w": 0,
+     "d": 3,
+     "l": 2,
+     "last5": "DDLLD",
+     "gf": 0.0,
+     "ga": 0.6,
+     "cs": 60,
+     "fts": 100,
+     "sh": 10.6,
+     "sot": 2.6,
+     "co": 3.0,
+     "yc": 1.0
+    },
+    "away": {
+     "games": [
+      {
+       "date": "05/09/2026",
+       "home": "1899 Hoffenheim",
+       "away": "Borussia Dortmund",
+       "hg": 2,
+       "ag": 3,
+       "ht": [
+        1,
+        0
+       ],
+       "ref": "M. Jollenbeck",
+       "sx": {
+        "h": {
+         "pos": 60.0,
+         "xg": 1.17,
+         "sh": 18.0,
+         "sot": 6.0,
+         "co": 10.0,
+         "fo": 13.0,
+         "of": 1.0,
+         "sv": 2.0,
+         "pp": 80.0,
+         "yc": 4.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 40.0,
+         "xg": 2.02,
+         "sh": 11.0,
+         "sot": 4.0,
+         "co": 3.0,
+         "fo": 7.0,
+         "of": 2.0,
+         "sv": 4.0,
+         "pp": 76.0,
+         "yc": 2.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "L. Avdullahu",
+         "t": "h",
+         "m": 45
+        },
+        {
+         "n": "T. Lemperle",
+         "t": "h",
+         "m": 54
+        },
+        {
+         "n": "S. Guirassy",
+         "t": "a",
+         "m": 61
+        },
+        {
+         "n": "F. Silva",
+         "t": "a",
+         "m": 66
+        }
+       ],
+       "cards": [
+        {
+         "n": "Ozan Kabak",
+         "t": "h",
+         "m": 40,
+         "r": false
+        },
+        {
+         "n": "Albian Hajdari",
+         "t": "h",
+         "m": 45,
+         "r": false
+        },
+        {
+         "n": "Wouter Burger",
+         "t": "h",
+         "m": 63,
+         "r": false
+        },
+        {
+         "n": "Luca Reggiani",
+         "t": "a",
+         "m": 76,
+         "r": false
+        },
+        {
+         "n": "Maximilian Beier",
+         "t": "a",
+         "m": 78,
+         "r": false
+        },
+        {
+         "n": "Andrej Kramarić",
+         "t": "h",
+         "m": 80,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "19/09/2026",
+       "home": "VfB Stuttgart",
+       "away": "Borussia Dortmund",
+       "hg": 0,
+       "ag": 1,
+       "ht": [
+        0,
+        0
+       ],
+       "ref": "T. Stieler",
+       "sx": {
+        "h": {
+         "pos": 56.0,
+         "xg": 0.87,
+         "sh": 12.0,
+         "sot": 5.0,
+         "co": 6.0,
+         "fo": 9.0,
+         "of": 4.0,
+         "sv": 1.0,
+         "pp": 87.0,
+         "yc": 2.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 44.0,
+         "xg": 1.34,
+         "sh": 13.0,
+         "sot": 2.0,
+         "co": 2.0,
+         "fo": 14.0,
+         "of": 1.0,
+         "sv": 5.0,
+         "pp": 78.0,
+         "yc": 5.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "M. Beier",
+         "t": "a",
+         "m": 70
+        }
+       ],
+       "cards": [
+        {
+         "n": "Ermedin Demirović",
+         "t": "h",
+         "m": 13,
+         "r": false
+        },
+        {
+         "n": "Angelo Stiller",
+         "t": "h",
+         "m": 17,
+         "r": false
+        },
+        {
+         "n": "Nico Schlotterbeck",
+         "t": "a",
+         "m": 32,
+         "r": false
+        },
+        {
+         "n": "Joey Veerman",
+         "t": "a",
+         "m": 46,
+         "r": false
+        },
+        {
+         "n": "Joane Gadou",
+         "t": "a",
+         "m": 57,
+         "r": false
+        },
+        {
+         "n": "Jobe Bellingham",
+         "t": "a",
+         "m": 81,
+         "r": false
+        },
+        {
+         "n": "Julian Ryerson",
+         "t": "a",
+         "m": 82,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "17/10/2026",
+       "home": "Union Berlin",
+       "away": "Borussia Dortmund",
+       "hg": 0,
+       "ag": 0,
+       "ht": [
+        0,
+        0
+       ],
+       "ref": "D. Schlager",
+       "sx": {
+        "h": {
+         "pos": 38.0,
+         "xg": 0.9,
+         "sh": 11.0,
+         "sot": 0.0,
+         "co": 5.0,
+         "fo": 13.0,
+         "of": 0.0,
+         "sv": 2.0,
+         "yc": 3.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 62.0,
+         "xg": 1.42,
+         "sh": 10.0,
+         "sot": 2.0,
+         "co": 5.0,
+         "fo": 13.0,
+         "of": 1.0,
+         "sv": 0.0,
+         "yc": 3.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [],
+       "cards": [
+        {
+         "n": "Ethan Nwaneri",
+         "t": "a",
+         "m": 1,
+         "r": false
+        },
+        {
+         "n": "Waldemar Anton",
+         "t": "a",
+         "m": 7,
+         "r": false
+        },
+        {
+         "n": "Serhou Guirassy",
+         "t": "a",
+         "m": 14,
+         "r": false
+        },
+        {
+         "n": "Janik Haberer",
+         "t": "h",
+         "m": 33,
+         "r": false
+        },
+        {
+         "n": "Tom Rothe",
+         "t": "h",
+         "m": 35,
+         "r": false
+        },
+        {
+         "n": "Tim Skarke",
+         "t": "h",
+         "m": 63,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "31/10/2026",
+       "home": "Bayern München",
+       "away": "Borussia Dortmund",
+       "hg": 2,
+       "ag": 2,
+       "ht": [
+        1,
+        0
+       ],
+       "ref": "T. Stieler",
+       "sx": {
+        "h": {
+         "pos": 56.0,
+         "xg": 4.53,
+         "sh": 23.0,
+         "sot": 5.0,
+         "co": 5.0,
+         "fo": 11.0,
+         "of": 3.0,
+         "sv": 4.0,
+         "yc": 2.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 44.0,
+         "xg": 0.77,
+         "sh": 12.0,
+         "sot": 6.0,
+         "co": 2.0,
+         "fo": 6.0,
+         "of": 3.0,
+         "sv": 3.0,
+         "yc": 1.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Konrad Laimer",
+         "t": "h",
+         "m": 38
+        },
+        {
+         "n": "Serhou Guirassy",
+         "t": "a",
+         "m": 60
+        },
+        {
+         "n": "Dayot Upamecano",
+         "t": "h",
+         "m": 66
+        },
+        {
+         "n": "Fábio Silva",
+         "t": "a",
+         "m": 89
+        }
+       ],
+       "cards": [
+        {
+         "n": "Jobe Bellingham",
+         "t": "a",
+         "m": 6,
+         "r": false
+        },
+        {
+         "n": "Josip Stanišić",
+         "t": "h",
+         "m": 53,
+         "r": false
+        },
+        {
+         "n": "Konrad Laimer",
+         "t": "h",
+         "m": 74,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "21/11/2026",
+       "home": "Borussia Mönchengladbach",
+       "away": "Borussia Dortmund",
+       "hg": 0,
+       "ag": 1,
+       "ht": [
+        0,
+        0
+       ],
+       "ref": "R. Hartmann",
+       "sx": {
+        "h": {
+         "pos": 42.0,
+         "xg": 0.52,
+         "sh": 9.0,
+         "sot": 2.0,
+         "co": 7.0,
+         "fo": 16.0,
+         "of": 0.0,
+         "sv": 4.0,
+         "yc": 2.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 58.0,
+         "xg": 1.65,
+         "sh": 15.0,
+         "sot": 5.0,
+         "co": 7.0,
+         "fo": 7.0,
+         "of": 2.0,
+         "sv": 2.0,
+         "yc": 1.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Felix Nmecha",
+         "t": "a",
+         "m": 80
+        }
+       ],
+       "cards": [
+        {
+         "n": "Kouakou Joane Gadou",
+         "t": "a",
+         "m": 16,
+         "r": false
+        },
+        {
+         "n": "Zento Uno",
+         "t": "h",
+         "m": 32,
+         "r": false
+        },
+        {
+         "n": "Kevin Diks",
+         "t": "h",
+         "m": 71,
+         "r": false
+        }
+       ]
+      }
+     ],
+     "played": 5,
+     "w": 3,
+     "d": 2,
+     "l": 0,
+     "last5": "WWDDW",
+     "gf": 1.4,
+     "ga": 0.8,
+     "cs": 60,
+     "fts": 20,
+     "sh": 12.2,
+     "sot": 3.8,
+     "co": 3.8,
+     "yc": 2.4
+    }
+   },
+   "goals": {
+    "home": {
+     "fh": 21.52768059462441,
+     "sh": 36.90988347270575,
+     "any": 50.491722245478
+    },
+    "away": {
+     "fh": 53.40310899142685,
+     "sh": 68.76516987401557,
+     "any": 85.44554024948206
+    },
+    "match_fh": 63.434338854777735,
+    "match_sh": 80.29390927641403
+   },
+   "players": {
+    "home": {
+     "scorers": [
+      {
+       "id": 137129,
+       "name": "A. Aouchiche",
+       "p": 16.7,
+       "gl": 2,
+       "as": 0,
+       "ap": 11,
+       "price": {
+        "odd": 4.5,
+        "bookie": "Bet365",
+        "books": {
+         "Bet365": 4.5
+        }
+       }
+      },
+      {
+       "id": 125173,
+       "name": "J. Adamu",
+       "p": 13.4,
+       "gl": 1,
+       "as": 1,
+       "ap": 9,
+       "price": null
+      }
+     ],
+     "bookings": [
+      {
+       "id": 81164,
+       "name": "H. Kuruçay",
+       "p": 16.2,
+       "yc": 2,
+       "rc": 0,
+       "ap": 11,
+       "price": null
+      },
+      {
+       "id": 90594,
+       "name": "J. Dina Ebimbe",
+       "p": 14.5,
+       "yc": 2,
+       "rc": 0,
+       "ap": 10,
+       "price": null
+      }
+     ],
+     "defender": {
+      "id": 30422,
+      "name": "R. Gosens",
+      "sot": 1
+     },
+     "cap": [
+      {
+       "id": 125173,
+       "name": "J. Adamu",
+       "pos": "Attacker",
+       "g": 13.4,
+       "a": 7.6,
+       "inv": 19.9
+      },
+      {
+       "id": 137129,
+       "name": "A. Aouchiche",
+       "pos": "Attacker",
+       "g": 16.7,
+       "a": 2.7,
+       "inv": 18.9
+      },
+      {
+       "id": 25466,
+       "name": "K. Karaman",
+       "pos": "Attacker",
+       "g": 13.3,
+       "a": 3.3,
+       "inv": 16.2
+      },
+      {
+       "id": 115,
+       "name": "M. Sylla",
+       "pos": "Attacker",
+       "g": 9.9,
+       "a": 3.3,
+       "inv": 12.9
+      }
+     ]
+    },
+    "away": {
+     "scorers": [
+      {
+       "id": 21393,
+       "name": "S. Guirassy",
+       "p": 29.8,
+       "gl": 3,
+       "as": 2,
+       "ap": 8,
+       "price": {
+        "odd": 2.05,
+        "bookie": "Bet365",
+        "books": {
+         "Bet365": 2.05
+        }
+       }
+      },
+      {
+       "id": 637,
+       "name": "F. Nmecha",
+       "p": 24.6,
+       "gl": 5,
+       "as": 0,
+       "ap": 10,
+       "price": {
+        "odd": 4.33,
+        "bookie": "Bet365",
+        "books": {
+         "Bet365": 4.33
+        }
+       }
+      }
+     ],
+     "bookings": [
+      {
+       "id": 326757,
+       "name": "J. Bellingham",
+       "p": 21.6,
+       "yc": 3,
+       "rc": 0,
+       "ap": 10,
+       "price": null
+      },
+      {
+       "id": 25368,
+       "name": "W. Anton",
+       "p": 17.2,
+       "yc": 2,
+       "rc": 0,
+       "ap": 10,
+       "price": null
+      }
+     ],
+     "defender": {
+      "id": 26243,
+      "name": "N. Schlotterbeck",
+      "sot": 2
+     },
+     "cap": [
+      {
+       "id": 21393,
+       "name": "S. Guirassy",
+       "pos": "Attacker",
+       "g": 29.8,
+       "a": 17.9,
+       "inv": 42.3
+      },
+      {
+       "id": 129791,
+       "name": "Fábio Silva",
+       "pos": "Attacker",
+       "g": 18.3,
+       "a": 13.1,
+       "inv": 29.0
+      },
+      {
+       "id": 637,
+       "name": "F. Nmecha",
+       "pos": "Midfielder",
+       "g": 24.6,
+       "a": 3.2,
+       "inv": 27.0
+      },
+      {
+       "id": 158644,
+       "name": "M. Beier",
+       "pos": "Midfielder",
+       "g": 12.6,
+       "a": 14.1,
+       "inv": 24.9
+      }
+     ]
+    }
+   },
+   "injuries": {
+    "home": [],
+    "away": []
+   },
+   "lineup_confirmed": false,
+   "previous": [],
+   "odds": {
+    "home": {
+     "odd": 4.67,
+     "bookie": "1xBet",
+     "books": {
+      "William Hill": 4.2,
+      "Bet365": 4.33,
+      "Betfair": 4.2,
+      "BetVictor": 4.33
+     }
+    },
+    "draw": {
+     "odd": 4.31,
+     "bookie": "1xBet",
+     "books": {
+      "William Hill": 3.9,
+      "Bet365": 4.1,
+      "Betfair": 3.9,
+      "BetVictor": 3.9
+     }
+    },
+    "away": {
+     "odd": 1.76,
+     "bookie": "1xBet",
+     "books": {
+      "William Hill": 1.7,
+      "Bet365": 1.67,
+      "Betfair": 1.73,
+      "BetVictor": 1.65
+     }
+    },
+    "over25": {
+     "odd": 1.66,
+     "bookie": "1xBet",
+     "books": {
+      "Bet365": 1.62,
+      "Betfair": 1.57,
+      "BetVictor": 1.57
+     }
+    },
+    "under25": {
+     "odd": 2.42,
+     "bookie": "1xBet",
+     "books": {
+      "Bet365": 2.3,
+      "Betfair": 2.25,
+      "BetVictor": 2.21
+     }
+    },
+    "btts_yes": {
+     "odd": 1.62,
+     "bookie": "Bet365",
+     "books": {
+      "William Hill": 1.53,
+      "Bet365": 1.62,
+      "Betfair": 1.57,
+      "BetVictor": 1.57
+     }
+    },
+    "btts_no": {
+     "odd": 2.38,
+     "bookie": "William Hill",
+     "books": {
+      "William Hill": 2.38,
+      "Bet365": 2.2,
+      "Betfair": 2.25,
+      "BetVictor": 2.25
      }
     },
     "cards_over45": null,
