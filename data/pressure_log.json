@@ -14171,7 +14171,10 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-11-28T23:46:46Z"
   },
   {
    "id": 1570470,
@@ -14241,7 +14244,10 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-11-28T23:46:46Z"
   },
   {
    "id": 1550211,
@@ -14271,7 +14277,23 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "win",
+   "goals": [
+    {
+     "min": 45,
+     "side": "home",
+     "player": "Petar Sučić",
+     "own": false
+    },
+    {
+     "min": 54,
+     "side": "home",
+     "player": "Marcus Thuram",
+     "own": false
+    }
+   ],
+   "by_flagged_side": false,
+   "resolved_at": "2026-11-28T23:46:47Z"
   },
   {
    "id": 1570046,
@@ -14301,7 +14323,10 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-11-28T23:46:47Z"
   },
   {
    "id": 1558691,
@@ -14331,25 +14356,28 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-11-28T23:46:47Z"
   }
  ],
  "summary": {
   "by_minute": {
    "0-30": {
-    "flags": 64,
+    "flags": 65,
     "wins": 18,
-    "avg_model_chance": 0.463
+    "avg_model_chance": 0.462
    },
    "30-60": {
-    "flags": 145,
+    "flags": 148,
     "wins": 65,
     "avg_model_chance": 0.462
    },
    "60-75": {
-    "flags": 72,
-    "wins": 29,
-    "avg_model_chance": 0.484
+    "flags": 64,
+    "wins": 28,
+    "avg_model_chance": 0.477
    },
    "75+": {
     "flags": 121,
@@ -14358,12 +14386,12 @@
    }
   },
   "flags": 398,
-  "resolved": 393,
-  "wins": 146,
-  "hit_rate": 0.372,
+  "resolved": 398,
+  "wins": 147,
+  "hit_rate": 0.369,
   "avg_model_chance": 0.439,
-  "side_flags": 332,
+  "side_flags": 334,
   "side_scored": 78,
-  "updated": "2026-11-28T20:35:48Z"
+  "updated": "2026-11-29T01:41:00Z"
  }
 }
