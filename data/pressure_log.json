@@ -14528,7 +14528,17 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "win",
+   "goals": [
+    {
+     "min": 90,
+     "side": "away",
+     "player": "Aaron Bibout",
+     "own": true
+    }
+   ],
+   "by_flagged_side": false,
+   "resolved_at": "2026-11-29T16:01:15Z"
   },
   {
    "id": 1576243,
@@ -14558,7 +14568,23 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "win",
+   "goals": [
+    {
+     "min": 80,
+     "side": "away",
+     "player": "Robert Glatzel",
+     "own": false
+    },
+    {
+     "min": 90,
+     "side": "home",
+     "player": "Robin Heusser",
+     "own": false
+    }
+   ],
+   "by_flagged_side": true,
+   "resolved_at": "2026-11-29T16:01:17Z"
   },
   {
    "id": 1576248,
@@ -14588,7 +14614,17 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "win",
+   "goals": [
+    {
+     "min": 77,
+     "side": "home",
+     "player": "Mateusz Zukowski",
+     "own": false
+    }
+   ],
+   "by_flagged_side": false,
+   "resolved_at": "2026-11-29T16:01:18Z"
   },
   {
    "id": 1576244,
@@ -14622,6 +14658,132 @@
    "goals": [],
    "by_flagged_side": false,
    "resolved_at": "2026-11-29T14:20:56Z"
+  },
+  {
+   "id": 1557479,
+   "lg": 39,
+   "home": "Crystal Palace",
+   "away": "Hull City",
+   "date": "2026-11-29",
+   "at": "2026-11-29T16:01:15Z",
+   "min": 90,
+   "sh": 2,
+   "sa": 3,
+   "who": "both sides",
+   "who_name": "both sides",
+   "ratio": 1.38,
+   "P": 0.15,
+   "stats": {
+    "h": {
+     "sh": 9,
+     "sot": 3,
+     "co": 5,
+     "xg": null
+    },
+    "a": {
+     "sh": 11,
+     "sot": 5,
+     "co": 5,
+     "xg": null
+    }
+   },
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-11-29T16:02:49Z"
+  },
+  {
+   "id": 1557481,
+   "lg": 39,
+   "home": "Fulham",
+   "away": "Bournemouth",
+   "date": "2026-11-29",
+   "at": "2026-11-29T16:02:48Z",
+   "min": 90,
+   "sh": 1,
+   "sa": 2,
+   "who": "away",
+   "who_name": "Bournemouth",
+   "ratio": 1.25,
+   "P": 0.152,
+   "stats": {
+    "h": {
+     "sh": 6,
+     "sot": 3,
+     "co": 3,
+     "xg": null
+    },
+    "a": {
+     "sh": 11,
+     "sot": 6,
+     "co": 2,
+     "xg": null
+    }
+   },
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-11-29T16:04:20Z"
+  },
+  {
+   "id": 1556714,
+   "lg": 179,
+   "home": "Heart Of Midlothian",
+   "away": "Celtic",
+   "date": "2026-11-29",
+   "at": "2026-11-29T16:17:56Z",
+   "min": 62,
+   "sh": 1,
+   "sa": 1,
+   "who": "both sides",
+   "who_name": "both sides",
+   "ratio": 1.29,
+   "P": 0.422,
+   "stats": {
+    "h": {
+     "sh": 9,
+     "sot": 2,
+     "co": 3,
+     "xg": null
+    },
+    "a": {
+     "sh": 5,
+     "sot": 2,
+     "co": 2,
+     "xg": null
+    }
+   },
+   "result": "open"
+  },
+  {
+   "id": 1584479,
+   "lg": 203,
+   "home": "Fenerbahçe",
+   "away": "Erzurumspor FK",
+   "date": "2026-11-29",
+   "at": "2026-11-29T16:19:26Z",
+   "min": 18,
+   "sh": 0,
+   "sa": 0,
+   "who": "home",
+   "who_name": "Fenerbahçe",
+   "ratio": 1.71,
+   "P": 0.517,
+   "stats": {
+    "h": {
+     "sh": 7,
+     "sot": 3,
+     "co": 1,
+     "xg": null
+    },
+    "a": {
+     "sh": 1,
+     "sot": 0,
+     "co": 0,
+     "xg": null
+    }
+   },
+   "result": "open"
   }
  ],
  "summary": {
@@ -14637,23 +14799,23 @@
     "avg_model_chance": 0.462
    },
    "60-75": {
-    "flags": 64,
-    "wins": 28,
+    "flags": 65,
+    "wins": 29,
     "avg_model_chance": 0.477
    },
    "75+": {
-    "flags": 122,
-    "wins": 36,
-    "avg_model_chance": 0.378
+    "flags": 126,
+    "wins": 38,
+    "avg_model_chance": 0.376
    }
   },
-  "flags": 406,
-  "resolved": 403,
-  "wins": 148,
-  "hit_rate": 0.367,
-  "avg_model_chance": 0.439,
-  "side_flags": 339,
-  "side_scored": 79,
-  "updated": "2026-11-29T14:20:56Z"
+  "flags": 410,
+  "resolved": 408,
+  "wins": 151,
+  "hit_rate": 0.37,
+  "avg_model_chance": 0.438,
+  "side_flags": 342,
+  "side_scored": 80,
+  "updated": "2026-11-29T16:20:57Z"
  }
 }
