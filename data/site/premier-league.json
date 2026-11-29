@@ -3,7 +3,7 @@
  "name": "Premier League",
  "country": "England",
  "season": 2026,
- "updated": "2026-11-29T06:01:20.141436+00:00",
+ "updated": "2026-11-29T09:08:14.303085+00:00",
  "matches_used": 874,
  "fixtures": [
   {
@@ -1757,9 +1757,11 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 4.3,
      "defence_hit_pct": 0.0,
-     "key_out": []
+     "key_out": [
+      "Oscar Bobb"
+     ]
     },
     "away": {
      "goals_lost_pct": 0.0,
@@ -1767,13 +1769,13 @@
      "key_out": []
     }
    },
-   "home_pct": 33.1,
-   "draw_pct": 29.6,
-   "away_pct": 37.3,
-   "xg_home": 1.17,
+   "home_pct": 31.7,
+   "draw_pct": 29.9,
+   "away_pct": 38.4,
+   "xg_home": 1.12,
    "xg_away": 1.25,
-   "over25": 43.5,
-   "btts": 50.2,
+   "over25": 42.2,
+   "btts": 49.1,
    "cards5": 40.9,
    "cards": {
     "exp": 4.21,
@@ -2726,14 +2728,6 @@
        "inv": 25.7
       },
       {
-       "id": 278133,
-       "name": "Oscar Bobb",
-       "pos": "Midfielder",
-       "g": 11.1,
-       "a": 9.0,
-       "inv": 19.1
-      },
-      {
        "id": 336711,
        "name": "Gonzalo García",
        "pos": "Attacker",
@@ -2748,6 +2742,14 @@
        "g": 4.8,
        "a": 9.1,
        "inv": 13.4
+      },
+      {
+       "id": 2920,
+       "name": "T. Castagne",
+       "pos": "Defender",
+       "g": 4.4,
+       "a": 8.8,
+       "inv": 12.8
       }
      ]
     },
@@ -2852,6 +2854,12 @@
       "name": "J. Andersen",
       "type": "Missing Fixture",
       "reason": "Inactive"
+     },
+     {
+      "id": 278133,
+      "name": "O. Bobb",
+      "type": "Missing Fixture",
+      "reason": "Injury"
      },
      {
       "id": 21566,
@@ -8950,8 +8958,8 @@
     },
     "away": {
      "fh": 50.74247844530747,
-     "sh": 55.550248331794336,
-     "any": 78.10515399102628
+     "sh": 55.55024833179435,
+     "any": 78.1051539910263
     },
     "match_fh": 72.22631179945513,
     "match_sh": 81.68220688763593
@@ -9710,9 +9718,11 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 6.0,
      "defence_hit_pct": 0.0,
-     "key_out": []
+     "key_out": [
+      "T. Awoniyi"
+     ]
     },
     "away": {
      "goals_lost_pct": 0.0,
@@ -9720,13 +9730,13 @@
      "key_out": []
     }
    },
-   "home_pct": 46.5,
-   "draw_pct": 22.4,
-   "away_pct": 31.1,
-   "xg_home": 2.06,
+   "home_pct": 43.8,
+   "draw_pct": 23.1,
+   "away_pct": 33.1,
+   "xg_home": 1.94,
    "xg_away": 1.68,
-   "over25": 72.1,
-   "btts": 71.6,
+   "over25": 70.0,
+   "btts": 70.3,
    "cards5": 33.2,
    "cards": {
     "exp": 3.78,
@@ -10644,21 +10654,6 @@
     "home": {
      "scorers": [
       {
-       "id": 8598,
-       "name": "T. Awoniyi",
-       "p": 25.4,
-       "gl": 2,
-       "as": 0,
-       "ap": 9,
-       "price": {
-        "odd": 2.6,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 2.6
-        }
-       }
-      },
-      {
        "id": 20372,
        "name": "J. Rudoni",
        "p": 25.2,
@@ -10670,6 +10665,21 @@
         "bookie": "Bet365",
         "books": {
          "Bet365": 3.4
+        }
+       }
+      },
+      {
+       "id": 33462,
+       "name": "T. Sakamoto",
+       "p": 21.4,
+       "gl": 2,
+       "as": 0,
+       "ap": 7,
+       "price": {
+        "odd": 4.75,
+        "bookie": "Bet365",
+        "books": {
+         "Bet365": 4.75
         }
        }
       }
@@ -10709,14 +10719,6 @@
        "inv": 41.2
       },
       {
-       "id": 8598,
-       "name": "T. Awoniyi",
-       "pos": "Attacker",
-       "g": 25.4,
-       "a": 5.3,
-       "inv": 29.4
-      },
-      {
        "id": 33462,
        "name": "T. Sakamoto",
        "pos": "Midfielder",
@@ -10731,6 +10733,14 @@
        "g": 9.5,
        "a": 18.5,
        "inv": 26.2
+      },
+      {
+       "id": 421875,
+       "name": "S. Cherif",
+       "pos": "Attacker",
+       "g": 18.5,
+       "a": 5.4,
+       "inv": 22.9
       }
      ]
     },
@@ -10825,10 +10835,40 @@
    "injuries": {
     "home": [
      {
+      "id": 162414,
+      "name": "A. Amenda",
+      "type": "Missing Fixture",
+      "reason": "Calf Injury"
+     },
+     {
+      "id": 8598,
+      "name": "T. Awoniyi",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 19984,
+      "name": "J. Eccles",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 17714,
+      "name": "L. Woolfenden",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
       "id": 427,
       "name": "H. Wright",
       "type": "Missing Fixture",
-      "reason": "Muscle Bruise"
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 475575,
+      "name": "C. Yirenkyi",
+      "type": "Questionable",
+      "reason": "Injury"
      }
     ],
     "away": []
@@ -13233,12 +13273,12 @@
      "any": 80.71699303296064
     },
     "away": {
-     "fh": 45.58524572670475,
-     "sh": 48.580327839292515,
+     "fh": 45.58524572670476,
+     "sh": 48.5803278392925,
      "any": 72.02011174561702
     },
-    "match_fh": 75.92604967116945,
-    "match_sh": 77.58837362474284
+    "match_fh": 75.92604967116947,
+    "match_sh": 77.58837362474283
    },
    "players": {
     "home": {
