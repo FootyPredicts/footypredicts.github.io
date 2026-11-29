@@ -14389,7 +14389,10 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-11-29T14:01:19Z"
   },
   {
    "id": 1563295,
@@ -14419,7 +14422,17 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "win",
+   "goals": [
+    {
+     "min": 15,
+     "side": "home",
+     "player": "Joseph Amankwaah Opoku",
+     "own": false
+    }
+   ],
+   "by_flagged_side": true,
+   "resolved_at": "2026-11-29T14:01:19Z"
   },
   {
    "id": 1550215,
@@ -14449,18 +14462,177 @@
      "xg": null
     }
    },
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-11-29T14:01:19Z"
+  },
+  {
+   "id": 1552237,
+   "lg": 88,
+   "home": "Feyenoord",
+   "away": "Ajax",
+   "date": "2026-11-29",
+   "at": "2026-11-29T14:01:19Z",
+   "min": 22,
+   "sh": 1,
+   "sa": 1,
+   "who": "away",
+   "who_name": "Ajax",
+   "ratio": 1.26,
+   "P": 0.414,
+   "stats": {
+    "h": {
+     "sh": 3,
+     "sot": 2,
+     "co": 2,
+     "xg": null
+    },
+    "a": {
+     "sh": 5,
+     "sot": 4,
+     "co": 0,
+     "xg": null
+    }
+   },
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-11-29T14:17:55Z"
+  },
+  {
+   "id": 1558696,
+   "lg": 144,
+   "home": "St. Truiden",
+   "away": "Genk",
+   "date": "2026-11-29",
+   "at": "2026-11-29T14:04:20Z",
+   "min": 76,
+   "sh": 2,
+   "sa": 3,
+   "who": "home",
+   "who_name": "St. Truiden",
+   "ratio": 1.53,
+   "P": 0.479,
+   "stats": {
+    "h": {
+     "sh": 14,
+     "sot": 5,
+     "co": 4,
+     "xg": null
+    },
+    "a": {
+     "sh": 8,
+     "sot": 3,
+     "co": 2,
+     "xg": null
+    }
+   },
    "result": "open"
+  },
+  {
+   "id": 1576243,
+   "lg": 79,
+   "home": "Eintracht Braunschweig",
+   "away": "VfL Wolfsburg",
+   "date": "2026-11-29",
+   "at": "2026-11-29T14:05:51Z",
+   "min": 78,
+   "sh": 0,
+   "sa": 0,
+   "who": "home",
+   "who_name": "Eintracht Braunschweig",
+   "ratio": 1.56,
+   "P": 0.484,
+   "stats": {
+    "h": {
+     "sh": 7,
+     "sot": 3,
+     "co": 1,
+     "xg": null
+    },
+    "a": {
+     "sh": 14,
+     "sot": 3,
+     "co": 2,
+     "xg": null
+    }
+   },
+   "result": "open"
+  },
+  {
+   "id": 1576248,
+   "lg": 79,
+   "home": "1. FC Magdeburg",
+   "away": "Energie Cottbus",
+   "date": "2026-11-29",
+   "at": "2026-11-29T14:07:21Z",
+   "min": 71,
+   "sh": 1,
+   "sa": 0,
+   "who": "both sides",
+   "who_name": "both sides",
+   "ratio": 1.43,
+   "P": 0.454,
+   "stats": {
+    "h": {
+     "sh": 16,
+     "sot": 6,
+     "co": 4,
+     "xg": null
+    },
+    "a": {
+     "sh": 9,
+     "sot": 1,
+     "co": 4,
+     "xg": null
+    }
+   },
+   "result": "open"
+  },
+  {
+   "id": 1576244,
+   "lg": 79,
+   "home": "SpVgg Greuther Fürth",
+   "away": "Arminia Bielefeld",
+   "date": "2026-11-29",
+   "at": "2026-11-29T14:08:52Z",
+   "min": 81,
+   "sh": 0,
+   "sa": 0,
+   "who": "home",
+   "who_name": "SpVgg Greuther Fürth",
+   "ratio": 1.3,
+   "P": 0.404,
+   "stats": {
+    "h": {
+     "sh": 10,
+     "sot": 2,
+     "co": 4,
+     "xg": null
+    },
+    "a": {
+     "sh": 9,
+     "sot": 4,
+     "co": 7,
+     "xg": null
+    }
+   },
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-11-29T14:20:56Z"
   }
  ],
  "summary": {
   "by_minute": {
    "0-30": {
-    "flags": 65,
-    "wins": 18,
+    "flags": 68,
+    "wins": 19,
     "avg_model_chance": 0.462
    },
    "30-60": {
-    "flags": 148,
+    "flags": 149,
     "wins": 65,
     "avg_model_chance": 0.462
    },
@@ -14470,18 +14642,18 @@
     "avg_model_chance": 0.477
    },
    "75+": {
-    "flags": 121,
+    "flags": 122,
     "wins": 36,
     "avg_model_chance": 0.378
    }
   },
-  "flags": 401,
-  "resolved": 398,
-  "wins": 147,
-  "hit_rate": 0.369,
+  "flags": 406,
+  "resolved": 403,
+  "wins": 148,
+  "hit_rate": 0.367,
   "avg_model_chance": 0.439,
-  "side_flags": 334,
-  "side_scored": 78,
-  "updated": "2026-11-29T12:21:01Z"
+  "side_flags": 339,
+  "side_scored": 79,
+  "updated": "2026-11-29T14:20:56Z"
  }
 }
