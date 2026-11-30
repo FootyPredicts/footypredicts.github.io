@@ -3,7 +3,7 @@
  "name": "Premier League",
  "country": "England",
  "season": 2026,
- "updated": "2026-11-30T16:08:26.355383+00:00",
+ "updated": "2026-11-30T16:38:24.170786+00:00",
  "matches_used": 880,
  "fixtures": [
   {
@@ -1350,7 +1350,7 @@
      "key_out": []
     },
     "away": {
-     "goals_lost_pct": 15.5,
+     "goals_lost_pct": 18.4,
      "defence_hit_pct": 4.0,
      "key_out": [
       "B. Brobbey",
@@ -1359,13 +1359,13 @@
      ]
     }
    },
-   "home_pct": 66.9,
-   "draw_pct": 22.4,
-   "away_pct": 10.7,
+   "home_pct": 67.5,
+   "draw_pct": 22.3,
+   "away_pct": 10.3,
    "xg_home": 1.89,
-   "xg_away": 0.62,
-   "over25": 46.0,
-   "btts": 40.2,
+   "xg_away": 0.6,
+   "over25": 45.4,
+   "btts": 39.2,
    "cards5": 40.2,
    "cards": {
     "exp": 4.18,
@@ -2331,21 +2331,6 @@
     "away": {
      "scorers": [
       {
-       "id": 20638,
-       "name": "E. Le Fée",
-       "p": 11.6,
-       "gl": 3,
-       "as": 1,
-       "ap": 11,
-       "price": {
-        "odd": 7.0,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 7.0
-        }
-       }
-      },
-      {
        "id": 84087,
        "name": "W. Isidor",
        "p": 7.5,
@@ -2357,6 +2342,21 @@
         "bookie": "Bet365",
         "books": {
          "Bet365": 4.5
+        }
+       }
+      },
+      {
+       "id": 336659,
+       "name": "C. Talbi",
+       "p": 6.6,
+       "gl": 0,
+       "as": 0,
+       "ap": 5,
+       "price": {
+        "odd": 7.0,
+        "bookie": "Bet365",
+        "books": {
+         "Bet365": 7.0
         }
        }
       }
@@ -2388,14 +2388,6 @@
      },
      "cap": [
       {
-       "id": 20638,
-       "name": "E. Le Fée",
-       "pos": "Midfielder",
-       "g": 11.6,
-       "a": 6.3,
-       "inv": 17.2
-      },
-      {
        "id": 311543,
        "name": "N. Angulo",
        "pos": "Midfielder",
@@ -2418,6 +2410,14 @@
        "g": 7.5,
        "a": 1.9,
        "inv": 9.3
+      },
+      {
+       "id": 365331,
+       "name": "N. Sadiki",
+       "pos": "Midfielder",
+       "g": 3.9,
+       "a": 2.2,
+       "inv": 6.0
       }
      ]
     }
@@ -2481,6 +2481,12 @@
       "reason": "Muscle Injury"
      },
      {
+      "id": 20638,
+      "name": "E. Le Fee",
+      "type": "Missing Fixture",
+      "reason": "Injury"
+     },
+     {
       "id": 264,
       "name": "T. Meunier",
       "type": "Missing Fixture",
@@ -2499,10 +2505,10 @@
       "reason": "Calf Injury"
      },
      {
-      "id": 20638,
-      "name": "E. Le Fee",
+      "id": 6168,
+      "name": "O. Alderete",
       "type": "Questionable",
-      "reason": "Injury"
+      "reason": "Illness"
      }
     ]
    },
