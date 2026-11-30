@@ -21,6 +21,9 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 # The public "How we did" page lists each match with a tick or cross but shows NO accuracy percentages or totals.
 # Run locally with SHOW_TRACK_RECORD=1 to build the full version (percentages, markets, leagues) for yourself only.
 SHOW_TRACK_RECORD = os.environ.get("SHOW_TRACK_RECORD") == "1"
+# The "How we did" page is switched off (hidden from the menu, not built, not in the sitemap).
+# Set SHOW_HOW_WE_DID=1 (or SHOW_TRACK_RECORD=1) to bring it back.
+HOW_WE_DID_ON = os.environ.get("SHOW_HOW_WE_DID") == "1" or SHOW_TRACK_RECORD
 SITE_DATA = os.path.join(BASE_DIR, "data", "site")
 OUT_DIR = os.path.join(BASE_DIR, "docs")
 # Public address of the site (used for sharing previews and the sitemap). Change if you buy a domain.
@@ -936,7 +939,8 @@ def league_nav(leagues, current, prefix):
     links.append(f'<a href="{prefix}superfan/" class="lg{" on" if current == "superfan" else ""}">Superfan</a>')
     links.append(f'<a href="{prefix}quiz/" class="lg{" on" if current == "quiz" else ""}">Daily quiz</a>')
     links.append(f'<a href="{prefix}fantasy/" class="lg{" on" if current == "fantasy" else ""}">Fantasy captains</a>')
-    links.append(f'<a href="{prefix}track-record/" class="lg lg-tr{" on" if current == "track-record" else ""}">How we did</a>')
+    if HOW_WE_DID_ON:
+        links.append(f'<a href="{prefix}track-record/" class="lg lg-tr{" on" if current == "track-record" else ""}">How we did</a>')
     return '<nav class="leagues" aria-label="Leagues">' + "".join(links) + "</nav>"
 
 
@@ -1666,9 +1670,13 @@ def build():
                 "", pick_of_day(leagues) + quiz_promo(leagues) + "".join(sections), "", "")
     with open(os.path.join(OUT_DIR, "index.html"), "w", encoding="utf-8") as fh:
         fh.write(html)
-    os.makedirs(os.path.join(OUT_DIR, "track-record"), exist_ok=True)
-    with open(os.path.join(OUT_DIR, "track-record", "index.html"), "w", encoding="utf-8") as fh:
-        fh.write(track_record_page(leagues, upd))
+    if HOW_WE_DID_ON:
+        os.makedirs(os.path.join(OUT_DIR, "track-record"), exist_ok=True)
+        with open(os.path.join(OUT_DIR, "track-record", "index.html"), "w", encoding="utf-8") as fh:
+            fh.write(track_record_page(leagues, upd))
+    else:
+        import shutil
+        shutil.rmtree(os.path.join(OUT_DIR, "track-record"), ignore_errors=True)
     os.makedirs(os.path.join(OUT_DIR, "scores"), exist_ok=True)
     with open(os.path.join(OUT_DIR, "scores", "index.html"), "w", encoding="utf-8") as fh:
         fh.write(page("Live football scores today, every league | FootyPredicts",
@@ -1727,7 +1735,7 @@ def build():
     with open(os.path.join(OUT_DIR, "responsible-gambling", "index.html"), "w", encoding="utf-8") as fh:
         fh.write(responsible_page(leagues))
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    paths = ["", "scores/", "superfan/"] + ["club/" + c["slug"] + "/" for c in clubs.values()] + [d["league"] + "/" for d in leagues] + ["live/", "quiz/", "fantasy/", "track-record/", "responsible-gambling/"]
+    paths = ["", "scores/", "superfan/"] + ["club/" + c["slug"] + "/" for c in clubs.values()] + [d["league"] + "/" for d in leagues] + ["live/", "quiz/", "fantasy/"] + (["track-record/"] if HOW_WE_DID_ON else []) + ["responsible-gambling/"]
     with open(os.path.join(OUT_DIR, "sitemap.xml"), "w", encoding="utf-8") as fh:
         fh.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                  + "".join(f"  <url><loc>{SITE_URL}{x}</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq></url>\n" for x in paths)
