@@ -3,7 +3,7 @@
  "name": "Ligue 1",
  "country": "France",
  "season": 2026,
- "updated": "2026-11-30T16:38:38.063470+00:00",
+ "updated": "2026-11-30T16:58:35.709596+00:00",
  "matches_used": 723,
  "fixtures": [
   {
@@ -955,10 +955,10 @@
       {
        "id": 203428,
        "name": "J. Russell-Rowe",
-       "p": 19.4,
+       "p": 18.4,
        "gl": 3,
        "as": 0,
-       "ap": 11,
+       "ap": 12,
        "price": {
         "odd": 4.0,
         "bookie": "Bet365",
@@ -972,19 +972,19 @@
       {
        "id": 416901,
        "name": "N. Sigur",
-       "p": 30.7,
+       "p": 29.0,
        "yc": 4,
        "rc": 0,
-       "ap": 8,
+       "ap": 9,
        "price": null
       },
       {
        "id": 50956,
        "name": "C. Cásseres",
-       "p": 21.8,
+       "p": 20.5,
        "yc": 3,
        "rc": 0,
-       "ap": 11,
+       "ap": 12,
        "price": null
       }
      ],
@@ -1006,25 +1006,25 @@
        "id": 50956,
        "name": "C. Cásseres",
        "pos": "Midfielder",
-       "g": 3.9,
-       "a": 28.0,
-       "inv": 30.8
+       "g": 3.6,
+       "a": 26.5,
+       "inv": 29.2
       },
       {
        "id": 386277,
        "name": "T. Jørgensen",
        "pos": "Midfielder",
-       "g": 16.0,
-       "a": 7.3,
-       "inv": 22.2
+       "g": 17.7,
+       "a": 6.9,
+       "inv": 23.3
       },
       {
        "id": 203428,
        "name": "J. Russell-Rowe",
        "pos": "Attacker",
-       "g": 19.4,
-       "a": 2.5,
-       "inv": 21.4
+       "g": 18.4,
+       "a": 2.4,
+       "inv": 20.4
       }
      ]
     },
@@ -2497,10 +2497,10 @@
       {
        "id": 137302,
        "name": "C. Archer",
-       "p": 25.1,
+       "p": 23.5,
        "gl": 6,
        "as": 0,
-       "ap": 9,
+       "ap": 10,
        "price": {
         "odd": 4.33,
         "bookie": "Bet365",
@@ -2555,16 +2555,8 @@
        "id": 137302,
        "name": "C. Archer",
        "pos": "Attacker",
-       "g": 25.1,
-       "a": 2.8,
-       "inv": 27.1
-      },
-      {
-       "id": 84082,
-       "name": "R. Faivre",
-       "pos": "Attacker",
-       "g": 14.0,
-       "a": 13.3,
+       "g": 23.5,
+       "a": 2.6,
        "inv": 25.5
       },
       {
@@ -2574,6 +2566,14 @@
        "g": 16.3,
        "a": 10.8,
        "inv": 25.4
+      },
+      {
+       "id": 84082,
+       "name": "R. Faivre",
+       "pos": "Attacker",
+       "g": 13.9,
+       "a": 12.7,
+       "inv": 24.8
       },
       {
        "id": 326073,
@@ -3100,11 +3100,9 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 3.6,
+     "goals_lost_pct": 3.0,
      "defence_hit_pct": 0.0,
-     "key_out": [
-      "S. Idumbo-Muzambo"
-     ]
+     "key_out": []
     },
     "away": {
      "goals_lost_pct": 0.0,
@@ -3112,13 +3110,13 @@
      "key_out": []
     }
    },
-   "home_pct": 71.2,
-   "draw_pct": 18.8,
-   "away_pct": 10.0,
-   "xg_home": 2.26,
+   "home_pct": 71.5,
+   "draw_pct": 18.7,
+   "away_pct": 9.9,
+   "xg_home": 2.28,
    "xg_away": 0.74,
-   "over25": 57.7,
-   "btts": 47.4,
+   "over25": 58.0,
+   "btts": 47.5,
    "cards5": 29.0,
    "cards": {
     "exp": 3.58,
@@ -3978,22 +3976,31 @@
        }
       },
       {
-       "id": 374361,
-       "name": "E. Diop",
-       "p": 23.0,
-       "gl": 3,
+       "id": 161622,
+       "name": "M. Abline",
+       "p": 25.7,
+       "gl": 2,
        "as": 1,
-       "ap": 6,
+       "ap": 11,
        "price": {
-        "odd": 3.5,
+        "odd": 1.91,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.5
+         "Bet365": 1.91
         }
        }
       }
      ],
      "bookings": [
+      {
+       "id": 291649,
+       "name": "Vanderson",
+       "p": 25.0,
+       "yc": 4,
+       "rc": 0,
+       "ap": 12,
+       "price": null
+      },
       {
        "id": 109,
        "name": "A. Golovin",
@@ -4002,21 +4009,12 @@
        "rc": 0,
        "ap": 10,
        "price": null
-      },
-      {
-       "id": 374058,
-       "name": "L. Camara",
-       "p": 21.8,
-       "yc": 3,
-       "rc": 0,
-       "ap": 11,
-       "price": null
       }
      ],
      "defender": {
       "id": 291649,
       "name": "Vanderson",
-      "sot": 3
+      "sot": 4
      },
      "cap": [
       {
@@ -4036,20 +4034,20 @@
        "inv": 39.6
       },
       {
-       "id": 374361,
-       "name": "E. Diop",
-       "pos": "Midfielder",
-       "g": 23.0,
-       "a": 15.1,
-       "inv": 34.7
-      },
-      {
        "id": 161622,
        "name": "M. Abline",
        "pos": "Attacker",
-       "g": 21.1,
-       "a": 13.6,
-       "inv": 31.9
+       "g": 25.7,
+       "a": 13.0,
+       "inv": 35.4
+      },
+      {
+       "id": 374361,
+       "name": "E. Diop",
+       "pos": "Midfielder",
+       "g": 20.4,
+       "a": 13.3,
+       "inv": 31.0
       }
      ]
     },
@@ -4058,8 +4056,8 @@
       {
        "id": 193188,
        "name": "A. El Ouazzani",
-       "p": 16.4,
-       "gl": 4,
+       "p": 14.1,
+       "gl": 3,
        "as": 2,
        "ap": 10,
        "price": {
@@ -4116,9 +4114,9 @@
        "id": 193188,
        "name": "A. El Ouazzani",
        "pos": "Attacker",
-       "g": 16.4,
+       "g": 14.1,
        "a": 10.4,
-       "inv": 25.1
+       "inv": 23.0
       },
       {
        "id": 37652,
@@ -6936,17 +6934,17 @@
        }
       },
       {
-       "id": 608142,
-       "name": "A. Bourabaa",
-       "p": 15.3,
-       "gl": 3,
-       "as": 2,
-       "ap": 5,
+       "id": 4743,
+       "name": "D. Guèye",
+       "p": 9.0,
+       "gl": 1,
+       "as": 0,
+       "ap": 12,
        "price": {
-        "odd": 10.0,
+        "odd": 4.0,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 10.0
+         "Bet365": 4.0
         }
        }
       }
@@ -6978,14 +6976,6 @@
      },
      "cap": [
       {
-       "id": 608142,
-       "name": "A. Bourabaa",
-       "pos": "Midfielder",
-       "g": 15.3,
-       "a": 15.8,
-       "inv": 28.7
-      },
-      {
        "id": 85558,
        "name": "L. Mafouta",
        "pos": "Attacker",
@@ -7008,6 +6998,14 @@
        "g": 4.1,
        "a": 7.8,
        "inv": 11.5
+      },
+      {
+       "id": 4743,
+       "name": "D. Guèye",
+       "pos": "Attacker",
+       "g": 9.0,
+       "a": 2.0,
+       "inv": 10.8
       }
      ]
     }
@@ -7149,7 +7147,7 @@
    "away_pct": 10.7,
    "xg_home": 2.34,
    "xg_away": 0.82,
-   "over25": 61.1,
+   "over25": 61.2,
    "btts": 51.1,
    "cards5": 34.6,
    "cards": {
@@ -9725,10 +9723,10 @@
       {
        "id": 519,
        "name": "C. Tolisso",
-       "p": 18.5,
+       "p": 17.5,
        "gl": 2,
        "as": 3,
-       "ap": 11,
+       "ap": 12,
        "price": {
         "odd": 3.4,
         "bookie": "Bet365",
@@ -9742,10 +9740,10 @@
       {
        "id": 519,
        "name": "C. Tolisso",
-       "p": 15.7,
+       "p": 14.9,
        "yc": 2,
        "rc": 0,
-       "ap": 11,
+       "ap": 12,
        "price": null
       },
       {
@@ -9759,9 +9757,9 @@
       }
      ],
      "defender": {
-      "id": 7147,
-      "name": "F. Bacher",
-      "sot": 3
+      "id": 396380,
+      "name": "Z. Athekame",
+      "sot": 4
      },
      "cap": [
       {
@@ -9773,14 +9771,6 @@
        "inv": 40.9
       },
       {
-       "id": 519,
-       "name": "C. Tolisso",
-       "pos": "Midfielder",
-       "g": 18.5,
-       "a": 22.4,
-       "inv": 36.8
-      },
-      {
        "id": 66387,
        "name": "P. Šulc",
        "pos": "Midfielder",
@@ -9789,12 +9779,20 @@
        "inv": 35.8
       },
       {
+       "id": 519,
+       "name": "C. Tolisso",
+       "pos": "Midfielder",
+       "g": 17.5,
+       "a": 21.3,
+       "inv": 35.1
+      },
+      {
        "id": 396380,
        "name": "Z. Athekame",
        "pos": "Defender",
-       "g": 11.4,
-       "a": 21.6,
-       "inv": 30.6
+       "g": 11.7,
+       "a": 20.4,
+       "inv": 29.7
       }
      ]
     }
@@ -10835,10 +10833,10 @@
       {
        "id": 22015,
        "name": "B. Dia",
-       "p": 20.4,
+       "p": 19.9,
        "gl": 6,
        "as": 0,
-       "ap": 9,
+       "ap": 10,
        "price": {
         "odd": 2.1,
         "bookie": "Bet365",
@@ -10886,9 +10884,9 @@
        "id": 22015,
        "name": "B. Dia",
        "pos": "Attacker",
-       "g": 20.4,
-       "a": 2.4,
-       "inv": 22.3
+       "g": 19.9,
+       "a": 2.3,
+       "inv": 21.7
       },
       {
        "id": 40403,
@@ -12471,10 +12469,10 @@
       {
        "id": 9363,
        "name": "Igor Paixão",
-       "p": 19.8,
-       "gl": 3,
+       "p": 21.9,
+       "gl": 4,
        "as": 1,
-       "ap": 10,
+       "ap": 11,
        "price": {
         "odd": 2.88,
         "bookie": "Bet365",
@@ -12488,19 +12486,19 @@
       {
        "id": 1138,
        "name": "T. Weah",
-       "p": 23.0,
+       "p": 21.7,
        "yc": 3,
        "rc": 0,
-       "ap": 10,
+       "ap": 11,
        "price": null
       },
       {
        "id": 354298,
        "name": "T. Nnadi",
-       "p": 17.5,
+       "p": 16.8,
        "yc": 2,
        "rc": 0,
-       "ap": 8,
+       "ap": 9,
        "price": null
       }
      ],
@@ -12522,17 +12520,17 @@
        "id": 9363,
        "name": "Igor Paixão",
        "pos": "Midfielder",
-       "g": 19.8,
-       "a": 9.6,
-       "inv": 27.5
+       "g": 21.9,
+       "a": 9.0,
+       "inv": 29.0
       },
       {
        "id": 412,
        "name": "A. Harit",
        "pos": "Midfielder",
-       "g": 16.3,
-       "a": 9.0,
-       "inv": 23.8
+       "g": 15.4,
+       "a": 13.6,
+       "inv": 27.0
       },
       {
        "id": 2284,
@@ -12600,7 +12598,7 @@
      "defender": {
       "id": 668717,
       "name": "X. Mandza Tsiendi",
-      "sot": 1
+      "sot": 2
      },
      "cap": [
       {
@@ -13949,10 +13947,10 @@
       {
        "id": 137302,
        "name": "C. Archer",
-       "p": 36.3,
+       "p": 34.2,
        "gl": 6,
        "as": 0,
-       "ap": 9,
+       "ap": 10,
        "price": {
         "odd": 3.0,
         "bookie": "Bet365",
@@ -14007,16 +14005,8 @@
        "id": 137302,
        "name": "C. Archer",
        "pos": "Attacker",
-       "g": 36.3,
-       "a": 4.3,
-       "inv": 39.0
-      },
-      {
-       "id": 84082,
-       "name": "R. Faivre",
-       "pos": "Attacker",
-       "g": 21.0,
-       "a": 20.0,
+       "g": 34.2,
+       "a": 4.0,
        "inv": 36.8
       },
       {
@@ -14026,6 +14016,14 @@
        "g": 24.3,
        "a": 16.4,
        "inv": 36.7
+      },
+      {
+       "id": 84082,
+       "name": "R. Faivre",
+       "pos": "Attacker",
+       "g": 20.8,
+       "a": 19.0,
+       "inv": 35.9
       },
       {
        "id": 326073,
@@ -14057,10 +14055,10 @@
       {
        "id": 203428,
        "name": "J. Russell-Rowe",
-       "p": 31.0,
+       "p": 29.6,
        "gl": 3,
        "as": 0,
-       "ap": 11,
+       "ap": 12,
        "price": {
         "odd": 2.62,
         "bookie": "Bet365",
@@ -14074,19 +14072,19 @@
       {
        "id": 416901,
        "name": "N. Sigur",
-       "p": 30.7,
+       "p": 29.0,
        "yc": 4,
        "rc": 0,
-       "ap": 8,
+       "ap": 9,
        "price": null
       },
       {
        "id": 50956,
        "name": "C. Cásseres",
-       "p": 21.8,
+       "p": 20.5,
        "yc": 3,
        "rc": 0,
-       "ap": 11,
+       "ap": 12,
        "price": null
       }
      ],
@@ -14108,25 +14106,25 @@
        "id": 50956,
        "name": "C. Cásseres",
        "pos": "Midfielder",
-       "g": 6.5,
-       "a": 43.2,
-       "inv": 46.9
+       "g": 6.2,
+       "a": 41.2,
+       "inv": 44.8
       },
       {
        "id": 386277,
        "name": "T. Jørgensen",
        "pos": "Midfielder",
-       "g": 25.9,
-       "a": 12.3,
-       "inv": 35.1
+       "g": 28.4,
+       "a": 11.6,
+       "inv": 36.7
       },
       {
        "id": 203428,
        "name": "J. Russell-Rowe",
        "pos": "Attacker",
-       "g": 31.0,
-       "a": 4.3,
-       "inv": 34.0
+       "g": 29.6,
+       "a": 4.1,
+       "inv": 32.5
       }
      ]
     }
