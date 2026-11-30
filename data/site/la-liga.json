@@ -3,7 +3,7 @@
  "name": "La Liga",
  "country": "Spain",
  "season": 2026,
- "updated": "2026-11-30T17:38:24.401107+00:00",
+ "updated": "2026-11-30T18:08:22.688248+00:00",
  "matches_used": 898,
  "fixtures": [
   {
@@ -33,20 +33,20 @@
      ]
     },
     "away": {
-     "goals_lost_pct": 0.9,
+     "goals_lost_pct": 0.3,
      "defence_hit_pct": 4.0,
      "key_out": [
       "D. Dakonam"
      ]
     }
    },
-   "home_pct": 42.2,
+   "home_pct": 42.1,
    "draw_pct": 35.6,
-   "away_pct": 22.2,
+   "away_pct": 22.3,
    "xg_home": 1.01,
    "xg_away": 0.66,
-   "over25": 23.5,
-   "btts": 31.7,
+   "over25": 23.6,
+   "btts": 31.8,
    "cards5": 60.3,
    "cards": {
     "exp": 5.42,
@@ -1246,16 +1246,10 @@
     ],
     "away": [
      {
-      "id": 46813,
-      "name": "A. Abqar",
+      "id": 733,
+      "name": "D. Carvajal",
       "type": "Missing Fixture",
-      "reason": "Knee Injury"
-     },
-     {
-      "id": 316516,
-      "name": "S. Boselli",
-      "type": "Missing Fixture",
-      "reason": "Leg Injury"
+      "reason": "Muscle Injury"
      },
      {
       "id": 47250,
@@ -1274,12 +1268,6 @@
       "name": "C. Uche",
       "type": "Missing Fixture",
       "reason": "Knee Injury"
-     },
-     {
-      "id": 733,
-      "name": "D. Carvajal",
-      "type": "Questionable",
-      "reason": "Muscle Injury"
      }
     ]
    },
@@ -1820,28 +1808,28 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 5.4,
-     "defence_hit_pct": 4.0,
+     "goals_lost_pct": 5.6,
+     "defence_hit_pct": 6.0,
      "key_out": [
-      "J. Aramburu"
+      "J. Aramburu",
+      "Zubeldia"
      ]
     },
     "away": {
-     "goals_lost_pct": 5.7,
-     "defence_hit_pct": 4.0,
+     "goals_lost_pct": 5.0,
+     "defence_hit_pct": 0.0,
      "key_out": [
-      "I. Konaté",
       "J. Bellingham"
      ]
     }
    },
-   "home_pct": 18.2,
-   "draw_pct": 20.8,
-   "away_pct": 61.0,
-   "xg_home": 1.19,
-   "xg_away": 2.26,
-   "over25": 67.0,
-   "btts": 62.9,
+   "home_pct": 16.6,
+   "draw_pct": 20.1,
+   "away_pct": 63.2,
+   "xg_home": 1.14,
+   "xg_away": 2.33,
+   "over25": 67.2,
+   "btts": 61.9,
    "cards5": 51.2,
    "cards": {
     "exp": 4.83,
@@ -2936,21 +2924,21 @@
      ],
      "bookings": [
       {
+       "id": 1145,
+       "name": "I. Konaté",
+       "p": 28.4,
+       "yc": 5,
+       "rc": 0,
+       "ap": 13,
+       "price": null
+      },
+      {
        "id": 762,
        "name": "Vinícius Júnior",
        "p": 21.6,
        "yc": 2,
        "rc": 1,
        "ap": 10,
-       "price": null
-      },
-      {
-       "id": 361497,
-       "name": "D. Huijsen",
-       "p": 20.4,
-       "yc": 2,
-       "rc": 1,
-       "ap": 12,
        "price": null
       }
      ],
@@ -3020,15 +3008,15 @@
       "name": "A. Odriozola",
       "type": "Missing Fixture",
       "reason": "Knee Injury"
+     },
+     {
+      "id": 47314,
+      "name": "I. Zubeldia",
+      "type": "Questionable",
+      "reason": "Illness"
      }
     ],
     "away": [
-     {
-      "id": 283,
-      "name": "T. Alexander-Arnold",
-      "type": "Missing Fixture",
-      "reason": "Illness"
-     },
      {
       "id": 341640,
       "name": "R. Asencio",
@@ -3046,12 +3034,6 @@
       "name": "Endrick",
       "type": "Missing Fixture",
       "reason": "Groin Injury"
-     },
-     {
-      "id": 1145,
-      "name": "I. Konate",
-      "type": "Missing Fixture",
-      "reason": "Yellow Cards"
      },
      {
       "id": 10009,
@@ -3584,9 +3566,10 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 6.2,
-     "defence_hit_pct": 4.0,
+     "goals_lost_pct": 6.3,
+     "defence_hit_pct": 6.0,
      "key_out": [
+      "A. Christensen",
       "Fermín",
       "X. Espart"
      ]
@@ -3599,13 +3582,13 @@
      ]
     }
    },
-   "home_pct": 64.1,
-   "draw_pct": 19.2,
-   "away_pct": 16.7,
-   "xg_home": 2.48,
-   "xg_away": 1.23,
-   "over25": 71.5,
-   "btts": 65.3,
+   "home_pct": 63.6,
+   "draw_pct": 19.3,
+   "away_pct": 17.2,
+   "xg_home": 2.47,
+   "xg_away": 1.25,
+   "over25": 71.9,
+   "btts": 65.9,
    "cards5": 42.5,
    "cards": {
     "exp": 4.31,
@@ -4825,12 +4808,6 @@
    "injuries": {
     "home": [
      {
-      "id": 161928,
-      "name": "A. Balde",
-      "type": "Missing Fixture",
-      "reason": "Ankle Injury"
-     },
-     {
       "id": 338958,
       "name": "R. Bardghji",
       "type": "Missing Fixture",
@@ -4841,6 +4818,12 @@
       "name": "M. Bernal",
       "type": "Missing Fixture",
       "reason": "Injury"
+     },
+     {
+      "id": 538,
+      "name": "F. de Jong",
+      "type": "Missing Fixture",
+      "reason": "Calf Injury"
      },
      {
       "id": 568001,
@@ -4855,10 +4838,10 @@
       "reason": "Red Card"
      },
      {
-      "id": 538,
-      "name": "F. de Jong",
+      "id": 2282,
+      "name": "A. Christensen",
       "type": "Questionable",
-      "reason": "Injury"
+      "reason": "Elbow Injury"
      }
     ],
     "away": [
