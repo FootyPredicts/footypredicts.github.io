@@ -15176,7 +15176,10 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-11-30T02:02:22Z"
   },
   {
    "id": 1575549,
@@ -15206,7 +15209,10 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-11-30T02:02:22Z"
   },
   {
    "id": 1552833,
@@ -15236,25 +15242,28 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-11-30T02:02:22Z"
   }
  ],
  "summary": {
   "by_minute": {
    "0-30": {
-    "flags": 77,
-    "wins": 20,
-    "avg_model_chance": 0.46
-   },
-   "30-60": {
-    "flags": 151,
-    "wins": 67,
+    "flags": 70,
+    "wins": 19,
     "avg_model_chance": 0.462
    },
+   "30-60": {
+    "flags": 153,
+    "wins": 67,
+    "avg_model_chance": 0.461
+   },
    "60-75": {
-    "flags": 74,
-    "wins": 37,
-    "avg_model_chance": 0.476
+    "flags": 67,
+    "wins": 31,
+    "avg_model_chance": 0.475
    },
    "75+": {
     "flags": 132,
@@ -15263,12 +15272,12 @@
    }
   },
   "flags": 422,
-  "resolved": 419,
+  "resolved": 422,
   "wins": 157,
-  "hit_rate": 0.375,
+  "hit_rate": 0.372,
   "avg_model_chance": 0.437,
-  "side_flags": 351,
+  "side_flags": 354,
   "side_scored": 82,
-  "updated": "2026-11-29T21:01:05Z"
+  "updated": "2026-11-30T03:56:35Z"
  }
 }
