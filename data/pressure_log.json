@@ -15520,7 +15520,10 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-02T08:06:03Z"
   },
   {
    "id": 1564443,
@@ -15550,7 +15553,10 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-02T08:06:04Z"
   },
   {
    "id": 1564448,
@@ -15580,7 +15586,17 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "win",
+   "goals": [
+    {
+     "min": 43,
+     "side": "home",
+     "player": "Louie Sibley",
+     "own": false
+    }
+   ],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-02T08:06:04Z"
   },
   {
    "id": 1563888,
@@ -15610,7 +15626,17 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "win",
+   "goals": [
+    {
+     "min": 42,
+     "side": "home",
+     "player": "Charlie Lakin",
+     "own": false
+    }
+   ],
+   "by_flagged_side": true,
+   "resolved_at": "2026-12-02T08:06:04Z"
   },
   {
    "id": 1564440,
@@ -15640,19 +15666,22 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-02T08:06:04Z"
   }
  ],
  "summary": {
   "by_minute": {
    "0-30": {
-    "flags": 75,
+    "flags": 77,
     "wins": 21,
-    "avg_model_chance": 0.459
+    "avg_model_chance": 0.458
    },
    "30-60": {
-    "flags": 155,
-    "wins": 67,
+    "flags": 158,
+    "wins": 69,
     "avg_model_chance": 0.461
    },
    "60-75": {
@@ -15667,12 +15696,12 @@
    }
   },
   "flags": 434,
-  "resolved": 429,
-  "wins": 159,
+  "resolved": 434,
+  "wins": 161,
   "hit_rate": 0.371,
   "avg_model_chance": 0.437,
-  "side_flags": 359,
-  "side_scored": 83,
-  "updated": "2026-12-01T20:21:07Z"
+  "side_flags": 364,
+  "side_scored": 84,
+  "updated": "2026-12-02T10:00:35Z"
  }
 }
