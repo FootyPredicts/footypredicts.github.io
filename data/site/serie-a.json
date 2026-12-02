@@ -3,7 +3,7 @@
  "name": "Serie A",
  "country": "Italy",
  "season": 2026,
- "updated": "2026-12-02T06:50:28.297458+00:00",
+ "updated": "2026-12-02T09:08:39.590792+00:00",
  "matches_used": 890,
  "fixtures": [
   {
@@ -31,18 +31,20 @@
      "key_out": []
     },
     "away": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 4.5,
      "defence_hit_pct": 0.0,
-     "key_out": []
+     "key_out": [
+      "D. Malen"
+     ]
     }
    },
-   "home_pct": 18.7,
-   "draw_pct": 24.7,
-   "away_pct": 56.5,
+   "home_pct": 19.8,
+   "draw_pct": 25.6,
+   "away_pct": 54.6,
    "xg_home": 0.95,
-   "xg_away": 1.8,
-   "over25": 51.8,
-   "btts": 52.0,
+   "xg_away": 1.72,
+   "over25": 49.9,
+   "btts": 51.2,
    "cards5": 33.5,
    "cards": {
     "exp": 3.81,
@@ -1164,8 +1166,58 @@
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 30498,
+      "name": "L. De Silvestri",
+      "type": "Missing Fixture",
+      "reason": "Calf Injury"
+     },
+     {
+      "id": 319919,
+      "name": "O. El Azzouzi",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 349185,
+      "name": "J. Enem",
+      "type": "Missing Fixture",
+      "reason": "Achilles Tendon Injury"
+     },
+     {
+      "id": 47985,
+      "name": "E. Holm",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 782,
+      "name": "L. Pellegrini",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 162452,
+      "name": "D. Rensch",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 81012,
+      "name": "D. S. Vasquez Llach",
+      "type": "Missing Fixture",
+      "reason": "Inactive"
+     },
+     {
+      "id": 249,
+      "name": "D. Malen",
+      "type": "Questionable",
+      "reason": "Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
@@ -10825,11 +10877,11 @@
      "any": 79.05264697246622
     },
     "away": {
-     "fh": 27.842271506202763,
+     "fh": 27.842271506202753,
      "sh": 42.45664825968068,
-     "any": 58.47802448498963
+     "any": 58.47802448498962
     },
-    "match_fh": 60.190023193421936,
+    "match_fh": 60.19002319342193,
     "match_sh": 78.15182149591664
    },
    "players": {

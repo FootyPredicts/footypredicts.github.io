@@ -3,7 +3,7 @@
  "name": "Ligue 1",
  "country": "France",
  "season": 2026,
- "updated": "2026-12-02T06:50:31.547859+00:00",
+ "updated": "2026-12-02T09:08:42.930384+00:00",
  "matches_used": 723,
  "fixtures": [
   {
@@ -26,23 +26,25 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 0.9,
+     "defence_hit_pct": 2.0,
+     "key_out": [
+      "R. Nicolaisen"
+     ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 5.8,
      "defence_hit_pct": 0.0,
      "key_out": []
     }
    },
-   "home_pct": 20.2,
-   "draw_pct": 24.0,
-   "away_pct": 55.8,
-   "xg_home": 1.07,
-   "xg_away": 1.89,
-   "over25": 56.8,
-   "btts": 56.5,
+   "home_pct": 21.0,
+   "draw_pct": 24.7,
+   "away_pct": 54.3,
+   "xg_home": 1.06,
+   "xg_away": 1.82,
+   "over25": 54.8,
+   "btts": 55.5,
    "cards5": 29.5,
    "cards": {
     "exp": 3.6,
@@ -1123,8 +1125,46 @@
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 334952,
+      "name": "R. Messali",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 15793,
+      "name": "R. Nicolaisen",
+      "type": "Questionable",
+      "reason": "Knee Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 343027,
+      "name": "D. Doue",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 483,
+      "name": "K. Kvaratskhelia",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 606062,
+      "name": "A. Longoni",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 263482,
+      "name": "N. Mendes",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
@@ -5541,7 +5581,7 @@
    },
    "goals": {
     "home": {
-     "fh": 45.780047182420844,
+     "fh": 45.78004718242084,
      "sh": 55.608457197810765,
      "any": 75.93092643765755
     },

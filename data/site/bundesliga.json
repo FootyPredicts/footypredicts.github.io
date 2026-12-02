@@ -3,7 +3,7 @@
  "name": "Bundesliga",
  "country": "Germany",
  "season": 2026,
- "updated": "2026-12-02T06:50:25.161358+00:00",
+ "updated": "2026-12-02T09:08:36.280228+00:00",
  "matches_used": 715,
  "fixtures": [
   {
@@ -26,9 +26,15 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 14.5,
+     "defence_hit_pct": 13.5,
+     "key_out": [
+      "A. Davies",
+      "D. Upamecano",
+      "H. Kane",
+      "J. Urbig",
+      "K. Laimer"
+     ]
     },
     "away": {
      "goals_lost_pct": 0.0,
@@ -36,13 +42,13 @@
      "key_out": []
     }
    },
-   "home_pct": 81.8,
-   "draw_pct": 11.9,
-   "away_pct": 6.3,
-   "xg_home": 3.17,
-   "xg_away": 0.86,
-   "over25": 76.6,
-   "btts": 55.5,
+   "home_pct": 73.5,
+   "draw_pct": 16.1,
+   "away_pct": 10.5,
+   "xg_home": 2.71,
+   "xg_away": 0.97,
+   "over25": 71.2,
+   "btts": 58.6,
    "cards5": 30.2,
    "cards": {
     "exp": 3.61,
@@ -919,25 +925,22 @@
        }
       },
       {
-       "id": 184,
-       "name": "H. Kane",
-       "p": 25.9,
+       "id": 2489,
+       "name": "L. Díaz",
+       "p": 24.9,
        "gl": 4,
-       "as": 8,
-       "ap": 10,
-       "price": null
+       "as": 1,
+       "ap": 7,
+       "price": {
+        "odd": 1.73,
+        "bookie": "Bet365",
+        "books": {
+         "Bet365": 1.73
+        }
+       }
       }
      ],
      "bookings": [
-      {
-       "id": 1157,
-       "name": "K. Laimer",
-       "p": 25.1,
-       "yc": 3,
-       "rc": 0,
-       "ap": 8,
-       "price": null
-      },
       {
        "id": 1149,
        "name": "D. Upamecano",
@@ -945,6 +948,15 @@
        "yc": 3,
        "rc": 0,
        "ap": 10,
+       "price": null
+      },
+      {
+       "id": 2897,
+       "name": "Kim Min-Jae",
+       "p": 13.0,
+       "yc": 1,
+       "rc": 0,
+       "ap": 7,
        "price": null
       }
      ],
@@ -954,14 +966,6 @@
       "sot": 7
      },
      "cap": [
-      {
-       "id": 184,
-       "name": "H. Kane",
-       "pos": "Attacker",
-       "g": 25.9,
-       "a": 40.6,
-       "inv": 56.0
-      },
       {
        "id": 19617,
        "name": "M. Olise",
@@ -979,12 +983,20 @@
        "inv": 32.9
       },
       {
-       "id": 502,
-       "name": "J. Kimmich",
+       "id": 280074,
+       "name": "N. Brown",
        "pos": "Midfielder",
-       "g": 9.4,
-       "a": 19.7,
-       "inv": 27.2
+       "g": 13.0,
+       "a": 12.3,
+       "inv": 23.7
+      },
+      {
+       "id": 328033,
+       "name": "A. Pavlović",
+       "pos": "Midfielder",
+       "g": 11.4,
+       "a": 9.1,
+       "inv": 19.5
       }
      ]
     },
@@ -1083,8 +1095,82 @@
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 509,
+      "name": "A. Davies",
+      "type": "Missing Fixture",
+      "reason": "Hamstring Injury"
+     },
+     {
+      "id": 510,
+      "name": "S. Gnabry",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 184,
+      "name": "H. Kane",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 502,
+      "name": "J. Kimmich",
+      "type": "Missing Fixture",
+      "reason": "Red Card"
+     },
+     {
+      "id": 1157,
+      "name": "K. Laimer",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 181812,
+      "name": "J. Musiala",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 497,
+      "name": "M. Neuer",
+      "type": "Missing Fixture",
+      "reason": "Foot Injury"
+     },
+     {
+      "id": 161897,
+      "name": "I. Saibari",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 1149,
+      "name": "D. Upamecano",
+      "type": "Questionable",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 203376,
+      "name": "J. Urbig",
+      "type": "Questionable",
+      "reason": "Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 108640,
+      "name": "T. Gayret",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 119173,
+      "name": "M. Hoffmeier",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [],
@@ -11113,7 +11199,7 @@
      "any": 51.088200260573814
     },
     "away": {
-     "fh": 53.40310899142685,
+     "fh": 53.40310899142684,
      "sh": 68.19206965755488,
      "any": 85.17849336624798
     },
