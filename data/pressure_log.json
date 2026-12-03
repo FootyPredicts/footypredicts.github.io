@@ -15732,7 +15732,10 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-03T10:01:24Z"
   },
   {
    "id": 1556718,
@@ -15802,7 +15805,17 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "win",
+   "goals": [
+    {
+     "min": 49,
+     "side": "away",
+     "player": "Jean-Philippe Mateta",
+     "own": false
+    }
+   ],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-03T10:01:25Z"
   },
   {
    "id": 1557492,
@@ -15832,7 +15845,23 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "win",
+   "goals": [
+    {
+     "min": 43,
+     "side": "away",
+     "player": "Ryan Yates",
+     "own": false
+    },
+    {
+     "min": 45,
+     "side": "home",
+     "player": "Oliver McBurnie",
+     "own": false
+    }
+   ],
+   "by_flagged_side": true,
+   "resolved_at": "2026-12-03T10:01:25Z"
   },
   {
    "id": 1556721,
@@ -15862,7 +15891,10 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-03T10:01:25Z"
   },
   {
    "id": 1557494,
@@ -15892,7 +15924,10 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-03T10:01:25Z"
   },
   {
    "id": 1556720,
@@ -15922,7 +15957,23 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "win",
+   "goals": [
+    {
+     "min": 37,
+     "side": "home",
+     "player": "Blair Spittal",
+     "own": false
+    },
+    {
+     "min": 40,
+     "side": "away",
+     "player": "Ayoub Mouloua",
+     "own": false
+    }
+   ],
+   "by_flagged_side": true,
+   "resolved_at": "2026-12-03T10:01:26Z"
   },
   {
    "id": 1556723,
@@ -15952,7 +16003,17 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "win",
+   "goals": [
+    {
+     "min": 39,
+     "side": "away",
+     "player": "Declan John",
+     "own": false
+    }
+   ],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-03T10:01:26Z"
   },
   {
    "id": 1556718,
@@ -15982,7 +16043,10 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-03T10:01:26Z"
   }
  ],
  "summary": {
@@ -15993,8 +16057,8 @@
     "avg_model_chance": 0.458
    },
    "30-60": {
-    "flags": 158,
-    "wins": 69,
+    "flags": 166,
+    "wins": 73,
     "avg_model_chance": 0.461
    },
    "60-75": {
@@ -16009,12 +16073,12 @@
    }
   },
   "flags": 444,
-  "resolved": 436,
-  "wins": 162,
-  "hit_rate": 0.372,
+  "resolved": 444,
+  "wins": 166,
+  "hit_rate": 0.374,
   "avg_model_chance": 0.437,
-  "side_flags": 366,
-  "side_scored": 84,
-  "updated": "2026-12-02T20:21:09Z"
+  "side_flags": 373,
+  "side_scored": 86,
+  "updated": "2026-12-03T10:21:01Z"
  }
 }
