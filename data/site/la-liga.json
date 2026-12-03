@@ -3,7 +3,7 @@
  "name": "La Liga",
  "country": "Spain",
  "season": 2026,
- "updated": "2026-12-03T19:38:23.412610+00:00",
+ "updated": "2026-12-03T20:08:23.995713+00:00",
  "matches_used": 901,
  "fixtures": [
   {
@@ -26,7 +26,7 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 1.1,
+     "goals_lost_pct": 0.3,
      "defence_hit_pct": 0.0,
      "key_out": []
     },
@@ -36,13 +36,13 @@
      "key_out": []
     }
    },
-   "home_pct": 44.5,
-   "draw_pct": 30.9,
-   "away_pct": 24.6,
-   "xg_home": 1.27,
+   "home_pct": 44.8,
+   "draw_pct": 30.8,
+   "away_pct": 24.4,
+   "xg_home": 1.28,
    "xg_away": 0.87,
-   "over25": 36.2,
-   "btts": 42.9,
+   "over25": 36.4,
+   "btts": 43.1,
    "cards5": 54.7,
    "cards": {
     "exp": 5.05,
@@ -1227,16 +1227,16 @@
       "reason": "Hamstring Injury"
      },
      {
-      "id": 6085,
-      "name": "C. Protesoni",
-      "type": "Missing Fixture",
-      "reason": "Injury"
-     },
-     {
       "id": 332645,
       "name": "M. Rodriguez",
       "type": "Missing Fixture",
       "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 47309,
+      "name": "A. Guevara",
+      "type": "Questionable",
+      "reason": "Face Injury"
      }
     ],
     "away": [
@@ -9631,23 +9631,27 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 3.5,
+     "defence_hit_pct": 2.0,
+     "key_out": [
+      "Yuri"
+     ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 0.3,
+     "defence_hit_pct": 4.0,
+     "key_out": [
+      "I. Konaté"
+     ]
     }
    },
-   "home_pct": 19.3,
-   "draw_pct": 24.8,
-   "away_pct": 55.9,
-   "xg_home": 0.97,
-   "xg_away": 1.8,
-   "over25": 52.4,
-   "btts": 52.8,
+   "home_pct": 19.0,
+   "draw_pct": 24.5,
+   "away_pct": 56.5,
+   "xg_home": 0.98,
+   "xg_away": 1.83,
+   "over25": 53.2,
+   "btts": 53.2,
    "cards5": 47.6,
    "cards": {
     "exp": 4.61,
@@ -10603,20 +10607,20 @@
      ],
      "bookings": [
       {
-       "id": 47007,
-       "name": "Ruíz de Galarreta",
-       "p": 25.6,
-       "yc": 5,
-       "rc": 0,
-       "ap": 12,
-       "price": null
-      },
-      {
        "id": 47273,
        "name": "Yuri",
        "p": 24.6,
        "yc": 3,
        "rc": 1,
+       "ap": 12,
+       "price": null
+      },
+      {
+       "id": 332307,
+       "name": "Beñat Gerenabarrena",
+       "p": 23.4,
+       "yc": 4,
+       "rc": 0,
        "ap": 12,
        "price": null
       }
@@ -10696,21 +10700,21 @@
      ],
      "bookings": [
       {
-       "id": 1145,
-       "name": "I. Konaté",
-       "p": 28.4,
-       "yc": 5,
-       "rc": 0,
-       "ap": 13,
-       "price": null
-      },
-      {
        "id": 129718,
        "name": "J. Bellingham",
        "p": 22.4,
        "yc": 3,
        "rc": 1,
        "ap": 14,
+       "price": null
+      },
+      {
+       "id": 762,
+       "name": "Vinícius Júnior",
+       "p": 21.6,
+       "yc": 2,
+       "rc": 1,
+       "ap": 10,
        "price": null
       }
      ],
@@ -10756,8 +10760,70 @@
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 332305,
+      "name": "U. Egiluz",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 47291,
+      "name": "G. Guruzeta",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 47007,
+      "name": "I. Ruiz de Galarreta",
+      "type": "Missing Fixture",
+      "reason": "Yellow Cards"
+     },
+     {
+      "id": 287680,
+      "name": "M. Sannadi",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 47278,
+      "name": "D. Vivian",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 47273,
+      "name": "Y. Berchiche",
+      "type": "Questionable",
+      "reason": "Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 341640,
+      "name": "R. Asencio",
+      "type": "Missing Fixture",
+      "reason": "Broken Leg"
+     },
+     {
+      "id": 377122,
+      "name": "Endrick",
+      "type": "Missing Fixture",
+      "reason": "Groin Injury"
+     },
+     {
+      "id": 1145,
+      "name": "I. Konate",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 10009,
+      "name": "Rodrygo",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
@@ -11244,18 +11310,18 @@
      "key_out": []
     },
     "away": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 1.5,
      "defence_hit_pct": 0.0,
      "key_out": []
     }
    },
-   "home_pct": 33.6,
-   "draw_pct": 36.7,
-   "away_pct": 29.7,
+   "home_pct": 33.9,
+   "draw_pct": 36.9,
+   "away_pct": 29.3,
    "xg_home": 0.86,
-   "xg_away": 0.79,
-   "over25": 23.0,
-   "btts": 32.6,
+   "xg_away": 0.78,
+   "over25": 22.7,
+   "btts": 32.2,
    "cards5": 56.1,
    "cards": {
     "exp": 5.14,
@@ -12308,21 +12374,21 @@
      ],
      "bookings": [
       {
-       "id": 2476,
-       "name": "G. Rodríguez",
-       "p": 30.7,
-       "yc": 5,
-       "rc": 0,
-       "ap": 11,
-       "price": null
-      },
-      {
        "id": 26302,
        "name": "Pablo Maffeo",
        "p": 23.6,
        "yc": 4,
        "rc": 0,
        "ap": 12,
+       "price": null
+      },
+      {
+       "id": 1708,
+       "name": "Dani Raba",
+       "p": 20.6,
+       "yc": 3,
+       "rc": 0,
+       "ap": 7,
        "price": null
       }
      ],
@@ -12368,8 +12434,58 @@
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 47320,
+      "name": "Juanmi",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 403554,
+      "name": "C. Uche",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 733,
+      "name": "D. Carvajal",
+      "type": "Questionable",
+      "reason": "Muscle Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 19352,
+      "name": "S. Canos",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 162127,
+      "name": "D. Lopez",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 2476,
+      "name": "G. Rodriguez",
+      "type": "Missing Fixture",
+      "reason": "Yellow Cards"
+     },
+     {
+      "id": 410840,
+      "name": "R. Sato",
+      "type": "Missing Fixture",
+      "reason": "Inactive"
+     },
+     {
+      "id": 162175,
+      "name": "J. Vazquez",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [

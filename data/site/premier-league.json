@@ -3,7 +3,7 @@
  "name": "Premier League",
  "country": "England",
  "season": 2026,
- "updated": "2026-12-03T19:38:20.125601+00:00",
+ "updated": "2026-12-03T20:08:20.714037+00:00",
  "matches_used": 889,
  "fixtures": [
   {
@@ -13564,18 +13564,20 @@
      "key_out": []
     },
     "away": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 4.4,
      "defence_hit_pct": 0.0,
-     "key_out": []
+     "key_out": [
+      "Oscar Bobb"
+     ]
     }
    },
-   "home_pct": 40.1,
-   "draw_pct": 31.5,
-   "away_pct": 28.4,
+   "home_pct": 41.1,
+   "draw_pct": 31.8,
+   "away_pct": 27.2,
    "xg_home": 1.18,
-   "xg_away": 0.95,
-   "over25": 36.0,
-   "btts": 43.7,
+   "xg_away": 0.91,
+   "over25": 34.9,
+   "btts": 42.5,
    "cards5": 34.6,
    "cards": {
     "exp": 3.86,
@@ -14581,14 +14583,6 @@
        "inv": 22.7
       },
       {
-       "id": 278133,
-       "name": "Oscar Bobb",
-       "pos": "Midfielder",
-       "g": 9.9,
-       "a": 8.1,
-       "inv": 17.2
-      },
-      {
        "id": 336711,
        "name": "Gonzalo García",
        "pos": "Attacker",
@@ -14603,13 +14597,53 @@
        "g": 4.8,
        "a": 7.7,
        "inv": 12.1
+      },
+      {
+       "id": 1455,
+       "name": "A. Iwobi",
+       "pos": "Midfielder",
+       "g": 8.1,
+       "a": 2.8,
+       "inv": 10.7
       }
      ]
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 30407,
+      "name": "C. Norgaard",
+      "type": "Missing Fixture",
+      "reason": "Achilles Tendon Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 2729,
+      "name": "J. Andersen",
+      "type": "Missing Fixture",
+      "reason": "Injury"
+     },
+     {
+      "id": 278133,
+      "name": "O. Bobb",
+      "type": "Missing Fixture",
+      "reason": "Groin Injury"
+     },
+     {
+      "id": 21566,
+      "name": "B. Lecomte",
+      "type": "Missing Fixture",
+      "reason": "Achilles Tendon Injury"
+     },
+     {
+      "id": 1161,
+      "name": "E. Smith Rowe",
+      "type": "Missing Fixture",
+      "reason": "Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [

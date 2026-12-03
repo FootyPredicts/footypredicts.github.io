@@ -3,7 +3,7 @@
  "name": "Serie A",
  "country": "Italy",
  "season": 2026,
- "updated": "2026-12-03T19:38:29.832857+00:00",
+ "updated": "2026-12-03T20:08:30.647484+00:00",
  "matches_used": 890,
  "fixtures": [
   {
@@ -26,25 +26,23 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 0.1,
      "defence_hit_pct": 0.0,
      "key_out": []
     },
     "away": {
-     "goals_lost_pct": 4.5,
+     "goals_lost_pct": 0.1,
      "defence_hit_pct": 0.0,
-     "key_out": [
-      "D. Malen"
-     ]
+     "key_out": []
     }
    },
-   "home_pct": 19.8,
-   "draw_pct": 25.6,
-   "away_pct": 54.6,
+   "home_pct": 18.7,
+   "draw_pct": 24.7,
+   "away_pct": 56.5,
    "xg_home": 0.95,
-   "xg_away": 1.72,
-   "over25": 49.9,
-   "btts": 51.2,
+   "xg_away": 1.8,
+   "over25": 51.8,
+   "btts": 52.0,
    "cards5": 37.2,
    "cards": {
     "exp": 4.01,
@@ -1168,12 +1166,6 @@
    "injuries": {
     "home": [
      {
-      "id": 30498,
-      "name": "L. De Silvestri",
-      "type": "Missing Fixture",
-      "reason": "Calf Injury"
-     },
-     {
       "id": 319919,
       "name": "O. El Azzouzi",
       "type": "Missing Fixture",
@@ -1190,6 +1182,12 @@
       "name": "E. Holm",
       "type": "Missing Fixture",
       "reason": "Thigh Injury"
+     },
+     {
+      "id": 287564,
+      "name": "M. Vitik",
+      "type": "Questionable",
+      "reason": "Ankle Injury"
      }
     ],
     "away": [
@@ -1210,12 +1208,6 @@
       "name": "D. S. Vasquez Llach",
       "type": "Missing Fixture",
       "reason": "Inactive"
-     },
-     {
-      "id": 249,
-      "name": "D. Malen",
-      "type": "Questionable",
-      "reason": "Foot Injury"
      }
     ]
    },
@@ -7513,23 +7505,28 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 4.1,
+     "defence_hit_pct": 8.0,
+     "key_out": [
+      "J. Šutalo",
+      "Nuno Tavares"
+     ]
     },
     "away": {
      "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "defence_hit_pct": 7.0,
+     "key_out": [
+      "M. Carnesecchi"
+     ]
     }
    },
-   "home_pct": 46.0,
-   "draw_pct": 26.4,
-   "away_pct": 27.6,
-   "xg_home": 1.62,
-   "xg_away": 1.21,
-   "over25": 53.7,
-   "btts": 57.1,
+   "home_pct": 44.9,
+   "draw_pct": 25.8,
+   "away_pct": 29.2,
+   "xg_home": 1.66,
+   "xg_away": 1.3,
+   "over25": 56.9,
+   "btts": 59.9,
    "cards5": 34.0,
    "cards": {
     "exp": 3.83,
@@ -8501,9 +8498,9 @@
       }
      ],
      "defender": {
-      "id": 41577,
-      "name": "Nuno Tavares",
-      "sot": 3
+      "id": 342651,
+      "name": "R. Floriani Mussolini",
+      "sot": 2
      },
      "cap": [
       {
@@ -8531,12 +8528,12 @@
        "inv": 41.1
       },
       {
-       "id": 38749,
-       "name": "K. Taylor",
+       "id": 31173,
+       "name": "D. Frattesi",
        "pos": "Midfielder",
-       "g": 15.6,
-       "a": 18.6,
-       "inv": 31.3
+       "g": 28.3,
+       "a": 3.9,
+       "inv": 31.1
       }
      ]
     },
@@ -8635,8 +8632,64 @@
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 63934,
+      "name": "A. Furlanetto",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 1844,
+      "name": "A. Marusic",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 14701,
+      "name": "J. Sutalo",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 41577,
+      "name": "N. Tavares",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 38749,
+      "name": "K. Taylor",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 30417,
+      "name": "M. Carnesecchi",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 137976,
+      "name": "I. Hien",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 48119,
+      "name": "O. Kossounou",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 30543,
+      "name": "G. Raspadori",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
@@ -9093,23 +9146,28 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 3.9,
      "defence_hit_pct": 0.0,
-     "key_out": []
+     "key_out": [
+      "R. Kolo Muani"
+     ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 5.7,
+     "defence_hit_pct": 2.0,
+     "key_out": [
+      "E. Ebosse",
+      "K. Davis"
+     ]
     }
    },
-   "home_pct": 60.4,
-   "draw_pct": 24.0,
-   "away_pct": 15.7,
-   "xg_home": 1.84,
-   "xg_away": 0.84,
-   "over25": 50.2,
-   "btts": 48.5,
+   "home_pct": 60.8,
+   "draw_pct": 24.2,
+   "away_pct": 15.0,
+   "xg_home": 1.81,
+   "xg_away": 0.79,
+   "over25": 48.1,
+   "btts": 46.4,
    "cards5": 27.7,
    "cards": {
     "exp": 3.49,
@@ -9982,14 +10040,6 @@
        "inv": 39.5
       },
       {
-       "id": 21104,
-       "name": "R. Kolo Muani",
-       "pos": "Attacker",
-       "g": 22.4,
-       "a": 18.5,
-       "inv": 36.7
-      },
-      {
        "id": 47522,
        "name": "Douglas Luiz",
        "pos": "Midfielder",
@@ -10004,6 +10054,14 @@
        "g": 20.4,
        "a": 11.1,
        "inv": 29.3
+      },
+      {
+       "id": 26315,
+       "name": "N. González",
+       "pos": "Attacker",
+       "g": 24.1,
+       "a": 6.3,
+       "inv": 28.9
       }
      ]
     },
@@ -10083,27 +10141,101 @@
        "inv": 20.9
       },
       {
-       "id": 19185,
-       "name": "K. Davis",
-       "pos": "Attacker",
-       "g": 9.5,
-       "a": 11.0,
-       "inv": 19.5
-      },
-      {
        "id": 22007,
        "name": "H. Kamara",
        "pos": "Midfielder",
        "g": 9.6,
        "a": 9.5,
        "inv": 18.2
+      },
+      {
+       "id": 48047,
+       "name": "J. Karlström",
+       "pos": "Midfielder",
+       "g": 6.2,
+       "a": 2.1,
+       "inv": 8.2
       }
      ]
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 15573,
+      "name": "K. Grabara",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 21104,
+      "name": "R. Kolo Muani",
+      "type": "Missing Fixture",
+      "reason": "Red Card"
+     },
+     {
+      "id": 30533,
+      "name": "M. Locatelli",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 333,
+      "name": "A. Milik",
+      "type": "Missing Fixture",
+      "reason": "Inactive"
+     },
+     {
+      "id": 116,
+      "name": "K. Thuram",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 339883,
+      "name": "K. Yildiz",
+      "type": "Missing Fixture",
+      "reason": "Foot Injury"
+     },
+     {
+      "id": 19263,
+      "name": "L. Kelly",
+      "type": "Questionable",
+      "reason": "Ankle Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 315249,
+      "name": "N. Bertola",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 19185,
+      "name": "K. Davis",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 434410,
+      "name": "I. Gueye",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 1939,
+      "name": "J. Piotrowski",
+      "type": "Missing Fixture",
+      "reason": "Calf Injury"
+     },
+     {
+      "id": 20656,
+      "name": "E. Ebosse",
+      "type": "Questionable",
+      "reason": "Ankle Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
