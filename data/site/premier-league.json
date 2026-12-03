@@ -3,7 +3,7 @@
  "name": "Premier League",
  "country": "England",
  "season": 2026,
- "updated": "2026-12-03T05:03:32.502868+00:00",
+ "updated": "2026-12-03T06:01:33.288455+00:00",
  "matches_used": 889,
  "fixtures": [
   {
@@ -1596,7 +1596,7 @@
    "away_pct": 45.2,
    "xg_home": 1.4,
    "xg_away": 1.76,
-   "over25": 61.1,
+   "over25": 61.0,
    "btts": 63.1,
    "cards5": 46.6,
    "cards": {
@@ -3295,23 +3295,27 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 4.0,
      "defence_hit_pct": 0.0,
-     "key_out": []
+     "key_out": [
+      "M. Rashford"
+     ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 5.8,
      "defence_hit_pct": 0.0,
-     "key_out": []
+     "key_out": [
+      "T. Awoniyi"
+     ]
     }
    },
-   "home_pct": 57.9,
-   "draw_pct": 21.2,
-   "away_pct": 20.8,
-   "xg_home": 2.24,
-   "xg_away": 1.3,
-   "over25": 68.7,
-   "btts": 65.8,
+   "home_pct": 57.7,
+   "draw_pct": 21.9,
+   "away_pct": 20.4,
+   "xg_home": 2.15,
+   "xg_away": 1.23,
+   "over25": 65.6,
+   "btts": 63.2,
    "cards5": 27.9,
    "cards": {
     "exp": 3.49,
@@ -4180,7 +4184,7 @@
     },
     "away": {
      "fh": 39.8604219325682,
-     "sh": 55.284871641169055,
+     "sh": 55.28487164116904,
      "any": 73.10851047268852
     },
     "match_fh": 67.78678849074011,
@@ -4283,21 +4287,6 @@
     "away": {
      "scorers": [
       {
-       "id": 8598,
-       "name": "T. Awoniyi",
-       "p": 22.3,
-       "gl": 2,
-       "as": 0,
-       "ap": 9,
-       "price": {
-        "odd": 3.4,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 3.4
-        }
-       }
-      },
-      {
        "id": 20372,
        "name": "J. Rudoni",
        "p": 20.8,
@@ -4309,6 +4298,21 @@
         "bookie": "Bet365",
         "books": {
          "Bet365": 5.0
+        }
+       }
+      },
+      {
+       "id": 82090,
+       "name": "B. Thomas-Asante",
+       "p": 16.5,
+       "gl": 2,
+       "as": 2,
+       "ap": 13,
+       "price": {
+        "odd": 3.4,
+        "bookie": "Bet365",
+        "books": {
+         "Bet365": 3.4
         }
        }
       }
@@ -4356,20 +4360,20 @@
        "inv": 28.9
       },
       {
-       "id": 8598,
-       "name": "T. Awoniyi",
-       "pos": "Attacker",
-       "g": 22.3,
-       "a": 4.6,
-       "inv": 25.9
-      },
-      {
        "id": 33462,
        "name": "T. Sakamoto",
        "pos": "Midfielder",
        "g": 16.4,
        "a": 4.7,
        "inv": 20.3
+      },
+      {
+       "id": 421875,
+       "name": "S. Cherif",
+       "pos": "Attacker",
+       "g": 14.1,
+       "a": 4.0,
+       "inv": 17.5
       }
      ]
     }
@@ -4377,18 +4381,66 @@
    "injuries": {
     "home": [
      {
+      "id": 356041,
+      "name": "C. Baleba",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 909,
+      "name": "M. Rashford",
+      "type": "Missing Fixture",
+      "reason": "Hip Injury"
+     },
+     {
       "id": 115589,
-      "name": "B. Šeško",
+      "name": "B. Sesko",
       "type": "Missing Fixture",
       "reason": "Leg Injury"
+     },
+     {
+      "id": 51494,
+      "name": "M. Ugarte",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 545,
+      "name": "N. Mazraoui",
+      "type": "Questionable",
+      "reason": "Illness"
      }
     ],
     "away": [
      {
+      "id": 162414,
+      "name": "A. Amenda",
+      "type": "Missing Fixture",
+      "reason": "Calf Injury"
+     },
+     {
+      "id": 8598,
+      "name": "T. Awoniyi",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 19984,
+      "name": "J. Eccles",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 17714,
+      "name": "L. Woolfenden",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
       "id": 427,
       "name": "H. Wright",
       "type": "Missing Fixture",
-      "reason": "Muscle Bruise"
+      "reason": "Muscle Injury"
      }
     ]
    },
@@ -4545,18 +4597,20 @@
      "key_out": []
     },
     "away": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 13.1,
      "defence_hit_pct": 0.0,
-     "key_out": []
+     "key_out": [
+      "O. McBurnie"
+     ]
     }
    },
-   "home_pct": 43.5,
-   "draw_pct": 29.4,
-   "away_pct": 27.1,
+   "home_pct": 46.8,
+   "draw_pct": 29.8,
+   "away_pct": 23.4,
    "xg_home": 1.36,
-   "xg_away": 1.02,
-   "over25": 42.4,
-   "btts": 48.5,
+   "xg_away": 0.89,
+   "over25": 38.9,
+   "btts": 44.7,
    "cards5": 44.8,
    "cards": {
     "exp": 4.44,
@@ -5549,21 +5603,6 @@
     "away": {
      "scorers": [
       {
-       "id": 19337,
-       "name": "O. McBurnie",
-       "p": 21.4,
-       "gl": 5,
-       "as": 3,
-       "ap": 12,
-       "price": {
-        "odd": 4.5,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 4.5
-        }
-       }
-      },
-      {
        "id": 299923,
        "name": "M. Belloumi",
        "p": 14.7,
@@ -5577,25 +5616,40 @@
          "Bet365": 6.0
         }
        }
+      },
+      {
+       "id": 358431,
+       "name": "N. Mendy",
+       "p": 7.0,
+       "gl": 1,
+       "as": 0,
+       "ap": 9,
+       "price": {
+        "odd": 11.0,
+        "bookie": "Bet365",
+        "books": {
+         "Bet365": 11.0
+        }
+       }
       }
      ],
      "bookings": [
       {
-       "id": 19666,
-       "name": "M. Crooks",
-       "p": 37.5,
-       "yc": 5,
+       "id": 358431,
+       "name": "N. Mendy",
+       "p": 27.3,
+       "yc": 3,
        "rc": 0,
-       "ap": 8,
+       "ap": 9,
        "price": null
       },
       {
-       "id": 179843,
-       "name": "L. Gourna-Douath",
-       "p": 30.0,
-       "yc": 3,
+       "id": 226765,
+       "name": "E. Stroud",
+       "p": 25.7,
+       "yc": 6,
        "rc": 0,
-       "ap": 6,
+       "ap": 21,
        "price": null
       }
      ],
@@ -5606,14 +5660,6 @@
      },
      "cap": [
       {
-       "id": 19337,
-       "name": "O. McBurnie",
-       "pos": "Attacker",
-       "g": 21.4,
-       "a": 15.9,
-       "inv": 33.9
-      },
-      {
        "id": 299923,
        "name": "M. Belloumi",
        "pos": "Midfielder",
@@ -5622,20 +5668,28 @@
        "inv": 28.5
       },
       {
-       "id": 18599,
-       "name": "S. Thomas",
-       "pos": "Attacker",
-       "g": 10.6,
-       "a": 8.7,
-       "inv": 18.4
-      },
-      {
        "id": 17670,
        "name": "R. Slater",
        "pos": "Midfielder",
-       "g": 6.7,
-       "a": 11.4,
-       "inv": 17.3
+       "g": 6.3,
+       "a": 10.8,
+       "inv": 16.4
+      },
+      {
+       "id": 226765,
+       "name": "E. Stroud",
+       "pos": "Midfielder",
+       "g": 3.1,
+       "a": 7.1,
+       "inv": 10.0
+      },
+      {
+       "id": 358431,
+       "name": "N. Mendy",
+       "pos": "Defender",
+       "g": 7.0,
+       "a": 1.4,
+       "inv": 8.2
       }
      ]
     }
@@ -5646,15 +5700,69 @@
       "id": 51051,
       "name": "J. Araujo",
       "type": "Missing Fixture",
-      "reason": "Thigh Problems"
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 182772,
+      "name": "J. Sanchez",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 361485,
+      "name": "A. Toth",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
      }
     ],
     "away": [
      {
+      "id": 19569,
+      "name": "J. Gelhardt",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
       "id": 331551,
       "name": "C. Hughes",
       "type": "Missing Fixture",
-      "reason": "Groin Injury"
+      "reason": "Lacking Match Fitness"
+     },
+     {
+      "id": 284500,
+      "name": "T. Iroegbunam",
+      "type": "Missing Fixture",
+      "reason": "Hamstring Injury"
+     },
+     {
+      "id": 162991,
+      "name": "E. Matazo",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 19337,
+      "name": "O. McBurnie",
+      "type": "Missing Fixture",
+      "reason": "Yellow Cards"
+     },
+     {
+      "id": 32960,
+      "name": "H. Morita",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 18941,
+      "name": "M. Targett",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 435482,
+      "name": "R. Vaz",
+      "type": "Missing Fixture",
+      "reason": "Inactive"
      }
     ]
    },
@@ -5802,9 +5910,9 @@
    "call_reason": "",
    "low_data": false,
    "market": {
-    "home": 65.1,
-    "draw": 21.0,
-    "away": 13.9
+    "home": 64.9,
+    "draw": 20.5,
+    "away": 14.5
    },
    "injury_effect": {
     "home": {
@@ -6709,10 +6817,10 @@
       {
        "id": 18766,
        "name": "D. Calvert-Lewin",
-       "p": 45.7,
+       "p": 43.7,
        "gl": 6,
        "as": 1,
-       "ap": 12,
+       "ap": 13,
        "price": {
         "odd": 1.8,
         "bookie": "Bet365",
@@ -6767,9 +6875,9 @@
        "id": 18766,
        "name": "D. Calvert-Lewin",
        "pos": "Attacker",
-       "g": 45.7,
-       "a": 13.6,
-       "inv": 53.0
+       "g": 43.7,
+       "a": 12.8,
+       "inv": 51.0
       },
       {
        "id": 48389,
@@ -6904,17 +7012,17 @@
      "bookie": "1xBet",
      "books": {
       "William Hill": 1.44,
-      "Bet365": 1.44,
+      "Bet365": 1.45,
       "Betfair": 1.44,
       "BetVictor": 1.44
      }
     },
     "draw": {
      "odd": 4.75,
-     "bookie": "Betfair",
+     "bookie": "Bet365",
      "books": {
       "William Hill": 4.33,
-      "Bet365": 4.33,
+      "Bet365": 4.75,
       "Betfair": 4.75,
       "BetVictor": 4.4
      }
@@ -6924,8 +7032,8 @@
      "bookie": "1xBet",
      "books": {
       "William Hill": 6.5,
-      "Bet365": 7.0,
-      "Betfair": 7.0,
+      "Bet365": 6.25,
+      "Betfair": 6.5,
       "BetVictor": 6.5
      }
     },
@@ -6934,7 +7042,7 @@
      "bookie": "1xBet",
      "books": {
       "Bet365": 1.73,
-      "Betfair": 1.67,
+      "Betfair": 1.62,
       "BetVictor": 1.65
      }
     },
@@ -6943,7 +7051,7 @@
      "bookie": "1xBet",
      "books": {
       "Bet365": 2.1,
-      "Betfair": 2.15,
+      "Betfair": 2.2,
       "BetVictor": 2.06
      }
     },
@@ -6953,7 +7061,7 @@
      "books": {
       "William Hill": 1.73,
       "Bet365": 1.91,
-      "Betfair": 1.9,
+      "Betfair": 1.87,
       "BetVictor": 1.8
      }
     },
@@ -6963,7 +7071,7 @@
      "books": {
       "William Hill": 2.0,
       "Bet365": 1.91,
-      "Betfair": 1.87,
+      "Betfair": 1.9,
       "BetVictor": 1.9
      }
     },
@@ -8174,27 +8282,33 @@
       "id": 162714,
       "name": "A. Onana",
       "type": "Missing Fixture",
-      "reason": "Jumpers Knee"
+      "reason": "Knee Injury - ACL"
      },
      {
       "id": 162012,
       "name": "M. Ruggeri",
       "type": "Missing Fixture",
-      "reason": "Muscle Bruise"
+      "reason": "Muscle Injury"
      }
     ],
     "away": [
+     {
+      "id": 278898,
+      "name": "C. Riad",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 2218,
+      "name": "I. Sarr",
+      "type": "Missing Fixture",
+      "reason": "Groin Injury"
+     },
      {
       "id": 2597,
       "name": "T. Tomiyasu",
       "type": "Missing Fixture",
       "reason": "Calf Injury"
-     },
-     {
-      "id": 278898,
-      "name": "C. Riad",
-      "type": "Missing Fixture",
-      "reason": "Jumpers Knee"
      }
     ]
    },
@@ -8687,7 +8801,7 @@
      ]
     },
     "away": {
-     "goals_lost_pct": 3.7,
+     "goals_lost_pct": 3.6,
      "defence_hit_pct": 4.0,
      "key_out": [
       "L. Dunk"
@@ -9497,10 +9611,10 @@
       {
        "id": 18746,
        "name": "M. Gibbs-White",
-       "p": 16.9,
+       "p": 17.1,
        "gl": 3,
-       "as": 3,
-       "ap": 11,
+       "as": 4,
+       "ap": 12,
        "price": {
         "odd": 3.2,
         "bookie": "Bet365",
@@ -9512,10 +9626,10 @@
       {
        "id": 9366,
        "name": "Igor Jesus",
-       "p": 14.2,
+       "p": 13.8,
        "gl": 2,
        "as": 0,
-       "ap": 8,
+       "ap": 9,
        "price": {
         "odd": 3.2,
         "bookie": "Bet365",
@@ -9555,17 +9669,17 @@
        "id": 18746,
        "name": "M. Gibbs-White",
        "pos": "Attacker",
-       "g": 16.9,
-       "a": 16.4,
-       "inv": 30.6
+       "g": 17.1,
+       "a": 19.4,
+       "inv": 33.2
       },
       {
        "id": 9366,
        "name": "Igor Jesus",
        "pos": "Attacker",
-       "g": 14.2,
-       "a": 2.7,
-       "inv": 16.5
+       "g": 13.8,
+       "a": 2.6,
+       "inv": 16.0
       },
       {
        "id": 48648,
@@ -9603,19 +9717,13 @@
        }
       },
       {
-       "id": 265820,
-       "name": "Y. Ayari",
-       "p": 19.1,
-       "gl": 3,
-       "as": 0,
-       "ap": 11,
-       "price": {
-        "odd": 5.5,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 5.5
-        }
-       }
+       "id": 18970,
+       "name": "P. Groß",
+       "p": 17.8,
+       "gl": 4,
+       "as": 4,
+       "ap": 12,
+       "price": null
       }
      ],
      "bookings": [
@@ -9664,9 +9772,9 @@
        "id": 278370,
        "name": "D. Gómez",
        "pos": "Midfielder",
-       "g": 17.2,
-       "a": 13.5,
-       "inv": 28.4
+       "g": 16.3,
+       "a": 12.8,
+       "inv": 27.0
       },
       {
        "id": 162007,
@@ -12886,10 +12994,10 @@
       {
        "id": 18778,
        "name": "H. Barnes",
-       "p": 26.9,
-       "gl": 4,
+       "p": 33.2,
+       "gl": 6,
        "as": 2,
-       "ap": 12,
+       "ap": 13,
        "price": {
         "odd": 3.0,
         "bookie": "Bet365",
@@ -12925,12 +13033,12 @@
        "price": null
       },
       {
-       "id": 2806,
-       "name": "F. Schär",
-       "p": 23.8,
+       "id": 19192,
+       "name": "J. Ramsey",
+       "p": 23.2,
        "yc": 3,
-       "rc": 0,
-       "ap": 5,
+       "rc": 1,
+       "ap": 7,
        "price": null
       }
      ],
@@ -12944,9 +13052,9 @@
        "id": 18778,
        "name": "H. Barnes",
        "pos": "Midfielder",
-       "g": 26.9,
-       "a": 18.0,
-       "inv": 40.1
+       "g": 33.2,
+       "a": 17.1,
+       "inv": 44.6
       },
       {
        "id": 315237,
