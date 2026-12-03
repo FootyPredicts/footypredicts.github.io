@@ -3,7 +3,7 @@
  "name": "Serie A",
  "country": "Italy",
  "season": 2026,
- "updated": "2026-12-03T16:08:33.050399+00:00",
+ "updated": "2026-12-03T16:38:43.605467+00:00",
  "matches_used": 890,
  "fixtures": [
   {
@@ -5971,23 +5971,29 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 7.0,
+     "defence_hit_pct": 4.0,
+     "key_out": [
+      "L. Østigård",
+      "T. Baldanzi"
+     ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 3.4,
+     "defence_hit_pct": 8.0,
+     "key_out": [
+      "A. Ismajli",
+      "R. Belghali"
+     ]
     }
    },
-   "home_pct": 39.8,
-   "draw_pct": 29.7,
+   "home_pct": 39.9,
+   "draw_pct": 29.6,
    "away_pct": 30.5,
    "xg_home": 1.29,
    "xg_away": 1.1,
-   "over25": 42.6,
-   "btts": 49.2,
+   "over25": 42.9,
+   "btts": 49.5,
    "cards5": 29.6,
    "cards": {
     "exp": 3.6,
@@ -6862,19 +6868,19 @@
        "price": null
       },
       {
-       "id": 18967,
-       "name": "L. Østigård",
-       "p": 25.2,
-       "yc": 4,
+       "id": 31057,
+       "name": "H. Traorè",
+       "p": 19.9,
+       "yc": 2,
        "rc": 0,
-       "ap": 12,
+       "ap": 7,
        "price": null
       }
      ],
      "defender": {
-      "id": 18967,
-      "name": "L. Østigård",
-      "sot": 5
+      "id": 35544,
+      "name": "J. Vásquez",
+      "sot": 2
      },
      "cap": [
       {
@@ -6884,14 +6890,6 @@
        "g": 31.5,
        "a": 9.7,
        "inv": 38.2
-      },
-      {
-       "id": 288769,
-       "name": "T. Baldanzi",
-       "pos": "Attacker",
-       "g": 14.8,
-       "a": 17.9,
-       "inv": 30.1
       },
       {
        "id": 791,
@@ -6908,6 +6906,14 @@
        "g": 15.4,
        "a": 8.2,
        "inv": 22.3
+      },
+      {
+       "id": 89520,
+       "name": "M. Ellertsson",
+       "pos": "Midfielder",
+       "g": 10.5,
+       "a": 9.0,
+       "inv": 18.6
       }
      ]
     },
@@ -6946,21 +6952,21 @@
      ],
      "bookings": [
       {
-       "id": 303362,
-       "name": "R. Belghali",
-       "p": 15.7,
+       "id": 396637,
+       "name": "P. Comuzzo",
+       "p": 15.3,
        "yc": 2,
        "rc": 0,
-       "ap": 10,
+       "ap": 12,
        "price": null
       },
       {
-       "id": 14329,
-       "name": "A. Ismajli",
-       "p": 15.6,
+       "id": 122468,
+       "name": "Saúl Coco",
+       "p": 14.4,
        "yc": 2,
        "rc": 0,
-       "ap": 11,
+       "ap": 13,
        "price": null
       }
      ],
@@ -6987,32 +6993,81 @@
        "inv": 23.6
       },
       {
-       "id": 303362,
-       "name": "R. Belghali",
-       "pos": "Defender",
-       "g": 6.4,
-       "a": 17.5,
-       "inv": 22.7
-      },
-      {
        "id": 30810,
        "name": "R. Mandragora",
        "pos": "Midfielder",
        "g": 13.0,
        "a": 10.7,
        "inv": 22.3
+      },
+      {
+       "id": 343189,
+       "name": "G. Gineitis",
+       "pos": "Midfielder",
+       "g": 3.7,
+       "a": 15.8,
+       "inv": 18.9
       }
      ]
     }
    },
    "injuries": {
-    "home": [],
+    "home": [
+     {
+      "id": 288769,
+      "name": "T. Baldanzi",
+      "type": "Missing Fixture",
+      "reason": "Calf Injury"
+     },
+     {
+      "id": 263481,
+      "name": "L. Colombo",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 592741,
+      "name": "J. Nuredini",
+      "type": "Missing Fixture",
+      "reason": "Injury"
+     },
+     {
+      "id": 18967,
+      "name": "L. Ostigard",
+      "type": "Missing Fixture",
+      "reason": "Illness"
+     }
+    ],
     "away": [
      {
-      "id": 123,
-      "name": "P. Pellegri",
+      "id": 303362,
+      "name": "R. Belghali",
       "type": "Missing Fixture",
-      "reason": "Jumpers Knee"
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 471040,
+      "name": "A. Cacciamani",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 14329,
+      "name": "A. Ismajli",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 56266,
+      "name": "F. Israel",
+      "type": "Missing Fixture",
+      "reason": "Shoulder Injury"
+     },
+     {
+      "id": 1631,
+      "name": "R. Rodriguez",
+      "type": "Missing Fixture",
+      "reason": "Inactive"
      }
     ]
    },
