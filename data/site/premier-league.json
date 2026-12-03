@@ -3,7 +3,7 @@
  "name": "Premier League",
  "country": "England",
  "season": 2026,
- "updated": "2026-12-03T17:38:28.622610+00:00",
+ "updated": "2026-12-03T18:08:34.159743+00:00",
  "matches_used": 889,
  "fixtures": [
   {
@@ -4184,7 +4184,7 @@
     },
     "away": {
      "fh": 39.8604219325682,
-     "sh": 55.28487164116904,
+     "sh": 55.284871641169055,
      "any": 73.10851047268852
     },
     "match_fh": 67.78678849074011,
@@ -5922,9 +5922,11 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 0.3,
+     "defence_hit_pct": 2.0,
+     "key_out": [
+      "G. Gudmundsson"
+     ]
     },
     "away": {
      "goals_lost_pct": 0.0,
@@ -5932,13 +5934,13 @@
      "key_out": []
     }
    },
-   "home_pct": 65.7,
-   "draw_pct": 20.8,
-   "away_pct": 13.4,
+   "home_pct": 65.2,
+   "draw_pct": 21.0,
+   "away_pct": 13.8,
    "xg_home": 2.14,
-   "xg_away": 0.88,
-   "over25": 58.2,
-   "btts": 52.3,
+   "xg_away": 0.89,
+   "over25": 58.4,
+   "btts": 52.9,
    "cards5": 38.5,
    "cards": {
     "exp": 4.08,
@@ -7006,6 +7008,12 @@
       "name": "M. Joseph",
       "type": "Missing Fixture",
       "reason": "Knee Injury"
+     },
+     {
+      "id": 47969,
+      "name": "G. Gudmundsson",
+      "type": "Questionable",
+      "reason": "Back Injury"
      }
     ],
     "away": []
@@ -10392,18 +10400,18 @@
      "key_out": []
     },
     "away": {
-     "goals_lost_pct": 0.8,
+     "goals_lost_pct": 2.0,
      "defence_hit_pct": 0.0,
      "key_out": []
     }
    },
-   "home_pct": 36.2,
-   "draw_pct": 26.2,
-   "away_pct": 37.6,
+   "home_pct": 36.5,
+   "draw_pct": 26.3,
+   "away_pct": 37.1,
    "xg_home": 1.47,
-   "xg_away": 1.5,
-   "over25": 57.1,
-   "btts": 60.8,
+   "xg_away": 1.48,
+   "over25": 56.6,
+   "btts": 60.4,
    "cards5": 37.0,
    "cards": {
     "exp": 4.0,
@@ -11576,6 +11584,12 @@
      {
       "id": 138908,
       "name": "E. Anderson",
+      "type": "Missing Fixture",
+      "reason": "Hip Injury"
+     },
+     {
+      "id": 41621,
+      "name": "M. Nunes",
       "type": "Questionable",
       "reason": "Injury"
      }

@@ -3,7 +3,7 @@
  "name": "La Liga",
  "country": "Spain",
  "season": 2026,
- "updated": "2026-12-03T17:38:31.995246+00:00",
+ "updated": "2026-12-03T18:08:37.647759+00:00",
  "matches_used": 901,
  "fixtures": [
   {
@@ -4057,16 +4057,16 @@
    },
    "goals": {
     "home": {
-     "fh": 45.58524572670475,
+     "fh": 45.58524572670476,
      "sh": 52.12408422649004,
-     "any": 73.94843807575475
+     "any": 73.94843807575477
     },
     "away": {
      "fh": 42.276287424305245,
      "sh": 53.954190583957875,
      "any": 73.42064931953165
     },
-    "match_fh": 68.58978364451247,
+    "match_fh": 68.5897836445125,
     "match_sh": 77.95514706674476
    },
    "players": {
@@ -6369,26 +6369,25 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 8.0,
+     "goals_lost_pct": 1.7,
      "defence_hit_pct": 4.0,
      "key_out": [
-      "Lamine Yamal",
       "X. Espart"
      ]
     },
     "away": {
-     "goals_lost_pct": 2.7,
+     "goals_lost_pct": 4.0,
      "defence_hit_pct": 0.0,
      "key_out": []
     }
    },
-   "home_pct": 76.8,
-   "draw_pct": 14.9,
-   "away_pct": 8.3,
-   "xg_home": 2.75,
-   "xg_away": 0.84,
-   "over25": 69.5,
-   "btts": 53.7,
+   "home_pct": 79.6,
+   "draw_pct": 13.3,
+   "away_pct": 7.1,
+   "xg_home": 2.94,
+   "xg_away": 0.83,
+   "over25": 72.6,
+   "btts": 53.8,
    "cards5": 43.0,
    "cards": {
     "exp": 4.34,
@@ -7375,13 +7374,19 @@
        }
       },
       {
-       "id": 340626,
-       "name": "Fermín",
-       "p": 25.8,
-       "gl": 8,
-       "as": 5,
-       "ap": 12,
-       "price": null
+       "id": 386828,
+       "name": "Lamine Yamal",
+       "p": 34.9,
+       "gl": 11,
+       "as": 11,
+       "ap": 14,
+       "price": {
+        "odd": 1.8,
+        "bookie": "Bet365",
+        "books": {
+         "Bet365": 1.8
+        }
+       }
       }
      ],
      "bookings": [
@@ -7411,6 +7416,14 @@
      },
      "cap": [
       {
+       "id": 386828,
+       "name": "Lamine Yamal",
+       "pos": "Attacker",
+       "g": 34.9,
+       "a": 38.0,
+       "inv": 59.6
+      },
+      {
        "id": 1496,
        "name": "Raphinha",
        "pos": "Attacker",
@@ -7433,14 +7446,6 @@
        "g": 17.0,
        "a": 19.9,
        "inv": 33.6
-      },
-      {
-       "id": 133609,
-       "name": "Pedri",
-       "pos": "Midfielder",
-       "g": 4.4,
-       "a": 16.5,
-       "inv": 20.2
       }
      ]
     },
@@ -7565,10 +7570,10 @@
       "reason": "Ankle Injury"
      },
      {
-      "id": 386828,
-      "name": "Lamine Yamal",
-      "type": "Missing Fixture",
-      "reason": "Muscle Injury"
+      "id": 1257,
+      "name": "J. Kounde",
+      "type": "Questionable",
+      "reason": "Injury"
      }
     ],
     "away": [
@@ -7577,6 +7582,18 @@
       "name": "M. Roman",
       "type": "Missing Fixture",
       "reason": "Knee Injury"
+     },
+     {
+      "id": 47445,
+      "name": "I. Aspas",
+      "type": "Questionable",
+      "reason": "Injury"
+     },
+     {
+      "id": 47348,
+      "name": "B. Iglesias",
+      "type": "Questionable",
+      "reason": "Injury"
      }
     ]
    },
