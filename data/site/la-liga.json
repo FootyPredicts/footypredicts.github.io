@@ -3,7 +3,7 @@
  "name": "La Liga",
  "country": "Spain",
  "season": 2026,
- "updated": "2026-12-03T15:38:26.705775+00:00",
+ "updated": "2026-12-03T16:08:26.373327+00:00",
  "matches_used": 901,
  "fixtures": [
   {
@@ -8143,23 +8143,25 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 0.5,
+     "defence_hit_pct": 4.0,
+     "key_out": [
+      "Abel Bretones"
+     ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 2.2,
      "defence_hit_pct": 0.0,
      "key_out": []
     }
    },
-   "home_pct": 39.4,
+   "home_pct": 38.8,
    "draw_pct": 28.0,
-   "away_pct": 32.6,
-   "xg_home": 1.4,
-   "xg_away": 1.25,
-   "over25": 49.3,
-   "btts": 54.7,
+   "away_pct": 33.3,
+   "xg_home": 1.39,
+   "xg_away": 1.27,
+   "over25": 49.7,
+   "btts": 55.0,
    "cards5": 51.3,
    "cards": {
     "exp": 4.83,
@@ -9255,8 +9257,52 @@
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 181259,
+      "name": "A. Bretones",
+      "type": "Missing Fixture",
+      "reason": "Calf Injury"
+     },
+     {
+      "id": 47448,
+      "name": "A. Fernandez",
+      "type": "Missing Fixture",
+      "reason": "Calf Injury"
+     },
+     {
+      "id": 428586,
+      "name": "R. Yeboah",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 439293,
+      "name": "A. Boayar",
+      "type": "Missing Fixture",
+      "reason": "Injury"
+     },
+     {
+      "id": 45,
+      "name": "T. Lemar",
+      "type": "Missing Fixture",
+      "reason": "Hamstring Injury"
+     },
+     {
+      "id": 199824,
+      "name": "R. Sanchez",
+      "type": "Missing Fixture",
+      "reason": "Groin Injury"
+     },
+     {
+      "id": 284415,
+      "name": "Y. Santiago",
+      "type": "Missing Fixture",
+      "reason": "Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
