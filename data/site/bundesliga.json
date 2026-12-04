@@ -3,7 +3,7 @@
  "name": "Bundesliga",
  "country": "Germany",
  "season": 2026,
- "updated": "2026-12-04T17:54:26.462233+00:00",
+ "updated": "2026-12-04T18:08:40.492349+00:00",
  "matches_used": 715,
  "fixtures": [
   {
@@ -2974,9 +2974,11 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 1.5,
+     "defence_hit_pct": 4.0,
+     "key_out": [
+      "F. Medina"
+     ]
     },
     "away": {
      "goals_lost_pct": 3.0,
@@ -2987,13 +2989,13 @@
      ]
     }
    },
-   "home_pct": 76.5,
-   "draw_pct": 14.1,
-   "away_pct": 9.3,
-   "xg_home": 3.01,
-   "xg_away": 1.04,
+   "home_pct": 75.1,
+   "draw_pct": 14.7,
+   "away_pct": 10.2,
+   "xg_home": 2.97,
+   "xg_away": 1.08,
    "over25": 76.9,
-   "btts": 61.8,
+   "btts": 63.0,
    "cards5": 39.4,
    "cards": {
     "exp": 4.13,
@@ -4017,21 +4019,21 @@
      ],
      "bookings": [
       {
-       "id": 6231,
-       "name": "F. Medina",
-       "p": 25.6,
-       "yc": 4,
-       "rc": 0,
-       "ap": 10,
-       "price": null
-      },
-      {
        "id": 380587,
        "name": "I. Maza",
        "p": 21.1,
        "yc": 3,
        "rc": 0,
        "ap": 10,
+       "price": null
+      },
+      {
+       "id": 47516,
+       "name": "Aleix García",
+       "p": 20.0,
+       "yc": 3,
+       "rc": 0,
+       "ap": 11,
        "price": null
       }
      ],
@@ -4182,6 +4184,12 @@
       "name": "K. Eichhorn",
       "type": "Missing Fixture",
       "reason": "Illness"
+     },
+     {
+      "id": 6231,
+      "name": "F. Medina",
+      "type": "Missing Fixture",
+      "reason": "Red Card"
      },
      {
       "id": 663,
@@ -5881,7 +5889,7 @@
       "id": 1156,
       "name": "T. Krauss",
       "type": "Questionable",
-      "reason": "Injury"
+      "reason": "Muscle Injury"
      },
      {
       "id": 15871,
@@ -9118,12 +9126,6 @@
       "reason": "Knee Injury - ACL"
      },
      {
-      "id": 355176,
-      "name": "K. Amoako",
-      "type": "Questionable",
-      "reason": "Injury"
-     },
-     {
       "id": 5973,
       "name": "N. Capaldo",
       "type": "Questionable",
@@ -11947,7 +11949,7 @@
      "any": 51.088200260573814
     },
     "away": {
-     "fh": 53.40310899142685,
+     "fh": 53.40310899142684,
      "sh": 68.19206965755488,
      "any": 85.17849336624798
     },
