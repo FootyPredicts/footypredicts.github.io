@@ -3,7 +3,7 @@
  "name": "Premier League",
  "country": "England",
  "season": 2026,
- "updated": "2026-12-04T07:24:11.977828+00:00",
+ "updated": "2026-12-04T09:08:09.943398+00:00",
  "matches_used": 890,
  "fixtures": [
   {
@@ -3091,20 +3091,23 @@
      "key_out": []
     },
     "away": {
-     "goals_lost_pct": 11.8,
-     "defence_hit_pct": 0.0,
+     "goals_lost_pct": 15.1,
+     "defence_hit_pct": 6.0,
      "key_out": [
-      "O. McBurnie"
+      "L. Coyle",
+      "N. Mendy",
+      "O. McBurnie",
+      "R. Giles"
      ]
     }
    },
-   "home_pct": 46.4,
-   "draw_pct": 29.8,
-   "away_pct": 23.8,
-   "xg_home": 1.36,
-   "xg_away": 0.9,
-   "over25": 39.2,
-   "btts": 45.1,
+   "home_pct": 49.5,
+   "draw_pct": 28.9,
+   "away_pct": 21.6,
+   "xg_home": 1.44,
+   "xg_away": 0.87,
+   "over25": 40.5,
+   "btts": 45.2,
    "cards5": 44.8,
    "cards": {
     "exp": 4.43,
@@ -4217,12 +4220,6 @@
       "reason": "Muscle Injury"
      },
      {
-      "id": 331551,
-      "name": "C. Hughes",
-      "type": "Missing Fixture",
-      "reason": "Lacking Match Fitness"
-     },
-     {
       "id": 284500,
       "name": "T. Iroegbunam",
       "type": "Missing Fixture",
@@ -4257,6 +4254,42 @@
       "name": "R. Vaz",
       "type": "Missing Fixture",
       "reason": "Inactive"
+     },
+     {
+      "id": 20073,
+      "name": "L. Coyle",
+      "type": "Questionable",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 19666,
+      "name": "M. Crooks",
+      "type": "Questionable",
+      "reason": "Head Injury"
+     },
+     {
+      "id": 18747,
+      "name": "R. Giles",
+      "type": "Questionable",
+      "reason": "Hip Injury"
+     },
+     {
+      "id": 358431,
+      "name": "N. Mendy",
+      "type": "Questionable",
+      "reason": "Head Injury"
+     },
+     {
+      "id": 284570,
+      "name": "B. Norton-Cuffy",
+      "type": "Questionable",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 226765,
+      "name": "E. Stroud",
+      "type": "Questionable",
+      "reason": "Calf Injury"
      }
     ]
    },
@@ -5699,18 +5732,20 @@
      "key_out": []
     },
     "away": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 1.8,
      "defence_hit_pct": 0.0,
-     "key_out": []
+     "key_out": [
+      "T. Mitchell"
+     ]
     }
    },
-   "home_pct": 60.3,
+   "home_pct": 60.7,
    "draw_pct": 21.9,
-   "away_pct": 17.8,
+   "away_pct": 17.4,
    "xg_home": 2.1,
-   "xg_away": 1.07,
-   "over25": 61.5,
-   "btts": 58.5,
+   "xg_away": 1.05,
+   "over25": 61.1,
+   "btts": 57.9,
    "cards5": 42.5,
    "cards": {
     "exp": 4.3,
@@ -6863,6 +6898,12 @@
       "name": "T. Tomiyasu",
       "type": "Missing Fixture",
       "reason": "Calf Injury"
+     },
+     {
+      "id": 182201,
+      "name": "T. Mitchell",
+      "type": "Questionable",
+      "reason": "Injury"
      }
     ]
    },
@@ -13330,12 +13371,6 @@
     ],
     "away": [
      {
-      "id": 2729,
-      "name": "J. Andersen",
-      "type": "Missing Fixture",
-      "reason": "Injury"
-     },
-     {
       "id": 278133,
       "name": "O. Bobb",
       "type": "Missing Fixture",
@@ -13352,6 +13387,12 @@
       "name": "E. Smith Rowe",
       "type": "Missing Fixture",
       "reason": "Injury"
+     },
+     {
+      "id": 2729,
+      "name": "J. Andersen",
+      "type": "Questionable",
+      "reason": "Knee Injury"
      }
     ]
    },
