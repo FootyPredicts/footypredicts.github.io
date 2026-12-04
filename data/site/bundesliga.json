@@ -3,7 +3,7 @@
  "name": "Bundesliga",
  "country": "Germany",
  "season": 2026,
- "updated": "2026-12-04T15:38:34.942830+00:00",
+ "updated": "2026-12-04T16:08:35.872851+00:00",
  "matches_used": 715,
  "fixtures": [
   {
@@ -26,10 +26,11 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 13.1,
+     "goals_lost_pct": 16.0,
      "defence_hit_pct": 15.0,
      "key_out": [
       "A. Davies",
+      "D. Upamecano",
       "H. Kane",
       "J. Urbig",
       "K. Laimer"
@@ -41,13 +42,13 @@
      "key_out": []
     }
    },
-   "home_pct": 73.9,
-   "draw_pct": 15.8,
-   "away_pct": 10.3,
-   "xg_home": 2.76,
+   "home_pct": 72.5,
+   "draw_pct": 16.5,
+   "away_pct": 11.0,
+   "xg_home": 2.67,
    "xg_away": 0.99,
-   "over25": 72.2,
-   "btts": 59.2,
+   "over25": 70.6,
+   "btts": 58.9,
    "cards5": 29.3,
    "cards": {
     "exp": 3.56,
@@ -941,15 +942,6 @@
      ],
      "bookings": [
       {
-       "id": 1149,
-       "name": "D. Upamecano",
-       "p": 22.1,
-       "yc": 3,
-       "rc": 0,
-       "ap": 10,
-       "price": null
-      },
-      {
        "id": 2897,
        "name": "Kim Min-Jae",
        "p": 12.6,
@@ -957,12 +949,21 @@
        "rc": 0,
        "ap": 7,
        "price": null
+      },
+      {
+       "id": 972,
+       "name": "J. Tah",
+       "p": 12.2,
+       "yc": 1,
+       "rc": 0,
+       "ap": 8,
+       "price": null
       }
      ],
      "defender": {
-      "id": 1149,
-      "name": "D. Upamecano",
-      "sot": 7
+      "id": 125171,
+      "name": "J. Stanišić",
+      "sot": 1
      },
      "cap": [
       {
@@ -1148,6 +1149,12 @@
       "name": "J. Urbig",
       "type": "Missing Fixture",
       "reason": "Head Injury"
+     },
+     {
+      "id": 1149,
+      "name": "D. Upamecano",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
      }
     ],
     "away": [
@@ -11940,7 +11947,7 @@
      "any": 51.088200260573814
     },
     "away": {
-     "fh": 53.40310899142684,
+     "fh": 53.40310899142685,
      "sh": 68.19206965755488,
      "any": 85.17849336624798
     },
