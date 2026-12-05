@@ -3,7 +3,7 @@
  "name": "Premier League",
  "country": "England",
  "season": 2026,
- "updated": "2026-12-05T14:08:39.747810+00:00",
+ "updated": "2026-12-05T14:24:41.665784+00:00",
  "matches_used": 890,
  "fixtures": [
   {
@@ -19,33 +19,26 @@
    "model_pick": "Away",
    "call_reason": "",
    "low_data": false,
-   "market": {
-    "home": 28.2,
-    "draw": 25.0,
-    "away": 46.9
-   },
+   "market": null,
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 10.7,
-     "defence_hit_pct": 4.0,
-     "key_out": [
-      "João Pedro",
-      "M. Lacroix"
-     ]
+     "goals_lost_pct": 0.0,
+     "defence_hit_pct": 0.0,
+     "key_out": []
     },
     "away": {
-     "goals_lost_pct": 3.6,
+     "goals_lost_pct": 0.0,
      "defence_hit_pct": 0.0,
      "key_out": []
     }
    },
-   "home_pct": 29.9,
-   "draw_pct": 24.9,
-   "away_pct": 45.2,
-   "xg_home": 1.4,
-   "xg_away": 1.76,
-   "over25": 61.2,
-   "btts": 63.2,
+   "home_pct": 33.9,
+   "draw_pct": 24.4,
+   "away_pct": 41.7,
+   "xg_home": 1.57,
+   "xg_away": 1.75,
+   "over25": 64.5,
+   "btts": 66.2,
    "cards5": 46.6,
    "cards": {
     "exp": 4.54,
@@ -1010,14 +1003,7 @@
        "p": 21.4,
        "gl": 5,
        "as": 2,
-       "ap": 13,
-       "price": {
-        "odd": 3.75,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 3.75
-        }
-       }
+       "ap": 13
       },
       {
        "id": 152982,
@@ -1025,14 +1011,7 @@
        "p": 18.4,
        "gl": 3,
        "as": 3,
-       "ap": 13,
-       "price": {
-        "odd": 2.88,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 2.88
-        }
-       }
+       "ap": 13
       }
      ],
      "bookings": [
@@ -1042,8 +1021,7 @@
        "p": 24.4,
        "yc": 4,
        "rc": 0,
-       "ap": 13,
-       "price": null
+       "ap": 13
       },
       {
        "id": 1864,
@@ -1051,8 +1029,7 @@
        "p": 23.4,
        "yc": 4,
        "rc": 0,
-       "ap": 13,
-       "price": null
+       "ap": 13
       }
      ],
      "defender": {
@@ -1103,14 +1080,7 @@
        "p": 41.0,
        "gl": 7,
        "as": 0,
-       "ap": 12,
-       "price": {
-        "odd": 2.1,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 2.1
-        }
-       }
+       "ap": 12
       },
       {
        "id": 1096,
@@ -1118,14 +1088,7 @@
        "p": 24.2,
        "gl": 3,
        "as": 1,
-       "ap": 11,
-       "price": {
-        "odd": 4.33,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 4.33
-        }
-       }
+       "ap": 11
       }
      ],
      "bookings": [
@@ -1135,8 +1098,7 @@
        "p": 25.5,
        "yc": 4,
        "rc": 0,
-       "ap": 11,
-       "price": null
+       "ap": 11
       },
       {
        "id": 6716,
@@ -1144,8 +1106,7 @@
        "p": 24.7,
        "yc": 4,
        "rc": 0,
-       "ap": 13,
-       "price": null
+       "ap": 13
       }
      ],
      "defender": {
@@ -1190,70 +1151,8 @@
     }
    },
    "injuries": {
-    "home": [
-     {
-      "id": 422780,
-      "name": "A. Anselmino",
-      "type": "Missing Fixture",
-      "reason": "Injury"
-     },
-     {
-      "id": 341642,
-      "name": "J. Hato",
-      "type": "Missing Fixture",
-      "reason": "Back Injury"
-     },
-     {
-      "id": 19545,
-      "name": "R. James",
-      "type": "Missing Fixture",
-      "reason": "Knee Injury"
-     },
-     {
-      "id": 10329,
-      "name": "Joao Pedro",
-      "type": "Missing Fixture",
-      "reason": "Thigh Injury"
-     },
-     {
-      "id": 20995,
-      "name": "M. Lacroix",
-      "type": "Missing Fixture",
-      "reason": "Muscle Injury"
-     }
-    ],
-    "away": [
-     {
-      "id": 180317,
-      "name": "C. Bradley",
-      "type": "Missing Fixture",
-      "reason": "Knee Injury"
-     },
-     {
-      "id": 174565,
-      "name": "H. Ekitike",
-      "type": "Missing Fixture",
-      "reason": "Achilles Tendon Injury"
-     },
-     {
-      "id": 247,
-      "name": "C. Gakpo",
-      "type": "Missing Fixture",
-      "reason": "Calf Injury"
-     },
-     {
-      "id": 542,
-      "name": "R. Gravenberch",
-      "type": "Missing Fixture",
-      "reason": "Heel Injury"
-     },
-     {
-      "id": 407032,
-      "name": "A. Nallo",
-      "type": "Missing Fixture",
-      "reason": "Leg Injury"
-     }
-    ]
+    "home": [],
+    "away": []
    },
    "lineup_confirmed": true,
    "previous": [
@@ -1603,78 +1502,1608 @@
      ]
     }
    ],
+   "odds": null
+  },
+  {
+   "id": 1557497,
+   "kickoff": "2026-12-05T15:00:00",
+   "round": "Regular Season - 14",
+   "home": "Aston Villa",
+   "away": "Crystal Palace",
+   "referee": "S. Attwell",
+   "ref_cards": 4.67,
+   "ref_games": 51,
+   "pick": "Home",
+   "model_pick": "Home",
+   "call_reason": "",
+   "low_data": false,
+   "market": {
+    "home": 57.3,
+    "draw": 23.5,
+    "away": 19.2
+   },
+   "injury_effect": {
+    "home": {
+     "goals_lost_pct": 0.0,
+     "defence_hit_pct": 0.0,
+     "key_out": []
+    },
+    "away": {
+     "goals_lost_pct": 1.8,
+     "defence_hit_pct": 0.0,
+     "key_out": [
+      "T. Mitchell"
+     ]
+    }
+   },
+   "home_pct": 60.9,
+   "draw_pct": 21.8,
+   "away_pct": 17.3,
+   "xg_home": 2.11,
+   "xg_away": 1.05,
+   "over25": 61.3,
+   "btts": 58.0,
+   "cards5": 42.5,
+   "cards": {
+    "exp": 4.3,
+    "home": 2.04,
+    "away": 2.27,
+    "over": {
+     "2.5": 77.7,
+     "3.5": 60.3,
+     "4.5": 42.5,
+     "5.5": 27.3,
+     "6.5": 16.2
+    }
+   },
+   "form": {
+    "home": {
+     "played": 7,
+     "win": 28.57142857142857,
+     "over25": 57.14285714285714,
+     "btts": 71.42857142857143
+    },
+    "away": {
+     "played": 7,
+     "win": 14.285714285714285,
+     "over25": 57.14285714285714,
+     "btts": 42.857142857142854
+    }
+   },
+   "venue": {
+    "home": {
+     "games": [
+      {
+       "date": "10/10/2026",
+       "home": "Aston Villa",
+       "away": "Brentford",
+       "hg": 2,
+       "ag": 2,
+       "ht": [
+        1,
+        1
+       ],
+       "ref": "C. Pawson",
+       "sx": {
+        "h": {
+         "pos": 52.0,
+         "xg": 2.28,
+         "sh": 20.0,
+         "sot": 7.0,
+         "co": 2.0,
+         "fo": 7.0,
+         "of": 1.0,
+         "sv": 3.0,
+         "pp": 80.0,
+         "yc": 2.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 48.0,
+         "xg": 1.06,
+         "sh": 14.0,
+         "sot": 4.0,
+         "co": 2.0,
+         "fo": 24.0,
+         "of": 1.0,
+         "sv": 5.0,
+         "pp": 79.0,
+         "yc": 5.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Y. Yarmolyuk",
+         "t": "a",
+         "m": 10
+        },
+        {
+         "n": "N. Jackson",
+         "t": "h",
+         "m": 12
+        },
+        {
+         "n": "J. McGinn",
+         "t": "h",
+         "m": 77
+        },
+        {
+         "n": "K. Ajer",
+         "t": "a",
+         "m": 79
+        }
+       ],
+       "cards": [
+        {
+         "n": "Igor Thiago",
+         "t": "a",
+         "m": 35,
+         "r": false
+        },
+        {
+         "n": "Emiliano Buendía",
+         "t": "h",
+         "m": 45,
+         "r": false
+        },
+        {
+         "n": "Matty Cash",
+         "t": "h",
+         "m": 72,
+         "r": false
+        },
+        {
+         "n": "Vitaly Janelt",
+         "t": "a",
+         "m": 75,
+         "r": false
+        },
+        {
+         "n": "Michael Kayode",
+         "t": "a",
+         "m": 82,
+         "r": false
+        },
+        {
+         "n": "Kristoffer Ajer",
+         "t": "a",
+         "m": 84,
+         "r": false
+        },
+        {
+         "n": "Callum Wilson",
+         "t": "a",
+         "m": 90,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "24/10/2026",
+       "home": "Aston Villa",
+       "away": "Manchester City",
+       "hg": 2,
+       "ag": 1,
+       "ht": [
+        1,
+        0
+       ],
+       "ref": "P. Bankes",
+       "sx": {
+        "h": {
+         "pos": 37.0,
+         "xg": 0.64,
+         "sh": 8.0,
+         "sot": 2.0,
+         "co": 4.0,
+         "fo": 21.0,
+         "of": 1.0,
+         "sv": 6.0,
+         "yc": 4.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 63.0,
+         "xg": 1.81,
+         "sh": 15.0,
+         "sot": 7.0,
+         "co": 7.0,
+         "fo": 17.0,
+         "of": 2.0,
+         "sv": 0.0,
+         "yc": 4.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Nicolas Jackson",
+         "t": "h",
+         "m": 6
+        },
+        {
+         "n": "Erling Haaland",
+         "t": "a",
+         "m": 52
+        },
+        {
+         "n": "Nicolas Jackson",
+         "t": "h",
+         "m": 60
+        }
+       ],
+       "cards": [
+        {
+         "n": "Marc Guehi",
+         "t": "a",
+         "m": 32,
+         "r": false
+        },
+        {
+         "n": "Rayan Cherki",
+         "t": "a",
+         "m": 38,
+         "r": false
+        },
+        {
+         "n": "Johan Manzambi",
+         "t": "h",
+         "m": 54,
+         "r": false
+        },
+        {
+         "n": "Matty Cash",
+         "t": "h",
+         "m": 55,
+         "r": false
+        },
+        {
+         "n": "Elliot Anderson",
+         "t": "a",
+         "m": 74,
+         "r": false
+        },
+        {
+         "n": "Ryan McAidoo",
+         "t": "a",
+         "m": 76,
+         "r": false
+        },
+        {
+         "n": "Brian Madjo",
+         "t": "h",
+         "m": 83,
+         "r": false
+        },
+        {
+         "n": "Emiliano Buendía",
+         "t": "h",
+         "m": 90,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "31/10/2026",
+       "home": "Aston Villa",
+       "away": "Fulham",
+       "hg": 1,
+       "ag": 1,
+       "ht": [
+        1,
+        0
+       ],
+       "ref": "S. Barrott",
+       "sx": {
+        "h": {
+         "pos": 45.0,
+         "xg": 1.87,
+         "sh": 16.0,
+         "sot": 3.0,
+         "co": 7.0,
+         "fo": 7.0,
+         "of": 2.0,
+         "sv": 4.0,
+         "yc": 1.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 55.0,
+         "xg": 2.26,
+         "sh": 14.0,
+         "sot": 5.0,
+         "co": 7.0,
+         "fo": 12.0,
+         "of": 4.0,
+         "sv": 2.0,
+         "yc": 3.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Nicolas Jackson",
+         "t": "h",
+         "m": 39
+        }
+       ],
+       "cards": [
+        {
+         "n": "David Affengruber",
+         "t": "a",
+         "m": 30,
+         "r": false
+        },
+        {
+         "n": "Calvin Bassey",
+         "t": "a",
+         "m": 45,
+         "r": false
+        },
+        {
+         "n": "Matty Cash",
+         "t": "h",
+         "m": 76,
+         "r": false
+        },
+        {
+         "n": "Tom Cairney",
+         "t": "a",
+         "m": 77,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "21/11/2026",
+       "home": "Aston Villa",
+       "away": "Sunderland",
+       "hg": 0,
+       "ag": 0,
+       "ht": [
+        0,
+        0
+       ],
+       "ref": "A. Madley",
+       "sx": {
+        "h": {
+         "pos": 72.0,
+         "xg": 1.11,
+         "sh": 19.0,
+         "sot": 7.0,
+         "co": 7.0,
+         "fo": 15.0,
+         "of": 0.0,
+         "sv": 1.0,
+         "yc": 2.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 28.0,
+         "xg": 0.31,
+         "sh": 7.0,
+         "sot": 1.0,
+         "co": 2.0,
+         "fo": 20.0,
+         "of": 5.0,
+         "sv": 8.0,
+         "yc": 2.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [],
+       "cards": [
+        {
+         "n": "Trai Hume",
+         "t": "a",
+         "m": 38,
+         "r": false
+        },
+        {
+         "n": "Leon Goretzka",
+         "t": "h",
+         "m": 54,
+         "r": false
+        },
+        {
+         "n": "Ian Maatsen",
+         "t": "h",
+         "m": 66,
+         "r": false
+        },
+        {
+         "n": "Nilson Angulo",
+         "t": "a",
+         "m": 85,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "02/12/2026",
+       "home": "Aston Villa",
+       "away": "Everton",
+       "hg": 2,
+       "ag": 1,
+       "ht": [
+        0,
+        1
+       ],
+       "ref": "T. Bramall",
+       "sx": {
+        "h": {
+         "pos": 56.0,
+         "xg": 1.81,
+         "sh": 14.0,
+         "sot": 4.0,
+         "co": 9.0,
+         "fo": 9.0,
+         "of": 1.0,
+         "sv": 2.0,
+         "yc": 3.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 44.0,
+         "xg": 2.2,
+         "sh": 14.0,
+         "sot": 3.0,
+         "co": 6.0,
+         "fo": 9.0,
+         "of": 1.0,
+         "sv": 1.0,
+         "yc": 4.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Jake O'Brien",
+         "t": "a",
+         "m": 7
+        },
+        {
+         "n": "João Gomes",
+         "t": "h",
+         "m": 60
+        },
+        {
+         "n": "Brian Madjo",
+         "t": "h",
+         "m": 75
+        }
+       ],
+       "cards": [
+        {
+         "n": "João Gomes",
+         "t": "h",
+         "m": 38,
+         "r": false
+        },
+        {
+         "n": "Emiliano Buendía",
+         "t": "h",
+         "m": 63,
+         "r": false
+        },
+        {
+         "n": "James Garner",
+         "t": "a",
+         "m": 69,
+         "r": false
+        },
+        {
+         "n": "Brennan Johnson",
+         "t": "a",
+         "m": 88,
+         "r": false
+        },
+        {
+         "n": "Unai Emery Etxegoien",
+         "t": "h",
+         "m": 90,
+         "r": false
+        },
+        {
+         "n": "Pau Torres",
+         "t": "h",
+         "m": 90,
+         "r": false
+        },
+        {
+         "n": "Kiernan Dewsbury-Hall",
+         "t": "a",
+         "m": 90,
+         "r": false
+        },
+        {
+         "n": "Jack Grealish",
+         "t": "a",
+         "m": 90,
+         "r": false
+        }
+       ]
+      }
+     ],
+     "played": 7,
+     "w": 2,
+     "d": 3,
+     "l": 2,
+     "last5": "DWDDW",
+     "gf": 1.14,
+     "ga": 1.14,
+     "cs": 14,
+     "fts": 29,
+     "sh": 13.0,
+     "sot": 4.0,
+     "co": 5.3,
+     "yc": 2.4
+    },
+    "away": {
+     "games": [
+      {
+       "date": "20/09/2026",
+       "home": "Leeds",
+       "away": "Crystal Palace",
+       "hg": 0,
+       "ag": 0,
+       "ht": [
+        0,
+        0
+       ],
+       "ref": "A. Herczeg",
+       "sx": {
+        "h": {
+         "pos": 51.0,
+         "xg": 1.31,
+         "sh": 13.0,
+         "sot": 2.0,
+         "co": 4.0,
+         "fo": 10.0,
+         "of": 2.0,
+         "sv": 5.0,
+         "pp": 80.0,
+         "yc": 2.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 49.0,
+         "xg": 1.06,
+         "sh": 12.0,
+         "sot": 4.0,
+         "co": 3.0,
+         "fo": 12.0,
+         "of": 2.0,
+         "sv": 2.0,
+         "pp": 80.0,
+         "yc": 3.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [],
+       "cards": [
+        {
+         "n": "Jayden Bogle",
+         "t": "h",
+         "m": 38,
+         "r": false
+        },
+        {
+         "n": "Ao Tanaka",
+         "t": "h",
+         "m": 62,
+         "r": false
+        },
+        {
+         "n": "Adam Wharton",
+         "t": "a",
+         "m": 64,
+         "r": false
+        },
+        {
+         "n": "Yéremy Pino",
+         "t": "a",
+         "m": 81,
+         "r": false
+        },
+        {
+         "n": "Jefferson Lerma",
+         "t": "a",
+         "m": 90,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "18/10/2026",
+       "home": "Brighton",
+       "away": "Crystal Palace",
+       "hg": 5,
+       "ag": 0,
+       "ht": [
+        3,
+        0
+       ],
+       "ref": "R. Jones",
+       "sx": {
+        "h": {
+         "pos": 57.0,
+         "xg": 2.02,
+         "sh": 17.0,
+         "sot": 9.0,
+         "co": 8.0,
+         "fo": 13.0,
+         "of": 2.0,
+         "sv": 1.0,
+         "yc": 2.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 43.0,
+         "xg": 0.77,
+         "sh": 5.0,
+         "sot": 1.0,
+         "co": 5.0,
+         "fo": 11.0,
+         "of": 2.0,
+         "sv": 5.0,
+         "yc": 1.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Diego Gomez",
+         "t": "h",
+         "m": 7
+        },
+        {
+         "n": "Yasin Ayari",
+         "t": "h",
+         "m": 10
+        },
+        {
+         "n": "Charalampos Kostoulas",
+         "t": "h",
+         "m": 49
+        },
+        {
+         "n": "Jack Hinshelwood",
+         "t": "h",
+         "m": 84
+        }
+       ],
+       "cards": [
+        {
+         "n": "Pascal Groß",
+         "t": "h",
+         "m": 29,
+         "r": false
+        },
+        {
+         "n": "Daichi Kamada",
+         "t": "a",
+         "m": 51,
+         "r": false
+        },
+        {
+         "n": "Chema Andrés",
+         "t": "h",
+         "m": 64,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "31/10/2026",
+       "home": "Tottenham",
+       "away": "Crystal Palace",
+       "hg": 2,
+       "ag": 0,
+       "ht": [
+        1,
+        0
+       ],
+       "ref": "M. Oliver",
+       "sx": {
+        "h": {
+         "pos": 79.0,
+         "xg": 3.34,
+         "sh": 34.0,
+         "sot": 9.0,
+         "co": 19.0,
+         "fo": 8.0,
+         "of": 2.0,
+         "sv": 1.0,
+         "yc": 1.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 21.0,
+         "xg": 0.21,
+         "sh": 2.0,
+         "sot": 1.0,
+         "co": 0.0,
+         "fo": 10.0,
+         "of": 1.0,
+         "sv": 7.0,
+         "yc": 1.0,
+         "rc": 1.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Archie Gray",
+         "t": "h",
+         "m": 25
+        },
+        {
+         "n": "Jan Paul van Hecke",
+         "t": "h",
+         "m": 73
+        }
+       ],
+       "cards": [
+        {
+         "n": "Jean-Philippe Mateta",
+         "t": "a",
+         "m": 13,
+         "r": true
+        },
+        {
+         "n": "Archie Gray",
+         "t": "h",
+         "m": 15,
+         "r": false
+        },
+        {
+         "n": "Oscar Mingueza",
+         "t": "a",
+         "m": 53,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "21/11/2026",
+       "home": "Coventry",
+       "away": "Crystal Palace",
+       "hg": 3,
+       "ag": 2,
+       "ht": [
+        2,
+        2
+       ],
+       "ref": "D. England",
+       "sx": {
+        "h": {
+         "pos": 42.0,
+         "xg": 2.14,
+         "sh": 11.0,
+         "sot": 7.0,
+         "co": 4.0,
+         "fo": 12.0,
+         "of": 3.0,
+         "sv": 3.0,
+         "yc": 1.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 58.0,
+         "xg": 1.8,
+         "sh": 14.0,
+         "sot": 5.0,
+         "co": 6.0,
+         "fo": 14.0,
+         "of": 1.0,
+         "sv": 4.0,
+         "yc": 2.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Taiwo Awoniyi",
+         "t": "h",
+         "m": 5
+        },
+        {
+         "n": "Yeremy Pino",
+         "t": "a",
+         "m": 13
+        },
+        {
+         "n": "Tatsuhiro Sakamoto",
+         "t": "h",
+         "m": 30
+        },
+        {
+         "n": "Jörgen Strand Larsen",
+         "t": "a",
+         "m": 45
+        }
+       ],
+       "cards": [
+        {
+         "n": "Adam Wharton",
+         "t": "a",
+         "m": 36,
+         "r": false
+        },
+        {
+         "n": "Frank Lampard",
+         "t": "h",
+         "m": 41,
+         "r": false
+        },
+        {
+         "n": "Matt Grimes",
+         "t": "h",
+         "m": 61,
+         "r": false
+        },
+        {
+         "n": "Yeremy Pino",
+         "t": "a",
+         "m": 75,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "02/12/2026",
+       "home": "Chelsea",
+       "away": "Crystal Palace",
+       "hg": 2,
+       "ag": 1,
+       "ht": [
+        0,
+        0
+       ],
+       "ref": "T. Kirk",
+       "sx": {
+        "h": {
+         "pos": 73.0,
+         "xg": 1.87,
+         "sh": 24.0,
+         "sot": 10.0,
+         "co": 12.0,
+         "fo": 4.0,
+         "of": 2.0,
+         "sv": 1.0,
+         "yc": 1.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 27.0,
+         "xg": 1.2,
+         "sh": 9.0,
+         "sot": 2.0,
+         "co": 1.0,
+         "fo": 12.0,
+         "of": 2.0,
+         "sv": 8.0,
+         "yc": 4.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Jean-Philippe Mateta",
+         "t": "a",
+         "m": 49
+        },
+        {
+         "n": "Levi Colwill",
+         "t": "h",
+         "m": 90
+        },
+        {
+         "n": "Estêvão Willian Almeida de Oliveira Gonçalves",
+         "t": "h",
+         "m": 90
+        }
+       ],
+       "cards": [
+        {
+         "n": "Adam Wharton",
+         "t": "a",
+         "m": 28,
+         "r": false
+        },
+        {
+         "n": "Chris Richards",
+         "t": "a",
+         "m": 43,
+         "r": false
+        },
+        {
+         "n": "Moises Caicedo",
+         "t": "h",
+         "m": 68,
+         "r": false
+        },
+        {
+         "n": "Ben Chilwell",
+         "t": "a",
+         "m": 86,
+         "r": false
+        },
+        {
+         "n": "Jörgen Strand Larsen",
+         "t": "a",
+         "m": 90,
+         "r": false
+        }
+       ]
+      }
+     ],
+     "played": 7,
+     "w": 1,
+     "d": 1,
+     "l": 5,
+     "last5": "DLLLL",
+     "gf": 0.86,
+     "ga": 2.29,
+     "cs": 14,
+     "fts": 57,
+     "sh": 9.0,
+     "sot": 3.1,
+     "co": 2.3,
+     "yc": 1.7
+    }
+   },
+   "goals": {
+    "home": {
+     "fh": 53.081435474511906,
+     "sh": 59.23300170877632,
+     "any": 80.87270960162759
+    },
+    "away": {
+     "fh": 42.38293249640643,
+     "sh": 48.286921088710386,
+     "any": 70.20444041549565
+    },
+    "match_fh": 72.96689900563243,
+    "match_sh": 78.91813000389541
+   },
+   "players": {
+    "home": {
+     "scorers": [
+      {
+       "id": 283058,
+       "name": "N. Jackson",
+       "p": 42.7,
+       "gl": 6,
+       "as": 1,
+       "ap": 12,
+       "price": {
+        "odd": 2.2,
+        "bookie": "Bet365",
+        "books": {
+         "Bet365": 2.2
+        }
+       }
+      },
+      {
+       "id": 406244,
+       "name": "J. Manzambi",
+       "p": 23.5,
+       "gl": 2,
+       "as": 4,
+       "ap": 10,
+       "price": {
+        "odd": 2.88,
+        "bookie": "Bet365",
+        "books": {
+         "Bet365": 2.88
+        }
+       }
+      }
+     ],
+     "bookings": [
+      {
+       "id": 19298,
+       "name": "M. Cash",
+       "p": 39.6,
+       "yc": 6,
+       "rc": 0,
+       "ap": 10,
+       "price": null
+      },
+      {
+       "id": 195103,
+       "name": "João Gomes",
+       "p": 34.6,
+       "yc": 4,
+       "rc": 1,
+       "ap": 9,
+       "price": null
+      }
+     ],
+     "defender": {
+      "id": 138816,
+      "name": "I. Maatsen",
+      "sot": 2
+     },
+     "cap": [
+      {
+       "id": 406244,
+       "name": "J. Manzambi",
+       "pos": "Midfielder",
+       "g": 23.5,
+       "a": 36.3,
+       "inv": 51.3
+      },
+      {
+       "id": 283058,
+       "name": "N. Jackson",
+       "pos": "Attacker",
+       "g": 42.7,
+       "a": 13.3,
+       "inv": 50.3
+      },
+      {
+       "id": 19191,
+       "name": "J.  McGinn",
+       "pos": "Midfielder",
+       "g": 17.3,
+       "a": 32.0,
+       "inv": 43.8
+      },
+      {
+       "id": 19071,
+       "name": "E. Buendía",
+       "pos": "Attacker",
+       "g": 19.4,
+       "a": 13.2,
+       "inv": 30.0
+      }
+     ]
+    },
+    "away": {
+     "scorers": [
+      {
+       "id": 2032,
+       "name": "J. Strand Larsen",
+       "p": 22.8,
+       "gl": 3,
+       "as": 1,
+       "ap": 11,
+       "price": {
+        "odd": 3.1,
+        "bookie": "Bet365",
+        "books": {
+         "Bet365": 3.1
+        }
+       }
+      },
+      {
+       "id": 184226,
+       "name": "Yeremy Pino",
+       "p": 14.2,
+       "gl": 2,
+       "as": 1,
+       "ap": 12,
+       "price": {
+        "odd": 6.0,
+        "bookie": "Bet365",
+        "books": {
+         "Bet365": 6.0
+        }
+       }
+      }
+     ],
+     "bookings": [
+      {
+       "id": 184226,
+       "name": "Yeremy Pino",
+       "p": 30.7,
+       "yc": 5,
+       "rc": 0,
+       "ap": 12,
+       "price": null
+      },
+      {
+       "id": 2490,
+       "name": "J. Lerma",
+       "p": 21.4,
+       "yc": 3,
+       "rc": 0,
+       "ap": 9,
+       "price": null
+      }
+     ],
+     "defender": {
+      "id": 126949,
+      "name": "C. Richards",
+      "sot": 2
+     },
+     "cap": [
+      {
+       "id": 2032,
+       "name": "J. Strand Larsen",
+       "pos": "Attacker",
+       "g": 22.8,
+       "a": 9.3,
+       "inv": 30.0
+      },
+      {
+       "id": 2601,
+       "name": "D. Kamada",
+       "pos": "Midfielder",
+       "g": 10.0,
+       "a": 19.2,
+       "inv": 27.3
+      },
+      {
+       "id": 184226,
+       "name": "Yeremy Pino",
+       "pos": "Midfielder",
+       "g": 14.2,
+       "a": 8.8,
+       "inv": 21.8
+      },
+      {
+       "id": 38747,
+       "name": "Q. Timber",
+       "pos": "Midfielder",
+       "g": 5.4,
+       "a": 16.5,
+       "inv": 21.0
+      }
+     ]
+    }
+   },
+   "injuries": {
+    "home": [
+     {
+      "id": 162714,
+      "name": "A. Onana",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 162012,
+      "name": "M. Ruggeri",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 278898,
+      "name": "C. Riad",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 2218,
+      "name": "I. Sarr",
+      "type": "Missing Fixture",
+      "reason": "Groin Injury"
+     },
+     {
+      "id": 2597,
+      "name": "T. Tomiyasu",
+      "type": "Missing Fixture",
+      "reason": "Calf Injury"
+     },
+     {
+      "id": 182201,
+      "name": "T. Mitchell",
+      "type": "Questionable",
+      "reason": "Injury"
+     }
+    ]
+   },
+   "lineup_confirmed": false,
+   "previous": [
+    {
+     "date": "07/01/2026",
+     "home": "Crystal Palace",
+     "away": "Aston Villa",
+     "hg": 0,
+     "ag": 0,
+     "ht": [
+      0,
+      0
+     ],
+     "ref": "A. Madley",
+     "sx": {
+      "h": {
+       "pos": 41.0,
+       "xg": 1.5,
+       "sh": 11.0,
+       "sot": 5.0,
+       "co": 3.0,
+       "fo": 8.0,
+       "of": 2.0,
+       "sv": 4.0,
+       "pp": 80.0,
+       "yc": 2.0,
+       "rc": 0.0
+      },
+      "a": {
+       "pos": 59.0,
+       "xg": 1.74,
+       "sh": 15.0,
+       "sot": 3.0,
+       "co": 5.0,
+       "fo": 3.0,
+       "of": 0.0,
+       "sv": 5.0,
+       "pp": 88.0,
+       "yc": 0.0,
+       "rc": 0.0
+      }
+     },
+     "goals": [],
+     "cards": [
+      {
+       "n": "Brennan Johnson",
+       "t": "h",
+       "m": 67,
+       "r": false
+      },
+      {
+       "n": "Tyrick Mitchell",
+       "t": "h",
+       "m": 83,
+       "r": false
+      }
+     ]
+    },
+    {
+     "date": "31/08/2025",
+     "home": "Aston Villa",
+     "away": "Crystal Palace",
+     "hg": 0,
+     "ag": 3,
+     "ht": [
+      0,
+      1
+     ],
+     "ref": "S. Attwell",
+     "sx": {
+      "h": {
+       "pos": 58.0,
+       "xg": 1.14,
+       "sh": 13.0,
+       "sot": 4.0,
+       "co": 10.0,
+       "fo": 7.0,
+       "of": 0.0,
+       "sv": 1.0,
+       "pp": 89.0,
+       "yc": 2.0,
+       "rc": 0.0
+      },
+      "a": {
+       "pos": 42.0,
+       "xg": 2.65,
+       "sh": 6.0,
+       "sot": 4.0,
+       "co": 1.0,
+       "fo": 14.0,
+       "of": 2.0,
+       "sv": 4.0,
+       "pp": 85.0,
+       "yc": 3.0,
+       "rc": 0.0
+      }
+     },
+     "goals": [
+      {
+       "n": "J. Mateta",
+       "t": "a",
+       "m": 21
+      },
+      {
+       "n": "M. Guehi",
+       "t": "a",
+       "m": 68
+      },
+      {
+       "n": "I. Sarr",
+       "t": "a",
+       "m": 78
+      }
+     ],
+     "cards": [
+      {
+       "n": "Matty Cash",
+       "t": "h",
+       "m": 13,
+       "r": false
+      },
+      {
+       "n": "Marco Bizot",
+       "t": "h",
+       "m": 20,
+       "r": false
+      },
+      {
+       "n": "Jean-Philippe Mateta",
+       "t": "a",
+       "m": 22,
+       "r": false
+      },
+      {
+       "n": "Will Hughes",
+       "t": "a",
+       "m": 52,
+       "r": false
+      },
+      {
+       "n": "Ismaïla Sarr",
+       "t": "a",
+       "m": 87,
+       "r": false
+      }
+     ]
+    },
+    {
+     "date": "25/02/2025",
+     "home": "Crystal Palace",
+     "away": "Aston Villa",
+     "hg": 4,
+     "ag": 1,
+     "ht": [
+      1,
+      0
+     ],
+     "ref": "S. Barrott",
+     "sx": {
+      "h": {
+       "pos": 36.0,
+       "xg": 4.31,
+       "sh": 19.0,
+       "sot": 6.0,
+       "co": 3.0,
+       "fo": 19.0,
+       "of": 7.0,
+       "sv": 1.0,
+       "pp": 73.0,
+       "yc": 3.0,
+       "rc": 0.0
+      },
+      "a": {
+       "pos": 64.0,
+       "xg": 0.38,
+       "sh": 6.0,
+       "sot": 2.0,
+       "co": 8.0,
+       "fo": 10.0,
+       "of": 7.0,
+       "sv": 2.0,
+       "pp": 86.0,
+       "yc": 1.0,
+       "rc": 0.0
+      }
+     },
+     "goals": [
+      {
+       "n": "I. Sarr",
+       "t": "h",
+       "m": 29
+      },
+      {
+       "n": "M. Rogers",
+       "t": "a",
+       "m": 52
+      },
+      {
+       "n": "J. Mateta",
+       "t": "h",
+       "m": 59
+      },
+      {
+       "n": "I. Sarr",
+       "t": "h",
+       "m": 71
+      },
+      {
+       "n": "E. Nketiah",
+       "t": "h",
+       "m": 90
+      }
+     ],
+     "cards": [
+      {
+       "n": "Will Hughes",
+       "t": "h",
+       "m": 35,
+       "r": false
+      },
+      {
+       "n": "Daniel Muñoz",
+       "t": "h",
+       "m": 45,
+       "r": false
+      },
+      {
+       "n": "Leon Bailey",
+       "t": "a",
+       "m": 82,
+       "r": false
+      },
+      {
+       "n": "Jefferson Lerma",
+       "t": "h",
+       "m": 87,
+       "r": false
+      }
+     ]
+    },
+    {
+     "date": "23/11/2024",
+     "home": "Aston Villa",
+     "away": "Crystal Palace",
+     "hg": 2,
+     "ag": 2,
+     "ht": [
+      1,
+      2
+     ],
+     "ref": "T. Robinson",
+     "sx": {
+      "h": {
+       "pos": 70.0,
+       "xg": 3.11,
+       "sh": 17.0,
+       "sot": 5.0,
+       "co": 10.0,
+       "fo": 10.0,
+       "of": 1.0,
+       "sv": 4.0,
+       "pp": 86.0,
+       "yc": 3.0,
+       "rc": 0.0
+      },
+      "a": {
+       "pos": 30.0,
+       "xg": 1.26,
+       "sh": 13.0,
+       "sot": 6.0,
+       "co": 1.0,
+       "fo": 11.0,
+       "of": 2.0,
+       "sv": 3.0,
+       "pp": 69.0,
+       "yc": 2.0,
+       "rc": 0.0
+      }
+     },
+     "goals": [
+      {
+       "n": "I. Sarr",
+       "t": "a",
+       "m": 4
+      },
+      {
+       "n": "O. Watkins",
+       "t": "h",
+       "m": 36
+      },
+      {
+       "n": "J. Devenny",
+       "t": "a",
+       "m": 45
+      },
+      {
+       "n": "R. Barkley",
+       "t": "h",
+       "m": 77
+      }
+     ],
+     "cards": [
+      {
+       "n": "Diego Carlos",
+       "t": "h",
+       "m": 59,
+       "r": false
+      },
+      {
+       "n": "Ian Maatsen",
+       "t": "h",
+       "m": 66,
+       "r": false
+      },
+      {
+       "n": "Trevoh Chalobah",
+       "t": "a",
+       "m": 77,
+       "r": false
+      },
+      {
+       "n": "Emiliano Buendía",
+       "t": "h",
+       "m": 85,
+       "r": false
+      },
+      {
+       "n": "Tyrick Mitchell",
+       "t": "a",
+       "m": 87,
+       "r": false
+      }
+     ]
+    }
+   ],
    "odds": {
     "home": {
-     "odd": 3.54,
+     "odd": 1.73,
      "bookie": "1xBet",
      "books": {
-      "William Hill": 3.3,
-      "Bet365": 3.5,
-      "Betfair": 3.4,
-      "BetVictor": 3.2
+      "William Hill": 1.67,
+      "Bet365": 1.65,
+      "Betfair": 1.67,
+      "BetVictor": 1.62
      }
     },
     "draw": {
-     "odd": 3.96,
+     "odd": 4.2,
      "bookie": "1xBet",
      "books": {
-      "William Hill": 3.7,
-      "Bet365": 3.8,
-      "Betfair": 3.8,
-      "BetVictor": 3.8
+      "William Hill": 3.9,
+      "Bet365": 4.1,
+      "Betfair": 4.0,
+      "BetVictor": 4.1
      }
     },
     "away": {
-     "odd": 2.08,
-     "bookie": "Pinnacle",
+     "odd": 5.25,
+     "bookie": "Bet365",
      "books": {
-      "William Hill": 2.0,
-      "Bet365": 2.0,
-      "Betfair": 2.05,
-      "BetVictor": 2.0
+      "William Hill": 4.75,
+      "Bet365": 5.25,
+      "Betfair": 5.0,
+      "BetVictor": 4.75
      }
     },
     "over25": {
-     "odd": 1.54,
-     "bookie": "Pinnacle",
+     "odd": 1.67,
+     "bookie": "1xBet",
      "books": {
-      "Bet365": 1.53,
-      "Betfair": 1.44,
-      "BetVictor": 1.48
+      "Bet365": 1.62,
+      "Betfair": 1.6,
+      "BetVictor": 1.57
      }
     },
     "under25": {
-     "odd": 2.65,
-     "bookie": "Betano",
+     "odd": 2.4,
+     "bookie": "1xBet",
      "books": {
-      "Bet365": 2.5,
-      "Betfair": 2.63,
-      "BetVictor": 2.41
+      "Bet365": 2.3,
+      "Betfair": 2.38,
+      "BetVictor": 2.21
      }
     },
     "btts_yes": {
-     "odd": 1.45,
-     "bookie": "Betfair",
+     "odd": 1.62,
+     "bookie": "Bet365",
      "books": {
-      "William Hill": 1.4,
-      "Bet365": 1.44,
-      "Betfair": 1.45,
-      "BetVictor": 1.4
+      "William Hill": 1.57,
+      "Bet365": 1.62,
+      "Betfair": 1.57,
+      "BetVictor": 1.57
      }
     },
     "btts_no": {
-     "odd": 2.75,
+     "odd": 2.3,
      "bookie": "William Hill",
      "books": {
-      "William Hill": 2.75,
-      "Bet365": 2.62,
-      "Betfair": 2.75,
-      "BetVictor": 2.7
+      "William Hill": 2.3,
+      "Bet365": 2.2,
+      "Betfair": 2.3,
+      "BetVictor": 2.25
      }
     },
     "cards_over45": {
-     "odd": 1.62,
-     "bookie": "Bet365",
+     "odd": 1.7,
+     "bookie": "Betano",
      "books": {
       "Bet365": 1.62
      }
@@ -1682,38 +3111,38 @@
     "cards": {
      "2.5": {
       "over": {
-       "odd": 1.13,
+       "odd": 1.15,
        "bookie": "Betano",
        "books": {}
       },
       "under": {
-       "odd": 5.3,
+       "odd": 5.0,
        "bookie": "Betano",
        "books": {}
       }
      },
      "3.5": {
       "over": {
-       "odd": 1.31,
-       "bookie": "Betano",
+       "odd": 1.36,
+       "bookie": "Pinnacle",
        "books": {}
       },
       "under": {
-       "odd": 3.25,
+       "odd": 3.05,
        "bookie": "Betano",
        "books": {}
       }
      },
      "4.5": {
       "over": {
-       "odd": 1.62,
-       "bookie": "Bet365",
+       "odd": 1.7,
+       "bookie": "Betano",
        "books": {
         "Bet365": 1.62
        }
       },
       "under": {
-       "odd": 2.27,
+       "odd": 2.21,
        "bookie": "Pinnacle",
        "books": {
         "Bet365": 2.2
@@ -1722,28 +3151,28 @@
      },
      "5.5": {
       "over": {
-       "odd": 2.25,
+       "odd": 2.32,
        "bookie": "Pinnacle",
        "books": {
-        "Bet365": 2.1
+        "Bet365": 2.2
        }
       },
       "under": {
-       "odd": 1.67,
+       "odd": 1.62,
        "bookie": "Bet365",
        "books": {
-        "Bet365": 1.67
+        "Bet365": 1.62
        }
       }
      },
      "6.5": {
       "over": {
-       "odd": 2.95,
+       "odd": 3.25,
        "bookie": "Betano",
        "books": {}
       },
       "under": {
-       "odd": 1.37,
+       "odd": 1.31,
        "bookie": "Betano",
        "books": {}
       }
@@ -1765,9 +3194,9 @@
    "call_reason": "",
    "low_data": true,
    "market": {
-    "home": 61.3,
-    "draw": 20.6,
-    "away": 18.1
+    "home": 60.1,
+    "draw": 21.0,
+    "away": 18.8
    },
    "injury_effect": {
     "home": {
@@ -2930,41 +4359,41 @@
    "previous": [],
    "odds": {
     "home": {
-     "odd": 1.6,
+     "odd": 1.62,
      "bookie": "Betano",
      "books": {
-      "William Hill": 1.53,
-      "Bet365": 1.55,
-      "Betfair": 1.55,
-      "BetVictor": 1.5
+      "William Hill": 1.57,
+      "Bet365": 1.57,
+      "Betfair": 1.57,
+      "BetVictor": 1.55
      }
     },
     "draw": {
-     "odd": 4.82,
+     "odd": 4.72,
      "bookie": "1xBet",
      "books": {
       "William Hill": 4.4,
-      "Bet365": 4.75,
+      "Bet365": 4.5,
       "Betfair": 4.6,
-      "BetVictor": 4.5
+      "BetVictor": 4.4
      }
     },
     "away": {
-     "odd": 5.78,
+     "odd": 5.43,
      "bookie": "1xBet",
      "books": {
       "William Hill": 5.0,
       "Bet365": 5.0,
-      "Betfair": 5.5,
-      "BetVictor": 5.25
+      "Betfair": 5.0,
+      "BetVictor": 5.0
      }
     },
     "over25": {
-     "odd": 1.5,
-     "bookie": "Betano",
+     "odd": 1.51,
+     "bookie": "Pinnacle",
      "books": {
       "Bet365": 1.44,
-      "Betfair": 1.44,
+      "Betfair": 1.5,
       "BetVictor": 1.45
      }
     },
@@ -2978,12 +4407,12 @@
      }
     },
     "btts_yes": {
-     "odd": 1.55,
-     "bookie": "Betano",
+     "odd": 1.53,
+     "bookie": "Bet365",
      "books": {
       "William Hill": 1.5,
       "Bet365": 1.53,
-      "Betfair": 1.53,
+      "Betfair": 1.5,
       "BetVictor": 1.5
      }
     },
@@ -2998,7 +4427,7 @@
      }
     },
     "cards_over45": {
-     "odd": 2.83,
+     "odd": 2.76,
      "bookie": "Pinnacle",
      "books": {
       "Bet365": 2.2
@@ -3007,35 +4436,35 @@
     "cards": {
      "2.5": {
       "over": {
-       "odd": 1.36,
-       "bookie": "Pinnacle",
+       "odd": 1.39,
+       "bookie": "Betano",
        "books": {}
       },
       "under": {
-       "odd": 3.1,
-       "bookie": "Betano",
+       "odd": 3.06,
+       "bookie": "Pinnacle",
        "books": {}
       }
      },
      "3.5": {
       "over": {
-       "odd": 1.92,
+       "odd": 1.87,
        "bookie": "Pinnacle",
        "books": {
-        "Bet365": 1.73
+        "Bet365": 1.67
        }
       },
       "under": {
-       "odd": 2.05,
-       "bookie": "Betano",
+       "odd": 2.1,
+       "bookie": "Bet365",
        "books": {
-        "Bet365": 2.0
+        "Bet365": 2.1
        }
       }
      },
      "4.5": {
       "over": {
-       "odd": 2.83,
+       "odd": 2.76,
        "bookie": "Pinnacle",
        "books": {
         "Bet365": 2.2
@@ -3051,24 +4480,24 @@
      },
      "5.5": {
       "over": {
-       "odd": 3.55,
+       "odd": 3.95,
        "bookie": "Betano",
        "books": {}
       },
       "under": {
-       "odd": 1.27,
+       "odd": 1.23,
        "bookie": "Betano",
        "books": {}
       }
      },
      "6.5": {
       "over": {
-       "odd": 5.3,
+       "odd": 5.9,
        "bookie": "Betano",
        "books": {}
       },
       "under": {
-       "odd": 1.13,
+       "odd": 1.11,
        "bookie": "Betano",
        "books": {}
       }
@@ -3090,9 +4519,9 @@
    "call_reason": "",
    "low_data": true,
    "market": {
-    "home": 68.8,
+    "home": 69.2,
     "draw": 19.2,
-    "away": 11.9
+    "away": 11.6
    },
    "injury_effect": {
     "home": {
@@ -4039,10 +5468,10 @@
        "as": 5,
        "ap": 13,
        "price": {
-        "odd": 2.0,
+        "odd": 2.05,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 2.0
+         "Bet365": 2.05
         }
        }
       }
@@ -4132,10 +5561,10 @@
        "as": 1,
        "ap": 8,
        "price": {
-        "odd": 6.5,
+        "odd": 7.0,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 6.5
+         "Bet365": 7.0
         }
        }
       }
@@ -4313,36 +5742,36 @@
       "William Hill": 1.36,
       "Bet365": 1.38,
       "Betfair": 1.36,
-      "BetVictor": 1.36
+      "BetVictor": 1.33
      }
     },
     "draw": {
-     "odd": 5.15,
-     "bookie": "Pinnacle",
+     "odd": 5.13,
+     "bookie": "1xBet",
      "books": {
       "William Hill": 4.8,
       "Bet365": 5.0,
       "Betfair": 5.0,
-      "BetVictor": 4.75
+      "BetVictor": 4.8
      }
     },
     "away": {
-     "odd": 8.5,
+     "odd": 9.0,
      "bookie": "Betfair",
      "books": {
-      "William Hill": 7.5,
+      "William Hill": 8.0,
       "Bet365": 7.5,
-      "Betfair": 8.5,
+      "Betfair": 9.0,
       "BetVictor": 8.0
      }
     },
     "over25": {
-     "odd": 1.7,
-     "bookie": "1xBet",
+     "odd": 1.71,
+     "bookie": "Pinnacle",
      "books": {
       "Bet365": 1.67,
-      "Betfair": 1.62,
-      "BetVictor": 1.61
+      "Betfair": 1.7,
+      "BetVictor": 1.63
      }
     },
     "under25": {
@@ -4350,32 +5779,32 @@
      "bookie": "1xBet",
      "books": {
       "Bet365": 2.2,
-      "Betfair": 2.2,
-      "BetVictor": 2.13
+      "Betfair": 2.15,
+      "BetVictor": 2.1
      }
     },
     "btts_yes": {
      "odd": 1.95,
      "bookie": "Bet365",
      "books": {
-      "William Hill": 1.73,
+      "William Hill": 1.91,
       "Bet365": 1.95,
       "Betfair": 1.91,
-      "BetVictor": 1.85
+      "BetVictor": 1.9
      }
     },
     "btts_no": {
-     "odd": 2.0,
+     "odd": 1.91,
      "bookie": "William Hill",
      "books": {
-      "William Hill": 2.0,
+      "William Hill": 1.91,
       "Bet365": 1.8,
-      "Betfair": 1.91,
-      "BetVictor": 1.83
+      "Betfair": 1.83,
+      "BetVictor": 1.8
      }
     },
     "cards_over45": {
-     "odd": 1.9,
+     "odd": 1.85,
      "bookie": "Pinnacle",
      "books": {
       "Bet365": 1.73
@@ -4384,31 +5813,31 @@
     "cards": {
      "2.5": {
       "over": {
-       "odd": 1.16,
+       "odd": 1.17,
        "bookie": "Betano",
        "books": {}
       },
       "under": {
-       "odd": 4.75,
+       "odd": 4.7,
        "bookie": "Betano",
        "books": {}
       }
      },
      "3.5": {
       "over": {
-       "odd": 1.38,
-       "bookie": "Pinnacle",
+       "odd": 1.39,
+       "bookie": "Betano",
        "books": {}
       },
       "under": {
-       "odd": 2.94,
+       "odd": 2.95,
        "bookie": "Pinnacle",
        "books": {}
       }
      },
      "4.5": {
       "over": {
-       "odd": 1.9,
+       "odd": 1.85,
        "bookie": "Pinnacle",
        "books": {
         "Bet365": 1.73
@@ -4429,7 +5858,7 @@
        "books": {}
       },
       "under": {
-       "odd": 1.53,
+       "odd": 1.52,
        "bookie": "Betano",
        "books": {}
       }
@@ -4463,9 +5892,9 @@
    "call_reason": "",
    "low_data": false,
    "market": {
-    "home": 66.0,
-    "draw": 20.6,
-    "away": 13.4
+    "home": 65.6,
+    "draw": 20.7,
+    "away": 13.7
    },
    "injury_effect": {
     "home": {
@@ -5588,23 +7017,23 @@
    "previous": [],
    "odds": {
     "home": {
-     "odd": 1.48,
-     "bookie": "1xBet",
+     "odd": 1.5,
+     "bookie": "Betano",
      "books": {
       "William Hill": 1.44,
-      "Bet365": 1.44,
-      "Betfair": 1.4,
+      "Bet365": 1.45,
+      "Betfair": 1.44,
       "BetVictor": 1.4
      }
     },
     "draw": {
-     "odd": 4.8,
-     "bookie": "Betano",
+     "odd": 4.78,
+     "bookie": "1xBet",
      "books": {
       "William Hill": 4.4,
       "Bet365": 4.75,
       "Betfair": 4.6,
-      "BetVictor": 4.5
+      "BetVictor": 4.4
      }
     },
     "away": {
@@ -5613,7 +7042,7 @@
      "books": {
       "William Hill": 7.0,
       "Bet365": 6.5,
-      "Betfair": 7.5,
+      "Betfair": 7.0,
       "BetVictor": 7.0
      }
     },
@@ -5622,17 +7051,17 @@
      "bookie": "1xBet",
      "books": {
       "Bet365": 1.73,
-      "Betfair": 1.67,
-      "BetVictor": 1.67
+      "Betfair": 1.7,
+      "BetVictor": 1.66
      }
     },
     "under25": {
-     "odd": 2.22,
-     "bookie": "1xBet",
+     "odd": 2.23,
+     "bookie": "Pinnacle",
      "books": {
       "Bet365": 2.1,
-      "Betfair": 2.15,
-      "BetVictor": 2.04
+      "Betfair": 2.1,
+      "BetVictor": 2.05
      }
     },
     "btts_yes": {
@@ -5641,8 +7070,8 @@
      "books": {
       "William Hill": 1.73,
       "Bet365": 1.95,
-      "Betfair": 1.91,
-      "BetVictor": 1.85
+      "Betfair": 1.87,
+      "BetVictor": 1.83
      }
     },
     "btts_no": {
@@ -5651,1750 +7080,78 @@
      "books": {
       "William Hill": 2.0,
       "Bet365": 1.8,
-      "Betfair": 1.91,
-      "BetVictor": 1.83
+      "Betfair": 1.87,
+      "BetVictor": 1.87
      }
     },
     "cards_over45": {
-     "odd": 2.24,
+     "odd": 2.51,
      "bookie": "Pinnacle",
      "books": {
-      "Bet365": 2.0
+      "Bet365": 2.2
      }
     },
     "cards": {
      "2.5": {
       "over": {
-       "odd": 1.25,
+       "odd": 1.3,
        "bookie": "Betano",
        "books": {}
       },
       "under": {
-       "odd": 3.7,
+       "odd": 3.35,
        "bookie": "Betano",
        "books": {}
       }
      },
      "3.5": {
       "over": {
-       "odd": 1.57,
-       "bookie": "Betano",
-       "books": {}
-      },
-      "under": {
-       "odd": 2.4,
+       "odd": 1.66,
        "bookie": "Pinnacle",
        "books": {}
-      }
-     },
-     "4.5": {
-      "over": {
-       "odd": 2.24,
-       "bookie": "Pinnacle",
-       "books": {
-        "Bet365": 2.0
-       }
-      },
-      "under": {
-       "odd": 1.73,
-       "bookie": "Bet365",
-       "books": {
-        "Bet365": 1.73
-       }
-      }
-     },
-     "5.5": {
-      "over": {
-       "odd": 3.0,
-       "bookie": "Betano",
-       "books": {}
-      },
-      "under": {
-       "odd": 1.35,
-       "bookie": "Betano",
-       "books": {}
-      }
-     },
-     "6.5": {
-      "over": {
-       "odd": 4.45,
-       "bookie": "Betano",
-       "books": {}
-      },
-      "under": {
-       "odd": 1.18,
-       "bookie": "Betano",
-       "books": {}
-      }
-     }
-    }
-   }
-  },
-  {
-   "id": 1557497,
-   "kickoff": "2026-12-05T15:00:00",
-   "round": "Regular Season - 14",
-   "home": "Aston Villa",
-   "away": "Crystal Palace",
-   "referee": "S. Attwell",
-   "ref_cards": 4.67,
-   "ref_games": 51,
-   "pick": "Home",
-   "model_pick": "Home",
-   "call_reason": "",
-   "low_data": false,
-   "market": {
-    "home": 57.3,
-    "draw": 23.0,
-    "away": 19.7
-   },
-   "injury_effect": {
-    "home": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
-    },
-    "away": {
-     "goals_lost_pct": 1.8,
-     "defence_hit_pct": 0.0,
-     "key_out": [
-      "T. Mitchell"
-     ]
-    }
-   },
-   "home_pct": 60.9,
-   "draw_pct": 21.8,
-   "away_pct": 17.3,
-   "xg_home": 2.11,
-   "xg_away": 1.05,
-   "over25": 61.3,
-   "btts": 58.0,
-   "cards5": 42.5,
-   "cards": {
-    "exp": 4.3,
-    "home": 2.04,
-    "away": 2.27,
-    "over": {
-     "2.5": 77.7,
-     "3.5": 60.3,
-     "4.5": 42.5,
-     "5.5": 27.3,
-     "6.5": 16.2
-    }
-   },
-   "form": {
-    "home": {
-     "played": 7,
-     "win": 28.57142857142857,
-     "over25": 57.14285714285714,
-     "btts": 71.42857142857143
-    },
-    "away": {
-     "played": 7,
-     "win": 14.285714285714285,
-     "over25": 57.14285714285714,
-     "btts": 42.857142857142854
-    }
-   },
-   "venue": {
-    "home": {
-     "games": [
-      {
-       "date": "10/10/2026",
-       "home": "Aston Villa",
-       "away": "Brentford",
-       "hg": 2,
-       "ag": 2,
-       "ht": [
-        1,
-        1
-       ],
-       "ref": "C. Pawson",
-       "sx": {
-        "h": {
-         "pos": 52.0,
-         "xg": 2.28,
-         "sh": 20.0,
-         "sot": 7.0,
-         "co": 2.0,
-         "fo": 7.0,
-         "of": 1.0,
-         "sv": 3.0,
-         "pp": 80.0,
-         "yc": 2.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 48.0,
-         "xg": 1.06,
-         "sh": 14.0,
-         "sot": 4.0,
-         "co": 2.0,
-         "fo": 24.0,
-         "of": 1.0,
-         "sv": 5.0,
-         "pp": 79.0,
-         "yc": 5.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Y. Yarmolyuk",
-         "t": "a",
-         "m": 10
-        },
-        {
-         "n": "N. Jackson",
-         "t": "h",
-         "m": 12
-        },
-        {
-         "n": "J. McGinn",
-         "t": "h",
-         "m": 77
-        },
-        {
-         "n": "K. Ajer",
-         "t": "a",
-         "m": 79
-        }
-       ],
-       "cards": [
-        {
-         "n": "Igor Thiago",
-         "t": "a",
-         "m": 35,
-         "r": false
-        },
-        {
-         "n": "Emiliano Buendía",
-         "t": "h",
-         "m": 45,
-         "r": false
-        },
-        {
-         "n": "Matty Cash",
-         "t": "h",
-         "m": 72,
-         "r": false
-        },
-        {
-         "n": "Vitaly Janelt",
-         "t": "a",
-         "m": 75,
-         "r": false
-        },
-        {
-         "n": "Michael Kayode",
-         "t": "a",
-         "m": 82,
-         "r": false
-        },
-        {
-         "n": "Kristoffer Ajer",
-         "t": "a",
-         "m": 84,
-         "r": false
-        },
-        {
-         "n": "Callum Wilson",
-         "t": "a",
-         "m": 90,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "24/10/2026",
-       "home": "Aston Villa",
-       "away": "Manchester City",
-       "hg": 2,
-       "ag": 1,
-       "ht": [
-        1,
-        0
-       ],
-       "ref": "P. Bankes",
-       "sx": {
-        "h": {
-         "pos": 37.0,
-         "xg": 0.64,
-         "sh": 8.0,
-         "sot": 2.0,
-         "co": 4.0,
-         "fo": 21.0,
-         "of": 1.0,
-         "sv": 6.0,
-         "yc": 4.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 63.0,
-         "xg": 1.81,
-         "sh": 15.0,
-         "sot": 7.0,
-         "co": 7.0,
-         "fo": 17.0,
-         "of": 2.0,
-         "sv": 0.0,
-         "yc": 4.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Nicolas Jackson",
-         "t": "h",
-         "m": 6
-        },
-        {
-         "n": "Erling Haaland",
-         "t": "a",
-         "m": 52
-        },
-        {
-         "n": "Nicolas Jackson",
-         "t": "h",
-         "m": 60
-        }
-       ],
-       "cards": [
-        {
-         "n": "Marc Guehi",
-         "t": "a",
-         "m": 32,
-         "r": false
-        },
-        {
-         "n": "Rayan Cherki",
-         "t": "a",
-         "m": 38,
-         "r": false
-        },
-        {
-         "n": "Johan Manzambi",
-         "t": "h",
-         "m": 54,
-         "r": false
-        },
-        {
-         "n": "Matty Cash",
-         "t": "h",
-         "m": 55,
-         "r": false
-        },
-        {
-         "n": "Elliot Anderson",
-         "t": "a",
-         "m": 74,
-         "r": false
-        },
-        {
-         "n": "Ryan McAidoo",
-         "t": "a",
-         "m": 76,
-         "r": false
-        },
-        {
-         "n": "Brian Madjo",
-         "t": "h",
-         "m": 83,
-         "r": false
-        },
-        {
-         "n": "Emiliano Buendía",
-         "t": "h",
-         "m": 90,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "31/10/2026",
-       "home": "Aston Villa",
-       "away": "Fulham",
-       "hg": 1,
-       "ag": 1,
-       "ht": [
-        1,
-        0
-       ],
-       "ref": "S. Barrott",
-       "sx": {
-        "h": {
-         "pos": 45.0,
-         "xg": 1.87,
-         "sh": 16.0,
-         "sot": 3.0,
-         "co": 7.0,
-         "fo": 7.0,
-         "of": 2.0,
-         "sv": 4.0,
-         "yc": 1.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 55.0,
-         "xg": 2.26,
-         "sh": 14.0,
-         "sot": 5.0,
-         "co": 7.0,
-         "fo": 12.0,
-         "of": 4.0,
-         "sv": 2.0,
-         "yc": 3.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Nicolas Jackson",
-         "t": "h",
-         "m": 39
-        }
-       ],
-       "cards": [
-        {
-         "n": "David Affengruber",
-         "t": "a",
-         "m": 30,
-         "r": false
-        },
-        {
-         "n": "Calvin Bassey",
-         "t": "a",
-         "m": 45,
-         "r": false
-        },
-        {
-         "n": "Matty Cash",
-         "t": "h",
-         "m": 76,
-         "r": false
-        },
-        {
-         "n": "Tom Cairney",
-         "t": "a",
-         "m": 77,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "21/11/2026",
-       "home": "Aston Villa",
-       "away": "Sunderland",
-       "hg": 0,
-       "ag": 0,
-       "ht": [
-        0,
-        0
-       ],
-       "ref": "A. Madley",
-       "sx": {
-        "h": {
-         "pos": 72.0,
-         "xg": 1.11,
-         "sh": 19.0,
-         "sot": 7.0,
-         "co": 7.0,
-         "fo": 15.0,
-         "of": 0.0,
-         "sv": 1.0,
-         "yc": 2.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 28.0,
-         "xg": 0.31,
-         "sh": 7.0,
-         "sot": 1.0,
-         "co": 2.0,
-         "fo": 20.0,
-         "of": 5.0,
-         "sv": 8.0,
-         "yc": 2.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [],
-       "cards": [
-        {
-         "n": "Trai Hume",
-         "t": "a",
-         "m": 38,
-         "r": false
-        },
-        {
-         "n": "Leon Goretzka",
-         "t": "h",
-         "m": 54,
-         "r": false
-        },
-        {
-         "n": "Ian Maatsen",
-         "t": "h",
-         "m": 66,
-         "r": false
-        },
-        {
-         "n": "Nilson Angulo",
-         "t": "a",
-         "m": 85,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "02/12/2026",
-       "home": "Aston Villa",
-       "away": "Everton",
-       "hg": 2,
-       "ag": 1,
-       "ht": [
-        0,
-        1
-       ],
-       "ref": "T. Bramall",
-       "sx": {
-        "h": {
-         "pos": 56.0,
-         "xg": 1.81,
-         "sh": 14.0,
-         "sot": 4.0,
-         "co": 9.0,
-         "fo": 9.0,
-         "of": 1.0,
-         "sv": 2.0,
-         "yc": 3.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 44.0,
-         "xg": 2.2,
-         "sh": 14.0,
-         "sot": 3.0,
-         "co": 6.0,
-         "fo": 9.0,
-         "of": 1.0,
-         "sv": 1.0,
-         "yc": 4.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Jake O'Brien",
-         "t": "a",
-         "m": 7
-        },
-        {
-         "n": "João Gomes",
-         "t": "h",
-         "m": 60
-        },
-        {
-         "n": "Brian Madjo",
-         "t": "h",
-         "m": 75
-        }
-       ],
-       "cards": [
-        {
-         "n": "João Gomes",
-         "t": "h",
-         "m": 38,
-         "r": false
-        },
-        {
-         "n": "Emiliano Buendía",
-         "t": "h",
-         "m": 63,
-         "r": false
-        },
-        {
-         "n": "James Garner",
-         "t": "a",
-         "m": 69,
-         "r": false
-        },
-        {
-         "n": "Brennan Johnson",
-         "t": "a",
-         "m": 88,
-         "r": false
-        },
-        {
-         "n": "Unai Emery Etxegoien",
-         "t": "h",
-         "m": 90,
-         "r": false
-        },
-        {
-         "n": "Pau Torres",
-         "t": "h",
-         "m": 90,
-         "r": false
-        },
-        {
-         "n": "Kiernan Dewsbury-Hall",
-         "t": "a",
-         "m": 90,
-         "r": false
-        },
-        {
-         "n": "Jack Grealish",
-         "t": "a",
-         "m": 90,
-         "r": false
-        }
-       ]
-      }
-     ],
-     "played": 7,
-     "w": 2,
-     "d": 3,
-     "l": 2,
-     "last5": "DWDDW",
-     "gf": 1.14,
-     "ga": 1.14,
-     "cs": 14,
-     "fts": 29,
-     "sh": 13.0,
-     "sot": 4.0,
-     "co": 5.3,
-     "yc": 2.4
-    },
-    "away": {
-     "games": [
-      {
-       "date": "20/09/2026",
-       "home": "Leeds",
-       "away": "Crystal Palace",
-       "hg": 0,
-       "ag": 0,
-       "ht": [
-        0,
-        0
-       ],
-       "ref": "A. Herczeg",
-       "sx": {
-        "h": {
-         "pos": 51.0,
-         "xg": 1.31,
-         "sh": 13.0,
-         "sot": 2.0,
-         "co": 4.0,
-         "fo": 10.0,
-         "of": 2.0,
-         "sv": 5.0,
-         "pp": 80.0,
-         "yc": 2.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 49.0,
-         "xg": 1.06,
-         "sh": 12.0,
-         "sot": 4.0,
-         "co": 3.0,
-         "fo": 12.0,
-         "of": 2.0,
-         "sv": 2.0,
-         "pp": 80.0,
-         "yc": 3.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [],
-       "cards": [
-        {
-         "n": "Jayden Bogle",
-         "t": "h",
-         "m": 38,
-         "r": false
-        },
-        {
-         "n": "Ao Tanaka",
-         "t": "h",
-         "m": 62,
-         "r": false
-        },
-        {
-         "n": "Adam Wharton",
-         "t": "a",
-         "m": 64,
-         "r": false
-        },
-        {
-         "n": "Yéremy Pino",
-         "t": "a",
-         "m": 81,
-         "r": false
-        },
-        {
-         "n": "Jefferson Lerma",
-         "t": "a",
-         "m": 90,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "18/10/2026",
-       "home": "Brighton",
-       "away": "Crystal Palace",
-       "hg": 5,
-       "ag": 0,
-       "ht": [
-        3,
-        0
-       ],
-       "ref": "R. Jones",
-       "sx": {
-        "h": {
-         "pos": 57.0,
-         "xg": 2.02,
-         "sh": 17.0,
-         "sot": 9.0,
-         "co": 8.0,
-         "fo": 13.0,
-         "of": 2.0,
-         "sv": 1.0,
-         "yc": 2.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 43.0,
-         "xg": 0.77,
-         "sh": 5.0,
-         "sot": 1.0,
-         "co": 5.0,
-         "fo": 11.0,
-         "of": 2.0,
-         "sv": 5.0,
-         "yc": 1.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Diego Gomez",
-         "t": "h",
-         "m": 7
-        },
-        {
-         "n": "Yasin Ayari",
-         "t": "h",
-         "m": 10
-        },
-        {
-         "n": "Charalampos Kostoulas",
-         "t": "h",
-         "m": 49
-        },
-        {
-         "n": "Jack Hinshelwood",
-         "t": "h",
-         "m": 84
-        }
-       ],
-       "cards": [
-        {
-         "n": "Pascal Groß",
-         "t": "h",
-         "m": 29,
-         "r": false
-        },
-        {
-         "n": "Daichi Kamada",
-         "t": "a",
-         "m": 51,
-         "r": false
-        },
-        {
-         "n": "Chema Andrés",
-         "t": "h",
-         "m": 64,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "31/10/2026",
-       "home": "Tottenham",
-       "away": "Crystal Palace",
-       "hg": 2,
-       "ag": 0,
-       "ht": [
-        1,
-        0
-       ],
-       "ref": "M. Oliver",
-       "sx": {
-        "h": {
-         "pos": 79.0,
-         "xg": 3.34,
-         "sh": 34.0,
-         "sot": 9.0,
-         "co": 19.0,
-         "fo": 8.0,
-         "of": 2.0,
-         "sv": 1.0,
-         "yc": 1.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 21.0,
-         "xg": 0.21,
-         "sh": 2.0,
-         "sot": 1.0,
-         "co": 0.0,
-         "fo": 10.0,
-         "of": 1.0,
-         "sv": 7.0,
-         "yc": 1.0,
-         "rc": 1.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Archie Gray",
-         "t": "h",
-         "m": 25
-        },
-        {
-         "n": "Jan Paul van Hecke",
-         "t": "h",
-         "m": 73
-        }
-       ],
-       "cards": [
-        {
-         "n": "Jean-Philippe Mateta",
-         "t": "a",
-         "m": 13,
-         "r": true
-        },
-        {
-         "n": "Archie Gray",
-         "t": "h",
-         "m": 15,
-         "r": false
-        },
-        {
-         "n": "Oscar Mingueza",
-         "t": "a",
-         "m": 53,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "21/11/2026",
-       "home": "Coventry",
-       "away": "Crystal Palace",
-       "hg": 3,
-       "ag": 2,
-       "ht": [
-        2,
-        2
-       ],
-       "ref": "D. England",
-       "sx": {
-        "h": {
-         "pos": 42.0,
-         "xg": 2.14,
-         "sh": 11.0,
-         "sot": 7.0,
-         "co": 4.0,
-         "fo": 12.0,
-         "of": 3.0,
-         "sv": 3.0,
-         "yc": 1.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 58.0,
-         "xg": 1.8,
-         "sh": 14.0,
-         "sot": 5.0,
-         "co": 6.0,
-         "fo": 14.0,
-         "of": 1.0,
-         "sv": 4.0,
-         "yc": 2.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Taiwo Awoniyi",
-         "t": "h",
-         "m": 5
-        },
-        {
-         "n": "Yeremy Pino",
-         "t": "a",
-         "m": 13
-        },
-        {
-         "n": "Tatsuhiro Sakamoto",
-         "t": "h",
-         "m": 30
-        },
-        {
-         "n": "Jörgen Strand Larsen",
-         "t": "a",
-         "m": 45
-        }
-       ],
-       "cards": [
-        {
-         "n": "Adam Wharton",
-         "t": "a",
-         "m": 36,
-         "r": false
-        },
-        {
-         "n": "Frank Lampard",
-         "t": "h",
-         "m": 41,
-         "r": false
-        },
-        {
-         "n": "Matt Grimes",
-         "t": "h",
-         "m": 61,
-         "r": false
-        },
-        {
-         "n": "Yeremy Pino",
-         "t": "a",
-         "m": 75,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "02/12/2026",
-       "home": "Chelsea",
-       "away": "Crystal Palace",
-       "hg": 2,
-       "ag": 1,
-       "ht": [
-        0,
-        0
-       ],
-       "ref": "T. Kirk",
-       "sx": {
-        "h": {
-         "pos": 73.0,
-         "xg": 1.87,
-         "sh": 24.0,
-         "sot": 10.0,
-         "co": 12.0,
-         "fo": 4.0,
-         "of": 2.0,
-         "sv": 1.0,
-         "yc": 1.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 27.0,
-         "xg": 1.2,
-         "sh": 9.0,
-         "sot": 2.0,
-         "co": 1.0,
-         "fo": 12.0,
-         "of": 2.0,
-         "sv": 8.0,
-         "yc": 4.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Jean-Philippe Mateta",
-         "t": "a",
-         "m": 49
-        },
-        {
-         "n": "Levi Colwill",
-         "t": "h",
-         "m": 90
-        },
-        {
-         "n": "Estêvão Willian Almeida de Oliveira Gonçalves",
-         "t": "h",
-         "m": 90
-        }
-       ],
-       "cards": [
-        {
-         "n": "Adam Wharton",
-         "t": "a",
-         "m": 28,
-         "r": false
-        },
-        {
-         "n": "Chris Richards",
-         "t": "a",
-         "m": 43,
-         "r": false
-        },
-        {
-         "n": "Moises Caicedo",
-         "t": "h",
-         "m": 68,
-         "r": false
-        },
-        {
-         "n": "Ben Chilwell",
-         "t": "a",
-         "m": 86,
-         "r": false
-        },
-        {
-         "n": "Jörgen Strand Larsen",
-         "t": "a",
-         "m": 90,
-         "r": false
-        }
-       ]
-      }
-     ],
-     "played": 7,
-     "w": 1,
-     "d": 1,
-     "l": 5,
-     "last5": "DLLLL",
-     "gf": 0.86,
-     "ga": 2.29,
-     "cs": 14,
-     "fts": 57,
-     "sh": 9.0,
-     "sot": 3.1,
-     "co": 2.3,
-     "yc": 1.7
-    }
-   },
-   "goals": {
-    "home": {
-     "fh": 53.081435474511906,
-     "sh": 59.23300170877632,
-     "any": 80.87270960162759
-    },
-    "away": {
-     "fh": 42.38293249640643,
-     "sh": 48.286921088710386,
-     "any": 70.20444041549565
-    },
-    "match_fh": 72.96689900563243,
-    "match_sh": 78.91813000389541
-   },
-   "players": {
-    "home": {
-     "scorers": [
-      {
-       "id": 283058,
-       "name": "N. Jackson",
-       "p": 42.7,
-       "gl": 6,
-       "as": 1,
-       "ap": 12,
-       "price": {
-        "odd": 2.2,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 2.2
-        }
-       }
-      },
-      {
-       "id": 406244,
-       "name": "J. Manzambi",
-       "p": 23.5,
-       "gl": 2,
-       "as": 4,
-       "ap": 10,
-       "price": {
-        "odd": 2.75,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 2.75
-        }
-       }
-      }
-     ],
-     "bookings": [
-      {
-       "id": 19298,
-       "name": "M. Cash",
-       "p": 39.6,
-       "yc": 6,
-       "rc": 0,
-       "ap": 10,
-       "price": null
-      },
-      {
-       "id": 195103,
-       "name": "João Gomes",
-       "p": 34.6,
-       "yc": 4,
-       "rc": 1,
-       "ap": 9,
-       "price": null
-      }
-     ],
-     "defender": {
-      "id": 138816,
-      "name": "I. Maatsen",
-      "sot": 2
-     },
-     "cap": [
-      {
-       "id": 406244,
-       "name": "J. Manzambi",
-       "pos": "Midfielder",
-       "g": 23.5,
-       "a": 36.3,
-       "inv": 51.3
-      },
-      {
-       "id": 283058,
-       "name": "N. Jackson",
-       "pos": "Attacker",
-       "g": 42.7,
-       "a": 13.3,
-       "inv": 50.3
-      },
-      {
-       "id": 19191,
-       "name": "J.  McGinn",
-       "pos": "Midfielder",
-       "g": 17.3,
-       "a": 32.0,
-       "inv": 43.8
-      },
-      {
-       "id": 19071,
-       "name": "E. Buendía",
-       "pos": "Attacker",
-       "g": 19.4,
-       "a": 13.2,
-       "inv": 30.0
-      }
-     ]
-    },
-    "away": {
-     "scorers": [
-      {
-       "id": 2032,
-       "name": "J. Strand Larsen",
-       "p": 22.8,
-       "gl": 3,
-       "as": 1,
-       "ap": 11,
-       "price": {
-        "odd": 3.1,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 3.1
-        }
-       }
-      },
-      {
-       "id": 184226,
-       "name": "Yeremy Pino",
-       "p": 14.2,
-       "gl": 2,
-       "as": 1,
-       "ap": 12,
-       "price": {
-        "odd": 6.0,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 6.0
-        }
-       }
-      }
-     ],
-     "bookings": [
-      {
-       "id": 184226,
-       "name": "Yeremy Pino",
-       "p": 30.7,
-       "yc": 5,
-       "rc": 0,
-       "ap": 12,
-       "price": null
-      },
-      {
-       "id": 2490,
-       "name": "J. Lerma",
-       "p": 21.4,
-       "yc": 3,
-       "rc": 0,
-       "ap": 9,
-       "price": null
-      }
-     ],
-     "defender": {
-      "id": 126949,
-      "name": "C. Richards",
-      "sot": 2
-     },
-     "cap": [
-      {
-       "id": 2032,
-       "name": "J. Strand Larsen",
-       "pos": "Attacker",
-       "g": 22.8,
-       "a": 9.3,
-       "inv": 30.0
-      },
-      {
-       "id": 2601,
-       "name": "D. Kamada",
-       "pos": "Midfielder",
-       "g": 10.0,
-       "a": 19.2,
-       "inv": 27.3
-      },
-      {
-       "id": 184226,
-       "name": "Yeremy Pino",
-       "pos": "Midfielder",
-       "g": 14.2,
-       "a": 8.8,
-       "inv": 21.8
-      },
-      {
-       "id": 38747,
-       "name": "Q. Timber",
-       "pos": "Midfielder",
-       "g": 5.4,
-       "a": 16.5,
-       "inv": 21.0
-      }
-     ]
-    }
-   },
-   "injuries": {
-    "home": [
-     {
-      "id": 162714,
-      "name": "A. Onana",
-      "type": "Missing Fixture",
-      "reason": "Knee Injury - ACL"
-     },
-     {
-      "id": 162012,
-      "name": "M. Ruggeri",
-      "type": "Missing Fixture",
-      "reason": "Muscle Injury"
-     }
-    ],
-    "away": [
-     {
-      "id": 278898,
-      "name": "C. Riad",
-      "type": "Missing Fixture",
-      "reason": "Knee Injury - ACL"
-     },
-     {
-      "id": 2218,
-      "name": "I. Sarr",
-      "type": "Missing Fixture",
-      "reason": "Groin Injury"
-     },
-     {
-      "id": 2597,
-      "name": "T. Tomiyasu",
-      "type": "Missing Fixture",
-      "reason": "Calf Injury"
-     },
-     {
-      "id": 182201,
-      "name": "T. Mitchell",
-      "type": "Questionable",
-      "reason": "Injury"
-     }
-    ]
-   },
-   "lineup_confirmed": false,
-   "previous": [
-    {
-     "date": "07/01/2026",
-     "home": "Crystal Palace",
-     "away": "Aston Villa",
-     "hg": 0,
-     "ag": 0,
-     "ht": [
-      0,
-      0
-     ],
-     "ref": "A. Madley",
-     "sx": {
-      "h": {
-       "pos": 41.0,
-       "xg": 1.5,
-       "sh": 11.0,
-       "sot": 5.0,
-       "co": 3.0,
-       "fo": 8.0,
-       "of": 2.0,
-       "sv": 4.0,
-       "pp": 80.0,
-       "yc": 2.0,
-       "rc": 0.0
-      },
-      "a": {
-       "pos": 59.0,
-       "xg": 1.74,
-       "sh": 15.0,
-       "sot": 3.0,
-       "co": 5.0,
-       "fo": 3.0,
-       "of": 0.0,
-       "sv": 5.0,
-       "pp": 88.0,
-       "yc": 0.0,
-       "rc": 0.0
-      }
-     },
-     "goals": [],
-     "cards": [
-      {
-       "n": "Brennan Johnson",
-       "t": "h",
-       "m": 67,
-       "r": false
-      },
-      {
-       "n": "Tyrick Mitchell",
-       "t": "h",
-       "m": 83,
-       "r": false
-      }
-     ]
-    },
-    {
-     "date": "31/08/2025",
-     "home": "Aston Villa",
-     "away": "Crystal Palace",
-     "hg": 0,
-     "ag": 3,
-     "ht": [
-      0,
-      1
-     ],
-     "ref": "S. Attwell",
-     "sx": {
-      "h": {
-       "pos": 58.0,
-       "xg": 1.14,
-       "sh": 13.0,
-       "sot": 4.0,
-       "co": 10.0,
-       "fo": 7.0,
-       "of": 0.0,
-       "sv": 1.0,
-       "pp": 89.0,
-       "yc": 2.0,
-       "rc": 0.0
-      },
-      "a": {
-       "pos": 42.0,
-       "xg": 2.65,
-       "sh": 6.0,
-       "sot": 4.0,
-       "co": 1.0,
-       "fo": 14.0,
-       "of": 2.0,
-       "sv": 4.0,
-       "pp": 85.0,
-       "yc": 3.0,
-       "rc": 0.0
-      }
-     },
-     "goals": [
-      {
-       "n": "J. Mateta",
-       "t": "a",
-       "m": 21
-      },
-      {
-       "n": "M. Guehi",
-       "t": "a",
-       "m": 68
-      },
-      {
-       "n": "I. Sarr",
-       "t": "a",
-       "m": 78
-      }
-     ],
-     "cards": [
-      {
-       "n": "Matty Cash",
-       "t": "h",
-       "m": 13,
-       "r": false
-      },
-      {
-       "n": "Marco Bizot",
-       "t": "h",
-       "m": 20,
-       "r": false
-      },
-      {
-       "n": "Jean-Philippe Mateta",
-       "t": "a",
-       "m": 22,
-       "r": false
-      },
-      {
-       "n": "Will Hughes",
-       "t": "a",
-       "m": 52,
-       "r": false
-      },
-      {
-       "n": "Ismaïla Sarr",
-       "t": "a",
-       "m": 87,
-       "r": false
-      }
-     ]
-    },
-    {
-     "date": "25/02/2025",
-     "home": "Crystal Palace",
-     "away": "Aston Villa",
-     "hg": 4,
-     "ag": 1,
-     "ht": [
-      1,
-      0
-     ],
-     "ref": "S. Barrott",
-     "sx": {
-      "h": {
-       "pos": 36.0,
-       "xg": 4.31,
-       "sh": 19.0,
-       "sot": 6.0,
-       "co": 3.0,
-       "fo": 19.0,
-       "of": 7.0,
-       "sv": 1.0,
-       "pp": 73.0,
-       "yc": 3.0,
-       "rc": 0.0
-      },
-      "a": {
-       "pos": 64.0,
-       "xg": 0.38,
-       "sh": 6.0,
-       "sot": 2.0,
-       "co": 8.0,
-       "fo": 10.0,
-       "of": 7.0,
-       "sv": 2.0,
-       "pp": 86.0,
-       "yc": 1.0,
-       "rc": 0.0
-      }
-     },
-     "goals": [
-      {
-       "n": "I. Sarr",
-       "t": "h",
-       "m": 29
-      },
-      {
-       "n": "M. Rogers",
-       "t": "a",
-       "m": 52
-      },
-      {
-       "n": "J. Mateta",
-       "t": "h",
-       "m": 59
-      },
-      {
-       "n": "I. Sarr",
-       "t": "h",
-       "m": 71
-      },
-      {
-       "n": "E. Nketiah",
-       "t": "h",
-       "m": 90
-      }
-     ],
-     "cards": [
-      {
-       "n": "Will Hughes",
-       "t": "h",
-       "m": 35,
-       "r": false
-      },
-      {
-       "n": "Daniel Muñoz",
-       "t": "h",
-       "m": 45,
-       "r": false
-      },
-      {
-       "n": "Leon Bailey",
-       "t": "a",
-       "m": 82,
-       "r": false
-      },
-      {
-       "n": "Jefferson Lerma",
-       "t": "h",
-       "m": 87,
-       "r": false
-      }
-     ]
-    },
-    {
-     "date": "23/11/2024",
-     "home": "Aston Villa",
-     "away": "Crystal Palace",
-     "hg": 2,
-     "ag": 2,
-     "ht": [
-      1,
-      2
-     ],
-     "ref": "T. Robinson",
-     "sx": {
-      "h": {
-       "pos": 70.0,
-       "xg": 3.11,
-       "sh": 17.0,
-       "sot": 5.0,
-       "co": 10.0,
-       "fo": 10.0,
-       "of": 1.0,
-       "sv": 4.0,
-       "pp": 86.0,
-       "yc": 3.0,
-       "rc": 0.0
-      },
-      "a": {
-       "pos": 30.0,
-       "xg": 1.26,
-       "sh": 13.0,
-       "sot": 6.0,
-       "co": 1.0,
-       "fo": 11.0,
-       "of": 2.0,
-       "sv": 3.0,
-       "pp": 69.0,
-       "yc": 2.0,
-       "rc": 0.0
-      }
-     },
-     "goals": [
-      {
-       "n": "I. Sarr",
-       "t": "a",
-       "m": 4
-      },
-      {
-       "n": "O. Watkins",
-       "t": "h",
-       "m": 36
-      },
-      {
-       "n": "J. Devenny",
-       "t": "a",
-       "m": 45
-      },
-      {
-       "n": "R. Barkley",
-       "t": "h",
-       "m": 77
-      }
-     ],
-     "cards": [
-      {
-       "n": "Diego Carlos",
-       "t": "h",
-       "m": 59,
-       "r": false
-      },
-      {
-       "n": "Ian Maatsen",
-       "t": "h",
-       "m": 66,
-       "r": false
-      },
-      {
-       "n": "Trevoh Chalobah",
-       "t": "a",
-       "m": 77,
-       "r": false
-      },
-      {
-       "n": "Emiliano Buendía",
-       "t": "h",
-       "m": 85,
-       "r": false
-      },
-      {
-       "n": "Tyrick Mitchell",
-       "t": "a",
-       "m": 87,
-       "r": false
-      }
-     ]
-    }
-   ],
-   "odds": {
-    "home": {
-     "odd": 1.7,
-     "bookie": "Betano",
-     "books": {
-      "William Hill": 1.67,
-      "Bet365": 1.65,
-      "Betfair": 1.67,
-      "BetVictor": 1.6
-     }
-    },
-    "draw": {
-     "odd": 4.36,
-     "bookie": "1xBet",
-     "books": {
-      "William Hill": 3.9,
-      "Bet365": 4.2,
-      "Betfair": 4.2,
-      "BetVictor": 4.1
-     }
-    },
-    "away": {
-     "odd": 5.18,
-     "bookie": "1xBet",
-     "books": {
-      "William Hill": 4.6,
-      "Bet365": 5.0,
-      "Betfair": 4.75,
-      "BetVictor": 4.8
-     }
-    },
-    "over25": {
-     "odd": 1.63,
-     "bookie": "Pinnacle",
-     "books": {
-      "Bet365": 1.62,
-      "Betfair": 1.57,
-      "BetVictor": 1.56
-     }
-    },
-    "under25": {
-     "odd": 2.42,
-     "bookie": "1xBet",
-     "books": {
-      "Bet365": 2.3,
-      "Betfair": 2.3,
-      "BetVictor": 2.23
-     }
-    },
-    "btts_yes": {
-     "odd": 1.65,
-     "bookie": "Betfair",
-     "books": {
-      "William Hill": 1.57,
-      "Bet365": 1.62,
-      "Betfair": 1.65,
-      "BetVictor": 1.57
-     }
-    },
-    "btts_no": {
-     "odd": 2.3,
-     "bookie": "William Hill",
-     "books": {
-      "William Hill": 2.3,
-      "Bet365": 2.2,
-      "Betfair": 2.25,
-      "BetVictor": 2.25
-     }
-    },
-    "cards_over45": {
-     "odd": 1.79,
-     "bookie": "Pinnacle",
-     "books": {
-      "Bet365": 1.62
-     }
-    },
-    "cards": {
-     "2.5": {
-      "over": {
-       "odd": 1.16,
-       "bookie": "Betano",
-       "books": {}
-      },
-      "under": {
-       "odd": 4.8,
-       "bookie": "Betano",
-       "books": {}
-      }
-     },
-     "3.5": {
-      "over": {
-       "odd": 1.38,
-       "bookie": "Betano",
-       "books": {}
-      },
-      "under": {
-       "odd": 3.0,
-       "bookie": "Pinnacle",
-       "books": {}
-      }
-     },
-     "4.5": {
-      "over": {
-       "odd": 1.79,
-       "bookie": "Pinnacle",
-       "books": {
-        "Bet365": 1.62
-       }
       },
       "under": {
        "odd": 2.2,
-       "bookie": "Bet365",
+       "bookie": "Pinnacle",
+       "books": {}
+      }
+     },
+     "4.5": {
+      "over": {
+       "odd": 2.51,
+       "bookie": "Pinnacle",
        "books": {
         "Bet365": 2.2
+       }
+      },
+      "under": {
+       "odd": 1.62,
+       "bookie": "Bet365",
+       "books": {
+        "Bet365": 1.62
        }
       }
      },
      "5.5": {
       "over": {
-       "odd": 2.49,
-       "bookie": "Pinnacle",
-       "books": {}
-      },
-      "under": {
-       "odd": 1.53,
-       "bookie": "Betano",
-       "books": {}
-      }
-     },
-     "6.5": {
-      "over": {
-       "odd": 3.4,
+       "odd": 3.35,
        "bookie": "Betano",
        "books": {}
       },
       "under": {
        "odd": 1.29,
+       "bookie": "Betano",
+       "books": {}
+      }
+     },
+     "6.5": {
+      "over": {
+       "odd": 5.0,
+       "bookie": "Betano",
+       "books": {}
+      },
+      "under": {
+       "odd": 1.15,
        "bookie": "Betano",
        "books": {}
       }
@@ -7416,9 +7173,9 @@
    "call_reason": "",
    "low_data": false,
    "market": {
-    "home": 32.1,
-    "draw": 28.1,
-    "away": 39.8
+    "home": 29.3,
+    "draw": 28.8,
+    "away": 41.9
    },
    "injury_effect": {
     "home": {
@@ -8244,10 +8001,10 @@
        "as": 4,
        "ap": 12,
        "price": {
-        "odd": 3.4,
+        "odd": 3.5,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.4
+         "Bet365": 3.5
         }
        }
       },
@@ -8259,10 +8016,10 @@
        "as": 0,
        "ap": 9,
        "price": {
-        "odd": 3.4,
+        "odd": 3.5,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.4
+         "Bet365": 3.5
         }
        }
       }
@@ -8352,10 +8109,10 @@
        "as": 0,
        "ap": 12,
        "price": {
-        "odd": 5.5,
+        "odd": 6.0,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 5.5
+         "Bet365": 6.0
         }
        }
       }
@@ -8863,78 +8620,78 @@
    ],
    "odds": {
     "home": {
-     "odd": 3.08,
+     "odd": 3.37,
      "bookie": "Pinnacle",
      "books": {
-      "William Hill": 2.9,
-      "Bet365": 3.0,
-      "Betfair": 3.0,
-      "BetVictor": 2.9
+      "William Hill": 3.2,
+      "Bet365": 3.25,
+      "Betfair": 3.3,
+      "BetVictor": 3.13
      }
     },
     "draw": {
-     "odd": 3.52,
+     "odd": 3.38,
      "bookie": "1xBet",
      "books": {
-      "William Hill": 3.3,
-      "Bet365": 3.4,
-      "Betfair": 3.4,
-      "BetVictor": 3.4
+      "William Hill": 3.2,
+      "Bet365": 3.3,
+      "Betfair": 3.3,
+      "BetVictor": 3.3
      }
     },
     "away": {
-     "odd": 2.47,
+     "odd": 2.38,
      "bookie": "1xBet",
      "books": {
-      "William Hill": 2.38,
-      "Bet365": 2.38,
-      "Betfair": 2.45,
-      "BetVictor": 2.3
+      "William Hill": 2.25,
+      "Bet365": 2.25,
+      "Betfair": 2.3,
+      "BetVictor": 2.2
      }
     },
     "over25": {
-     "odd": 1.92,
-     "bookie": "1xBet",
+     "odd": 2.05,
+     "bookie": "Pinnacle",
      "books": {
-      "Bet365": 1.91,
-      "Betfair": 1.83,
-      "BetVictor": 1.8
+      "Bet365": 2.0,
+      "Betfair": 1.95,
+      "BetVictor": 1.91
      }
     },
     "under25": {
-     "odd": 2.02,
+     "odd": 1.9,
      "bookie": "1xBet",
      "books": {
-      "Bet365": 1.91,
-      "Betfair": 1.91,
-      "BetVictor": 1.87
+      "Bet365": 1.8,
+      "Betfair": 1.8,
+      "BetVictor": 1.77
      }
     },
     "btts_yes": {
-     "odd": 1.67,
+     "odd": 1.75,
      "bookie": "Bet365",
      "books": {
-      "William Hill": 1.62,
-      "Bet365": 1.67,
-      "Betfair": 1.62,
-      "BetVictor": 1.65
+      "William Hill": 1.7,
+      "Bet365": 1.75,
+      "Betfair": 1.75,
+      "BetVictor": 1.73
      }
     },
     "btts_no": {
-     "odd": 2.3,
+     "odd": 2.1,
      "bookie": "Betfair",
      "books": {
-      "William Hill": 2.2,
-      "Bet365": 2.1,
-      "Betfair": 2.3,
-      "BetVictor": 2.1
+      "William Hill": 2.05,
+      "Bet365": 2.0,
+      "Betfair": 2.1,
+      "BetVictor": 2.0
      }
     },
     "cards_over45": {
-     "odd": 1.91,
-     "bookie": "Bet365",
+     "odd": 1.88,
+     "bookie": "Pinnacle",
      "books": {
-      "Bet365": 1.91
+      "Bet365": 1.8
      }
     },
     "cards": {
@@ -8945,7 +8702,7 @@
        "books": {}
       },
       "under": {
-       "odd": 4.35,
+       "odd": 4.3,
        "bookie": "Betano",
        "books": {}
       }
@@ -8964,17 +8721,17 @@
      },
      "4.5": {
       "over": {
-       "odd": 1.91,
-       "bookie": "Bet365",
+       "odd": 1.88,
+       "bookie": "Pinnacle",
        "books": {
-        "Bet365": 1.91
+        "Bet365": 1.8
        }
       },
       "under": {
        "odd": 1.93,
        "bookie": "Pinnacle",
        "books": {
-        "Bet365": 1.8
+        "Bet365": 1.91
        }
       }
      },
@@ -8992,12 +8749,12 @@
      },
      "6.5": {
       "over": {
-       "odd": 3.65,
+       "odd": 3.7,
        "bookie": "Betano",
        "books": {}
       },
       "under": {
-       "odd": 1.26,
+       "odd": 1.25,
        "bookie": "Betano",
        "books": {}
       }
@@ -9020,7 +8777,7 @@
    "low_data": false,
    "market": {
     "home": 28.5,
-    "draw": 24.4,
+    "draw": 24.6,
     "away": 47.0
    },
    "injury_effect": {
@@ -10537,61 +10294,61 @@
    ],
    "odds": {
     "home": {
-     "odd": 3.45,
-     "bookie": "Betano",
+     "odd": 3.54,
+     "bookie": "1xBet",
      "books": {
       "William Hill": 3.3,
       "Bet365": 3.3,
-      "Betfair": 3.3,
-      "BetVictor": 3.3
+      "Betfair": 3.4,
+      "BetVictor": 3.2
      }
     },
     "draw": {
-     "odd": 4.0,
+     "odd": 4.03,
      "bookie": "1xBet",
      "books": {
       "William Hill": 3.7,
       "Bet365": 3.9,
       "Betfair": 3.9,
-      "BetVictor": 3.9
+      "BetVictor": 3.8
      }
     },
     "away": {
-     "odd": 2.12,
-     "bookie": "1xBet",
+     "odd": 2.07,
+     "bookie": "Betano",
      "books": {
       "William Hill": 2.0,
       "Bet365": 2.0,
-      "Betfair": 2.05,
-      "BetVictor": 1.95
+      "Betfair": 2.0,
+      "BetVictor": 2.0
      }
     },
     "over25": {
-     "odd": 1.57,
-     "bookie": "Betano",
+     "odd": 1.52,
+     "bookie": "Pinnacle",
      "books": {
-      "Bet365": 1.53,
-      "Betfair": 1.5,
-      "BetVictor": 1.51
+      "Bet365": 1.5,
+      "Betfair": 1.44,
+      "BetVictor": 1.47
      }
     },
     "under25": {
-     "odd": 2.55,
-     "bookie": "Pinnacle",
+     "odd": 2.63,
+     "bookie": "Betfair",
      "books": {
-      "Bet365": 2.5,
-      "Betfair": 2.5,
-      "BetVictor": 2.34
+      "Bet365": 2.62,
+      "Betfair": 2.63,
+      "BetVictor": 2.44
      }
     },
     "btts_yes": {
-     "odd": 1.5,
-     "bookie": "Bet365",
+     "odd": 1.45,
+     "bookie": "Betfair",
      "books": {
       "William Hill": 1.4,
-      "Bet365": 1.5,
-      "Betfair": 1.5,
-      "BetVictor": 1.44
+      "Bet365": 1.44,
+      "Betfair": 1.45,
+      "BetVictor": 1.4
      }
     },
     "btts_no": {
@@ -10599,13 +10356,13 @@
      "bookie": "William Hill",
      "books": {
       "William Hill": 2.75,
-      "Bet365": 2.5,
-      "Betfair": 2.63,
-      "BetVictor": 2.55
+      "Bet365": 2.62,
+      "Betfair": 2.75,
+      "BetVictor": 2.7
      }
     },
     "cards_over45": {
-     "odd": 2.37,
+     "odd": 2.32,
      "bookie": "Pinnacle",
      "books": {
       "Bet365": 2.1
@@ -10631,14 +10388,14 @@
        "books": {}
       },
       "under": {
-       "odd": 2.29,
+       "odd": 2.37,
        "bookie": "Pinnacle",
        "books": {}
       }
      },
      "4.5": {
       "over": {
-       "odd": 2.37,
+       "odd": 2.32,
        "bookie": "Pinnacle",
        "books": {
         "Bet365": 2.1
@@ -10659,7 +10416,7 @@
        "books": {}
       },
       "under": {
-       "odd": 1.32,
+       "odd": 1.31,
        "bookie": "Betano",
        "books": {}
       }
@@ -10694,8 +10451,8 @@
    "low_data": false,
    "market": {
     "home": 52.9,
-    "draw": 25.4,
-    "away": 21.7
+    "draw": 25.6,
+    "away": 21.5
    },
    "injury_effect": {
     "home": {
@@ -12138,17 +11895,17 @@
       "William Hill": 3.6,
       "Bet365": 3.8,
       "Betfair": 3.7,
-      "BetVictor": 3.7
+      "BetVictor": 3.6
      }
     },
     "away": {
      "odd": 4.67,
-     "bookie": "Pinnacle",
+     "bookie": "1xBet",
      "books": {
       "William Hill": 4.33,
       "Bet365": 4.2,
       "Betfair": 4.5,
-      "BetVictor": 4.33
+      "BetVictor": 4.4
      }
     },
     "over25": {
@@ -12157,7 +11914,7 @@
      "books": {
       "Bet365": 1.91,
       "Betfair": 1.87,
-      "BetVictor": 1.81
+      "BetVictor": 1.82
      }
     },
     "under25": {
@@ -12166,7 +11923,7 @@
      "books": {
       "Bet365": 1.91,
       "Betfair": 1.87,
-      "BetVictor": 1.86
+      "BetVictor": 1.85
      }
     },
     "btts_yes": {
@@ -12226,7 +11983,7 @@
        "books": {}
       },
       "under": {
-       "odd": 2.59,
+       "odd": 2.56,
        "bookie": "Pinnacle",
        "books": {}
       }
@@ -12236,20 +11993,20 @@
        "odd": 2.0,
        "bookie": "Betano",
        "books": {
-        "Bet365": 1.73
+        "Bet365": 1.83
        }
       },
       "under": {
        "odd": 2.0,
-       "bookie": "Bet365",
+       "bookie": "1xBet",
        "books": {
-        "Bet365": 2.0
+        "Bet365": 1.83
        }
       }
      },
      "6.5": {
       "over": {
-       "odd": 2.76,
+       "odd": 2.8,
        "bookie": "Pinnacle",
        "books": {}
       },
@@ -12276,9 +12033,9 @@
    "call_reason": "",
    "low_data": false,
    "market": {
-    "home": 40.6,
-    "draw": 28.5,
-    "away": 30.9
+    "home": 40.3,
+    "draw": 28.6,
+    "away": 31.1
    },
    "injury_effect": {
     "home": {
@@ -13688,12 +13445,12 @@
    "odds": {
     "home": {
      "odd": 2.4,
-     "bookie": "1xBet",
+     "bookie": "Betfair",
      "books": {
       "William Hill": 2.3,
       "Bet365": 2.35,
-      "Betfair": 2.38,
-      "BetVictor": 2.25
+      "Betfair": 2.4,
+      "BetVictor": 2.3
      }
     },
     "draw": {
@@ -13703,7 +13460,7 @@
       "William Hill": 3.25,
       "Bet365": 3.3,
       "Betfair": 3.3,
-      "BetVictor": 3.4
+      "BetVictor": 3.3
      }
     },
     "away": {
@@ -13712,7 +13469,7 @@
      "books": {
       "William Hill": 3.0,
       "Bet365": 3.1,
-      "Betfair": 3.1,
+      "Betfair": 3.0,
       "BetVictor": 3.0
      }
     },
@@ -13842,8 +13599,8 @@
    "low_data": false,
    "market": {
     "home": 24.3,
-    "draw": 27.3,
-    "away": 48.5
+    "draw": 27.4,
+    "away": 48.3
    },
    "injury_effect": {
     "home": {
@@ -15349,37 +15106,37 @@
    ],
    "odds": {
     "home": {
-     "odd": 4.05,
+     "odd": 4.03,
      "bookie": "Pinnacle",
      "books": {
       "William Hill": 3.75,
       "Bet365": 4.0,
       "Betfair": 4.0,
-      "BetVictor": 3.75
+      "BetVictor": 3.7
      }
     },
     "draw": {
-     "odd": 3.64,
+     "odd": 3.66,
      "bookie": "1xBet",
      "books": {
       "William Hill": 3.4,
-      "Bet365": 3.5,
+      "Bet365": 3.4,
       "Betfair": 3.4,
       "BetVictor": 3.5
      }
     },
     "away": {
-     "odd": 2.08,
+     "odd": 2.07,
      "bookie": "1xBet",
      "books": {
       "William Hill": 1.95,
       "Bet365": 1.95,
       "Betfair": 1.95,
-      "BetVictor": 1.91
+      "BetVictor": 1.93
      }
     },
     "over25": {
-     "odd": 1.96,
+     "odd": 1.97,
      "bookie": "Pinnacle",
      "books": {
       "Bet365": 1.91,
@@ -15388,7 +15145,7 @@
      }
     },
     "under25": {
-     "odd": 2.02,
+     "odd": 2.03,
      "bookie": "1xBet",
      "books": {
       "Bet365": 1.91,
@@ -15402,17 +15159,17 @@
      "books": {
       "William Hill": 1.7,
       "Bet365": 1.75,
-      "Betfair": 1.67,
+      "Betfair": 1.75,
       "BetVictor": 1.7
      }
     },
     "btts_no": {
-     "odd": 2.15,
-     "bookie": "Betfair",
+     "odd": 2.07,
+     "bookie": "1xBet",
      "books": {
       "William Hill": 2.05,
       "Bet365": 2.0,
-      "Betfair": 2.15,
+      "Betfair": 2.05,
       "BetVictor": 2.0
      }
     },
@@ -15453,14 +15210,14 @@
        "books": {}
       },
       "under": {
-       "odd": 2.17,
+       "odd": 2.19,
        "bookie": "Pinnacle",
        "books": {}
       }
      },
      "5.5": {
       "over": {
-       "odd": 2.43,
+       "odd": 2.42,
        "bookie": "Pinnacle",
        "books": {
         "Bet365": 2.2

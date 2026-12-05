@@ -3,7 +3,7 @@
  "name": "La Liga",
  "country": "Spain",
  "season": 2026,
- "updated": "2026-12-05T14:08:43.269860+00:00",
+ "updated": "2026-12-05T14:24:56.181081+00:00",
  "matches_used": 902,
  "fixtures": [
   {
@@ -19,33 +19,26 @@
    "model_pick": "Home",
    "call_reason": "",
    "low_data": true,
-   "market": {
-    "home": 40.5,
-    "draw": 25.5,
-    "away": 34.0
-   },
+   "market": null,
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 7.3,
-     "defence_hit_pct": 4.0,
-     "key_out": [
-      "Pablo García",
-      "Álvaro Mantilla"
-     ]
+     "goals_lost_pct": 0.0,
+     "defence_hit_pct": 0.0,
+     "key_out": []
     },
     "away": {
-     "goals_lost_pct": 0.4,
+     "goals_lost_pct": 0.0,
      "defence_hit_pct": 0.0,
      "key_out": []
     }
    },
-   "home_pct": 41.5,
-   "draw_pct": 23.0,
-   "away_pct": 35.5,
-   "xg_home": 1.91,
-   "xg_away": 1.76,
-   "over25": 71.0,
-   "btts": 71.3,
+   "home_pct": 46.0,
+   "draw_pct": 22.4,
+   "away_pct": 31.6,
+   "xg_home": 2.06,
+   "xg_away": 1.7,
+   "over25": 72.5,
+   "btts": 72.0,
    "cards5": 49.9,
    "cards": {
     "exp": 4.74,
@@ -1039,28 +1032,20 @@
     "home": {
      "scorers": [
       {
-       "id": 457101,
-       "name": "M. Zabiri",
-       "p": 46.4,
-       "gl": 12,
-       "as": 0,
-       "ap": 14,
-       "price": null
-      },
-      {
        "id": 441223,
        "name": "Iker Luque",
        "p": 19.1,
        "gl": 1,
        "as": 1,
-       "ap": 8,
-       "price": {
-        "odd": 3.25,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 3.25
-        }
-       }
+       "ap": 8
+      },
+      {
+       "id": 1570,
+       "name": "Sergio Canales",
+       "p": 16.6,
+       "gl": 2,
+       "as": 1,
+       "ap": 14
       }
      ],
      "bookings": [
@@ -1070,8 +1055,7 @@
        "p": 25.8,
        "yc": 5,
        "rc": 0,
-       "ap": 13,
-       "price": null
+       "ap": 13
       },
       {
        "id": 46734,
@@ -1079,8 +1063,7 @@
        "p": 22.6,
        "yc": 4,
        "rc": 0,
-       "ap": 12,
-       "price": null
+       "ap": 12
       }
      ],
      "defender": {
@@ -1089,14 +1072,6 @@
       "sot": 3
      },
      "cap": [
-      {
-       "id": 457101,
-       "name": "M. Zabiri",
-       "pos": "Attacker",
-       "g": 46.4,
-       "a": 3.3,
-       "inv": 48.2
-      },
       {
        "id": 47293,
        "name": "Iñigo Vicente",
@@ -1120,6 +1095,14 @@
        "g": 16.6,
        "a": 8.8,
        "inv": 23.9
+      },
+      {
+       "id": 482469,
+       "name": "Jorge Salinas",
+       "pos": "Defender",
+       "g": 4.0,
+       "a": 13.8,
+       "inv": 17.2
       }
      ]
     },
@@ -1131,14 +1114,7 @@
        "p": 39.9,
        "gl": 6,
        "as": 2,
-       "ap": 11,
-       "price": {
-        "odd": 2.25,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 2.25
-        }
-       }
+       "ap": 11
       },
       {
        "id": 574733,
@@ -1146,14 +1122,7 @@
        "p": 17.4,
        "gl": 2,
        "as": 0,
-       "ap": 14,
-       "price": {
-        "odd": 2.75,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 2.75
-        }
-       }
+       "ap": 14
       }
      ],
      "bookings": [
@@ -1163,8 +1132,7 @@
        "p": 26.8,
        "yc": 4,
        "rc": 1,
-       "ap": 12,
-       "price": null
+       "ap": 12
       },
       {
        "id": 127025,
@@ -1172,8 +1140,7 @@
        "p": 20.5,
        "yc": 4,
        "rc": 0,
-       "ap": 14,
-       "price": null
+       "ap": 14
       }
      ],
      "defender": {
@@ -1218,196 +1185,12 @@
     }
    },
    "injuries": {
-    "home": [
-     {
-      "id": 443163,
-      "name": "P. Garcia",
-      "type": "Missing Fixture",
-      "reason": "Muscle Injury"
-     },
-     {
-      "id": 334014,
-      "name": "M. Gueye",
-      "type": "Missing Fixture",
-      "reason": "Muscle Injury"
-     },
-     {
-      "id": 181685,
-      "name": "A. Mantilla",
-      "type": "Missing Fixture",
-      "reason": "Knee Injury - ACL"
-     },
-     {
-      "id": 47209,
-      "name": "A. Martin",
-      "type": "Missing Fixture",
-      "reason": "Muscle Injury"
-     }
-    ],
-    "away": [
-     {
-      "id": 628615,
-      "name": "N. Carrillo",
-      "type": "Missing Fixture",
-      "reason": "Thigh Injury"
-     },
-     {
-      "id": 497393,
-      "name": "B. Ede",
-      "type": "Missing Fixture",
-      "reason": "Hamstring Injury"
-     }
-    ]
+    "home": [],
+    "away": []
    },
    "lineup_confirmed": true,
    "previous": [],
-   "odds": {
-    "home": {
-     "odd": 2.4,
-     "bookie": "Pinnacle",
-     "books": {
-      "William Hill": 2.3,
-      "Bet365": 2.35,
-      "Betfair": 2.38,
-      "BetVictor": 2.25
-     }
-    },
-    "draw": {
-     "odd": 3.88,
-     "bookie": "1xBet",
-     "books": {
-      "William Hill": 3.6,
-      "Bet365": 3.7,
-      "Betfair": 3.8,
-      "BetVictor": 3.6
-     }
-    },
-    "away": {
-     "odd": 2.94,
-     "bookie": "1xBet",
-     "books": {
-      "William Hill": 2.75,
-      "Bet365": 2.8,
-      "Betfair": 2.8,
-      "BetVictor": 2.7
-     }
-    },
-    "over25": {
-     "odd": 1.57,
-     "bookie": "Betano",
-     "books": {
-      "Bet365": 1.53,
-      "Betfair": 1.47,
-      "BetVictor": 1.49
-     }
-    },
-    "under25": {
-     "odd": 2.57,
-     "bookie": "Pinnacle",
-     "books": {
-      "Bet365": 2.5,
-      "Betfair": 2.55,
-      "BetVictor": 2.37
-     }
-    },
-    "btts_yes": {
-     "odd": 1.47,
-     "bookie": "Betano",
-     "books": {
-      "William Hill": 1.4,
-      "Bet365": 1.44,
-      "Betfair": 1.4,
-      "BetVictor": 1.4
-     }
-    },
-    "btts_no": {
-     "odd": 2.8,
-     "bookie": "Betfair",
-     "books": {
-      "William Hill": 2.75,
-      "Bet365": 2.62,
-      "Betfair": 2.8,
-      "BetVictor": 2.7
-     }
-    },
-    "cards_over45": {
-     "odd": 1.73,
-     "bookie": "Bet365",
-     "books": {
-      "Bet365": 1.73
-     }
-    },
-    "cards": {
-     "2.5": {
-      "over": {
-       "odd": 1.1,
-       "bookie": "Betano",
-       "books": {}
-      },
-      "under": {
-       "odd": 6.1,
-       "bookie": "Betano",
-       "books": {}
-      }
-     },
-     "3.5": {
-      "over": {
-       "odd": 1.25,
-       "bookie": "Betano",
-       "books": {}
-      },
-      "under": {
-       "odd": 3.7,
-       "bookie": "Betano",
-       "books": {}
-      }
-     },
-     "4.5": {
-      "over": {
-       "odd": 1.73,
-       "bookie": "Bet365",
-       "books": {
-        "Bet365": 1.73
-       }
-      },
-      "under": {
-       "odd": 2.45,
-       "bookie": "Betano",
-       "books": {
-        "Bet365": 2.0
-       }
-      }
-     },
-     "5.5": {
-      "over": {
-       "odd": 2.3,
-       "bookie": "Pinnacle",
-       "books": {
-        "Bet365": 2.2
-       }
-      },
-      "under": {
-       "odd": 1.82,
-       "bookie": "Betano",
-       "books": {
-        "Bet365": 1.62
-       }
-      }
-     },
-     "6.5": {
-      "over": {
-       "odd": 2.62,
-       "bookie": "Betano",
-       "books": {}
-      },
-      "under": {
-       "odd": 1.45,
-       "bookie": "Betano",
-       "books": {}
-      }
-     }
-    }
-   }
+   "odds": null
   },
   {
    "id": 1570480,
@@ -1423,9 +1206,9 @@
    "call_reason": "",
    "low_data": false,
    "market": {
-    "home": 53.4,
-    "draw": 24.8,
-    "away": 21.8
+    "home": 52.8,
+    "draw": 24.6,
+    "away": 22.6
    },
    "injury_effect": {
     "home": {
@@ -2356,10 +2139,10 @@
        "as": 2,
        "ap": 12,
        "price": {
-        "odd": 2.5,
+        "odd": 2.4,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 2.5
+         "Bet365": 2.4
         }
        }
       },
@@ -2449,10 +2232,10 @@
        "as": 0,
        "ap": 14,
        "price": {
-        "odd": 3.6,
+        "odd": 3.5,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.6
+         "Bet365": 3.5
         }
        }
       },
@@ -2751,9 +2534,9 @@
      "bookie": "1xBet",
      "books": {
       "William Hill": 1.75,
-      "Bet365": 1.75,
+      "Bet365": 1.8,
       "Betfair": 1.8,
-      "BetVictor": 1.73
+      "BetVictor": 1.75
      }
     },
     "draw": {
@@ -2761,57 +2544,57 @@
      "bookie": "1xBet",
      "books": {
       "William Hill": 3.7,
-      "Bet365": 3.8,
+      "Bet365": 3.9,
       "Betfair": 3.9,
-      "BetVictor": 3.7
+      "BetVictor": 3.75
      }
     },
     "away": {
-     "odd": 4.6,
-     "bookie": "Betano",
+     "odd": 4.51,
+     "bookie": "Pinnacle",
      "books": {
       "William Hill": 4.0,
-      "Bet365": 4.5,
-      "Betfair": 4.5,
-      "BetVictor": 4.2
+      "Bet365": 4.2,
+      "Betfair": 4.4,
+      "BetVictor": 4.0
      }
     },
     "over25": {
-     "odd": 1.8,
-     "bookie": "Pinnacle",
+     "odd": 1.79,
+     "bookie": "1xBet",
      "books": {
-      "Bet365": 1.73,
-      "Betfair": 1.73,
-      "BetVictor": 1.7
+      "Bet365": 1.67,
+      "Betfair": 1.65,
+      "BetVictor": 1.63
      }
     },
     "under25": {
-     "odd": 2.18,
-     "bookie": "1xBet",
+     "odd": 2.28,
+     "bookie": "Pinnacle",
      "books": {
-      "Bet365": 2.1,
-      "Betfair": 2.1,
-      "BetVictor": 1.99
+      "Bet365": 2.2,
+      "Betfair": 2.2,
+      "BetVictor": 2.1
      }
     },
     "btts_yes": {
-     "odd": 1.73,
-     "bookie": "Betfair",
+     "odd": 1.65,
+     "bookie": "Marathonbet",
      "books": {
-      "William Hill": 1.67,
-      "Bet365": 1.7,
-      "Betfair": 1.73,
-      "BetVictor": 1.65
+      "William Hill": 1.6,
+      "Bet365": 1.62,
+      "Betfair": 1.6,
+      "BetVictor": 1.6
      }
     },
     "btts_no": {
-     "odd": 2.13,
-     "bookie": "1xBet",
+     "odd": 2.25,
+     "bookie": "William Hill",
      "books": {
-      "William Hill": 2.1,
-      "Bet365": 2.05,
-      "Betfair": 2.05,
-      "BetVictor": 2.1
+      "William Hill": 2.25,
+      "Bet365": 2.2,
+      "Betfair": 2.25,
+      "BetVictor": 2.2
      }
     },
     "cards_over45": {
@@ -2867,14 +2650,14 @@
        "odd": 2.35,
        "bookie": "Betano",
        "books": {
-        "Bet365": 2.1
+        "Bet365": 2.0
        }
       },
       "under": {
-       "odd": 1.67,
+       "odd": 1.73,
        "bookie": "Bet365",
        "books": {
-        "Bet365": 1.67
+        "Bet365": 1.73
        }
       }
      },
@@ -2907,9 +2690,9 @@
    "call_reason": "",
    "low_data": false,
    "market": {
-    "home": 50.1,
-    "draw": 23.0,
-    "away": 26.8
+    "home": 46.6,
+    "draw": 23.9,
+    "away": 29.6
    },
    "injury_effect": {
     "home": {
@@ -3962,10 +3745,10 @@
        "as": 4,
        "ap": 14,
        "price": {
-        "odd": 2.6,
+        "odd": 2.4,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 2.6
+         "Bet365": 2.4
         }
        }
       },
@@ -4501,42 +4284,42 @@
    ],
    "odds": {
     "home": {
-     "odd": 1.95,
-     "bookie": "Betano",
+     "odd": 2.07,
+     "bookie": "Pinnacle",
      "books": {
-      "William Hill": 1.85,
-      "Bet365": 1.9,
-      "Betfair": 1.91,
-      "BetVictor": 1.83
+      "William Hill": 1.95,
+      "Bet365": 2.05,
+      "Betfair": 2.0,
+      "BetVictor": 2.0
      }
     },
     "draw": {
-     "odd": 4.32,
+     "odd": 4.21,
      "bookie": "1xBet",
      "books": {
-      "William Hill": 4.0,
-      "Bet365": 4.2,
-      "Betfair": 4.1,
-      "BetVictor": 4.0
+      "William Hill": 3.8,
+      "Bet365": 4.0,
+      "Betfair": 3.9,
+      "BetVictor": 3.9
      }
     },
     "away": {
-     "odd": 3.84,
+     "odd": 3.49,
      "bookie": "1xBet",
      "books": {
-      "William Hill": 3.5,
-      "Bet365": 3.6,
-      "Betfair": 3.5,
-      "BetVictor": 3.4
+      "William Hill": 3.2,
+      "Bet365": 3.1,
+      "Betfair": 3.3,
+      "BetVictor": 3.0
      }
     },
     "over25": {
      "odd": 1.42,
-     "bookie": "Betano",
+     "bookie": "Pinnacle",
      "books": {
       "Bet365": 1.4,
       "Betfair": 1.4,
-      "BetVictor": 1.38
+      "BetVictor": 1.39
      }
     },
     "under25": {
@@ -4545,7 +4328,7 @@
      "books": {
       "Bet365": 3.0,
       "Betfair": 2.88,
-      "BetVictor": 2.73
+      "BetVictor": 2.7
      }
     },
     "btts_yes": {
@@ -4554,88 +4337,88 @@
      "books": {
       "William Hill": 1.36,
       "Bet365": 1.4,
-      "Betfair": 1.36,
-      "BetVictor": 1.36
+      "Betfair": 1.33,
+      "BetVictor": 1.33
      }
     },
     "btts_no": {
-     "odd": 3.0,
-     "bookie": "William Hill",
+     "odd": 3.1,
+     "bookie": "Betfair",
      "books": {
       "William Hill": 3.0,
       "Bet365": 2.75,
-      "Betfair": 3.0,
-      "BetVictor": 2.9
+      "Betfair": 3.1,
+      "BetVictor": 3.0
      }
     },
     "cards_over45": {
-     "odd": 2.02,
+     "odd": 1.97,
      "bookie": "Pinnacle",
      "books": {
-      "Bet365": 2.0
+      "Bet365": 1.91
      }
     },
     "cards": {
      "2.5": {
       "over": {
-       "odd": 1.16,
+       "odd": 1.21,
        "bookie": "Betano",
        "books": {}
       },
       "under": {
-       "odd": 4.85,
+       "odd": 4.15,
        "bookie": "Betano",
        "books": {}
       }
      },
      "3.5": {
       "over": {
-       "odd": 1.38,
-       "bookie": "Pinnacle",
+       "odd": 1.47,
+       "bookie": "Betano",
        "books": {}
       },
       "under": {
-       "odd": 2.95,
-       "bookie": "Betano",
+       "odd": 2.99,
+       "bookie": "Pinnacle",
        "books": {}
       }
      },
      "4.5": {
       "over": {
-       "odd": 2.02,
+       "odd": 1.97,
        "bookie": "Pinnacle",
        "books": {
-        "Bet365": 2.0
+        "Bet365": 1.91
        }
       },
       "under": {
-       "odd": 2.05,
-       "bookie": "Betano",
+       "odd": 1.85,
+       "bookie": "Pinnacle",
        "books": {
-        "Bet365": 1.73
+        "Bet365": 1.8
        }
       }
      },
      "5.5": {
       "over": {
-       "odd": 2.78,
+       "odd": 2.72,
        "bookie": "Pinnacle",
        "books": {}
       },
       "under": {
-       "odd": 1.55,
+       "odd": 1.44,
        "bookie": "Betano",
        "books": {}
       }
      },
      "6.5": {
       "over": {
-       "odd": 3.35,
+       "odd": 3.9,
        "bookie": "Betano",
        "books": {}
       },
       "under": {
-       "odd": 1.3,
+       "odd": 1.23,
        "bookie": "Betano",
        "books": {}
       }
@@ -4657,8 +4440,8 @@
    "call_reason": "",
    "low_data": false,
    "market": {
-    "home": 82.2,
-    "draw": 11.1,
+    "home": 80.5,
+    "draw": 12.7,
     "away": 6.7
    },
    "injury_effect": {
@@ -5663,10 +5446,10 @@
        "as": 3,
        "ap": 14,
        "price": {
-        "odd": 1.4,
+        "odd": 1.44,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 1.4
+         "Bet365": 1.44
         }
        }
       },
@@ -5750,10 +5533,10 @@
        "as": 0,
        "ap": 11,
        "price": {
-        "odd": 4.33,
+        "odd": 4.5,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 4.33
+         "Bet365": 4.5
         }
        }
       },
@@ -5765,10 +5548,10 @@
        "as": 0,
        "ap": 13,
        "price": {
-        "odd": 4.33,
+        "odd": 4.5,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 4.33
+         "Bet365": 4.5
         }
        }
       }
@@ -6303,75 +6086,75 @@
    ],
    "odds": {
     "home": {
-     "odd": 1.2,
+     "odd": 1.22,
      "bookie": "Betano",
      "books": {
-      "William Hill": 1.17,
-      "Bet365": 1.12,
-      "Betfair": 1.15,
-      "BetVictor": 1.13
+      "William Hill": 1.18,
+      "Bet365": 1.17,
+      "Betfair": 1.17,
+      "BetVictor": 1.15
      }
     },
     "draw": {
-     "odd": 9.6,
-     "bookie": "Pinnacle",
+     "odd": 8.2,
+     "bookie": "1xBet",
      "books": {
-      "William Hill": 8.0,
-      "Bet365": 9.0,
-      "Betfair": 9.5,
-      "BetVictor": 7.5
+      "William Hill": 7.0,
+      "Bet365": 7.5,
+      "Betfair": 8.0,
+      "BetVictor": 7.0
      }
     },
     "away": {
-     "odd": 15.5,
-     "bookie": "1xBet",
+     "odd": 16.0,
+     "bookie": "Betfair",
      "books": {
-      "William Hill": 13.0,
+      "William Hill": 12.0,
       "Bet365": 15.0,
-      "Betfair": 15.0,
+      "Betfair": 16.0,
       "BetVictor": 13.0
      }
     },
     "over25": {
-     "odd": 1.27,
+     "odd": 1.39,
      "bookie": "Betano",
      "books": {
-      "Bet365": 1.25,
-      "Betfair": 1.22,
-      "BetVictor": 1.26
+      "Bet365": 1.36,
+      "Betfair": 1.33,
+      "BetVictor": 1.36
      }
     },
     "under25": {
-     "odd": 4.1,
+     "odd": 3.25,
      "bookie": "Betfair",
      "books": {
-      "Bet365": 4.0,
-      "Betfair": 4.1,
-      "BetVictor": 3.35
+      "Bet365": 3.2,
+      "Betfair": 3.25,
+      "BetVictor": 2.82
      }
     },
     "btts_yes": {
-     "odd": 1.8,
-     "bookie": "Betfair",
+     "odd": 1.95,
+     "bookie": "Bet365",
      "books": {
-      "William Hill": 1.67,
-      "Bet365": 1.75,
-      "Betfair": 1.8,
-      "BetVictor": 1.7
+      "William Hill": 1.91,
+      "Bet365": 1.95,
+      "Betfair": 1.83,
+      "BetVictor": 1.85
      }
     },
     "btts_no": {
-     "odd": 2.1,
+     "odd": 1.91,
      "bookie": "William Hill",
      "books": {
-      "William Hill": 2.1,
-      "Bet365": 2.0,
-      "Betfair": 1.95,
-      "BetVictor": 2.0
+      "William Hill": 1.91,
+      "Bet365": 1.8,
+      "Betfair": 1.91,
+      "BetVictor": 1.83
      }
     },
     "cards_over45": {
-     "odd": 2.93,
+     "odd": 2.81,
      "bookie": "Pinnacle",
      "books": {}
     },
@@ -6383,30 +6166,30 @@
        "books": {}
       },
       "under": {
-       "odd": 2.87,
+       "odd": 3.13,
        "bookie": "Pinnacle",
        "books": {}
       }
      },
      "3.5": {
       "over": {
-       "odd": 1.95,
-       "bookie": "Pinnacle",
+       "odd": 1.91,
+       "bookie": "Betano",
        "books": {
-        "Bet365": 1.83
+        "Bet365": 1.73
        }
       },
       "under": {
-       "odd": 1.87,
-       "bookie": "Betano",
+       "odd": 2.0,
+       "bookie": "Bet365",
        "books": {
-        "Bet365": 1.83
+        "Bet365": 2.0
        }
       }
      },
      "4.5": {
       "over": {
-       "odd": 2.93,
+       "odd": 2.81,
        "bookie": "Pinnacle",
        "books": {}
       },
@@ -6457,9 +6240,9 @@
    "call_reason": "",
    "low_data": false,
    "market": {
-    "home": 47.5,
+    "home": 47.4,
     "draw": 27.5,
-    "away": 25.0
+    "away": 25.1
    },
    "injury_effect": {
     "home": {
@@ -7783,39 +7566,39 @@
      "odd": 2.1,
      "bookie": "1xBet",
      "books": {
-      "William Hill": 2.05,
+      "William Hill": 2.0,
       "Bet365": 1.95,
       "Betfair": 1.95,
-      "BetVictor": 1.93
+      "BetVictor": 1.95
      }
     },
     "draw": {
      "odd": 3.62,
-     "bookie": "Pinnacle",
+     "bookie": "1xBet",
      "books": {
       "William Hill": 3.3,
       "Bet365": 3.5,
       "Betfair": 3.5,
-      "BetVictor": 3.3
+      "BetVictor": 3.25
      }
     },
     "away": {
-     "odd": 4.0,
+     "odd": 3.9,
      "bookie": "Betfair",
      "books": {
       "William Hill": 3.5,
       "Bet365": 3.75,
-      "Betfair": 4.0,
-      "BetVictor": 3.75
+      "Betfair": 3.9,
+      "BetVictor": 3.7
      }
     },
     "over25": {
-     "odd": 2.16,
+     "odd": 2.19,
      "bookie": "SBO",
      "books": {
       "Bet365": 2.1,
-      "Betfair": 2.1,
-      "BetVictor": 1.99
+      "Betfair": 2.15,
+      "BetVictor": 2.01
      }
     },
     "under25": {
@@ -7823,8 +7606,8 @@
      "bookie": "1xBet",
      "books": {
       "Bet365": 1.73,
-      "Betfair": 1.73,
-      "BetVictor": 1.7
+      "Betfair": 1.67,
+      "BetVictor": 1.69
      }
     },
     "btts_yes": {
@@ -7834,7 +7617,7 @@
       "William Hill": 1.73,
       "Bet365": 1.91,
       "Betfair": 1.91,
-      "BetVictor": 1.83
+      "BetVictor": 1.85
      }
     },
     "btts_no": {
@@ -7844,7 +7627,7 @@
       "William Hill": 2.0,
       "Bet365": 1.91,
       "Betfair": 1.83,
-      "BetVictor": 1.85
+      "BetVictor": 1.83
      }
     },
     "cards_over45": {
@@ -9450,7 +9233,7 @@
      }
     },
     "draw": {
-     "odd": 4.85,
+     "odd": 4.91,
      "bookie": "Pinnacle",
      "books": {
       "William Hill": 4.4,
@@ -9470,21 +9253,21 @@
      }
     },
     "over25": {
-     "odd": 1.5,
-     "bookie": "Bet365",
+     "odd": 1.48,
+     "bookie": "1xBet",
      "books": {
-      "Bet365": 1.5,
+      "Bet365": 1.44,
       "Betfair": 1.44,
-      "BetVictor": 1.46
+      "BetVictor": 1.44
      }
     },
     "under25": {
-     "odd": 2.77,
+     "odd": 2.85,
      "bookie": "Pinnacle",
      "books": {
-      "Bet365": 2.62,
+      "Bet365": 2.75,
       "Betfair": 2.7,
-      "BetVictor": 2.47
+      "BetVictor": 2.51
      }
     },
     "btts_yes": {
@@ -9504,7 +9287,7 @@
       "William Hill": 2.5,
       "Bet365": 2.25,
       "Betfair": 2.38,
-      "BetVictor": 2.38
+      "BetVictor": 2.4
      }
     },
     "cards_over45": {
@@ -9590,9 +9373,9 @@
    "call_reason": "",
    "low_data": false,
    "market": {
-    "home": 38.0,
-    "draw": 32.4,
-    "away": 29.5
+    "home": 36.4,
+    "draw": 32.3,
+    "away": 31.3
    },
    "injury_effect": {
     "home": {
@@ -10553,10 +10336,10 @@
        "as": 2,
        "ap": 14,
        "price": {
-        "odd": 3.75,
+        "odd": 4.0,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.75
+         "Bet365": 4.0
         }
        }
       },
@@ -10568,10 +10351,10 @@
        "as": 1,
        "ap": 13,
        "price": {
-        "odd": 3.4,
+        "odd": 3.5,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.4
+         "Bet365": 3.5
         }
        }
       }
@@ -10655,10 +10438,10 @@
        "as": 0,
        "ap": 7,
        "price": {
-        "odd": 3.75,
+        "odd": 4.0,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.75
+         "Bet365": 4.0
         }
        }
       }
@@ -11160,33 +10943,33 @@
    ],
    "odds": {
     "home": {
-     "odd": 2.63,
-     "bookie": "Betfair",
+     "odd": 2.72,
+     "bookie": "Pinnacle",
      "books": {
-      "William Hill": 2.4,
-      "Bet365": 2.45,
+      "William Hill": 2.5,
+      "Bet365": 2.62,
       "Betfair": 2.63,
-      "BetVictor": 2.38
+      "BetVictor": 2.5
      }
     },
     "draw": {
-     "odd": 3.16,
+     "odd": 3.05,
      "bookie": "1xBet",
      "books": {
       "William Hill": 2.9,
-      "Bet365": 2.9,
+      "Bet365": 2.88,
       "Betfair": 2.88,
       "BetVictor": 2.88
      }
     },
     "away": {
-     "odd": 3.38,
+     "odd": 3.16,
      "bookie": "1xBet",
      "books": {
-      "William Hill": 3.1,
-      "Bet365": 3.25,
-      "Betfair": 3.25,
-      "BetVictor": 3.1
+      "William Hill": 2.9,
+      "Bet365": 3.0,
+      "Betfair": 3.1,
+      "BetVictor": 2.9
      }
     },
     "over25": {
@@ -11195,24 +10978,24 @@
      "books": {
       "Bet365": 2.75,
       "Betfair": 2.88,
-      "BetVictor": 2.53
+      "BetVictor": 2.56
      }
     },
     "under25": {
-     "odd": 1.49,
+     "odd": 1.47,
      "bookie": "1xBet",
      "books": {
       "Bet365": 1.44,
       "Betfair": 1.4,
-      "BetVictor": 1.44
+      "BetVictor": 1.43
      }
     },
     "btts_yes": {
-     "odd": 2.15,
-     "bookie": "Betfair",
+     "odd": 2.2,
+     "bookie": "Bet365",
      "books": {
       "William Hill": 2.05,
-      "Bet365": 2.1,
+      "Bet365": 2.2,
       "Betfair": 2.15,
       "BetVictor": 2.15
      }
@@ -11222,9 +11005,9 @@
      "bookie": "William Hill",
      "books": {
       "William Hill": 1.7,
-      "Bet365": 1.67,
+      "Bet365": 1.62,
       "Betfair": 1.67,
-      "BetVictor": 1.62
+      "BetVictor": 1.6
      }
     },
     "cards_over45": {
@@ -12759,8 +12542,8 @@
      }
     },
     "draw": {
-     "odd": 4.6,
-     "bookie": "Betfair",
+     "odd": 4.64,
+     "bookie": "Pinnacle",
      "books": {
       "William Hill": 4.0,
       "Bet365": 4.33,
@@ -12779,21 +12562,21 @@
      }
     },
     "over25": {
-     "odd": 1.54,
-     "bookie": "Pinnacle",
+     "odd": 1.53,
+     "bookie": "1xBet",
      "books": {
-      "Bet365": 1.53,
-      "Betfair": 1.5,
-      "BetVictor": 1.5
+      "Bet365": 1.5,
+      "Betfair": 1.47,
+      "BetVictor": 1.48
      }
     },
     "under25": {
-     "odd": 2.59,
+     "odd": 2.69,
      "bookie": "Pinnacle",
      "books": {
-      "Bet365": 2.5,
-      "Betfair": 2.55,
-      "BetVictor": 2.37
+      "Bet365": 2.62,
+      "Betfair": 2.63,
+      "BetVictor": 2.41
      }
     },
     "btts_yes": {
@@ -12803,7 +12586,7 @@
       "William Hill": 1.53,
       "Bet365": 1.57,
       "Betfair": 1.57,
-      "BetVictor": 1.53
+      "BetVictor": 1.5
      }
     },
     "btts_no": {
@@ -12813,7 +12596,7 @@
       "William Hill": 2.38,
       "Bet365": 2.25,
       "Betfair": 2.3,
-      "BetVictor": 2.3
+      "BetVictor": 2.38
      }
     },
     "cards_over45": {
@@ -12899,8 +12682,8 @@
    "call_reason": "",
    "low_data": true,
    "market": {
-    "home": 65.7,
-    "draw": 21.1,
+    "home": 65.6,
+    "draw": 21.2,
     "away": 13.1
    },
    "injury_effect": {
@@ -13998,7 +13781,7 @@
      "odd": 4.72,
      "bookie": "Pinnacle",
      "books": {
-      "William Hill": 4.33,
+      "William Hill": 4.2,
       "Bet365": 4.5,
       "Betfair": 4.6,
       "BetVictor": 4.33
@@ -14114,11 +13897,11 @@
    }
   },
   {
-   "id": 1570486,
+   "id": 1570491,
    "kickoff": "2026-12-13T16:00:00",
    "round": "Regular Season - 16",
-   "home": "Elche",
-   "away": "Sevilla",
+   "home": "Real Sociedad",
+   "away": "Getafe",
    "referee": "",
    "ref_cards": null,
    "ref_games": null,
@@ -14139,890 +13922,291 @@
      "key_out": []
     }
    },
-   "home_pct": 43.0,
-   "draw_pct": 26.3,
-   "away_pct": 30.7,
-   "xg_home": 1.59,
-   "xg_away": 1.32,
-   "over25": 55.7,
-   "btts": 59.3,
-   "cards5": 52.5,
+   "home_pct": 49.1,
+   "draw_pct": 28.9,
+   "away_pct": 21.9,
+   "xg_home": 1.43,
+   "xg_away": 0.87,
+   "over25": 40.4,
+   "btts": 45.2,
+   "cards5": 56.4,
    "cards": {
-    "exp": 4.91,
-    "home": 2.26,
-    "away": 2.64,
+    "exp": 5.16,
+    "home": 2.14,
+    "away": 3.02,
     "over": {
-     "2.5": 83.6,
-     "3.5": 69.0,
-     "4.5": 52.5,
-     "5.5": 36.9,
-     "6.5": 24.0
+     "2.5": 85.8,
+     "3.5": 72.3,
+     "4.5": 56.4,
+     "5.5": 40.8,
+     "6.5": 27.5
     }
    },
    "form": {
     "home": {
-     "played": 7,
-     "win": 0.0,
-     "over25": 57.14285714285714,
-     "btts": 42.857142857142854
+     "played": 8,
+     "win": 50.0,
+     "over25": 75.0,
+     "btts": 50.0
     },
     "away": {
      "played": 7,
-     "win": 42.857142857142854,
-     "over25": 71.42857142857143,
-     "btts": 85.71428571428571
+     "win": 0.0,
+     "over25": 42.857142857142854,
+     "btts": 0.0
     }
    },
    "venue": {
     "home": {
      "games": [
       {
-       "date": "15/09/2026",
-       "home": "Elche",
-       "away": "Real Madrid",
-       "hg": 2,
-       "ag": 3,
-       "ht": [
-        0,
-        2
-       ],
-       "ref": "J. Manzano",
-       "sx": {
-        "h": {
-         "pos": 56.0,
-         "xg": 0.78,
-         "sh": 11.0,
-         "sot": 3.0,
-         "co": 2.0,
-         "fo": 21.0,
-         "of": 1.0,
-         "sv": 2.0,
-         "pp": 91.0,
-         "yc": 4.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 44.0,
-         "xg": 3.61,
-         "sh": 20.0,
-         "sot": 4.0,
-         "co": 5.0,
-         "fo": 8.0,
-         "of": 5.0,
-         "sv": 1.0,
-         "pp": 89.0,
-         "yc": 2.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "K. Mbappe",
-         "t": "a",
-         "m": 33
-        },
-        {
-         "n": "A. Osorio",
-         "t": "h",
-         "m": 71
-        },
-        {
-         "n": "F. Nino",
-         "t": "h",
-         "m": 83
-        },
-        {
-         "n": "C. Espi",
-         "t": "a",
-         "m": 90
-        }
-       ],
-       "cards": [
-        {
-         "n": "Yan Diomande",
-         "t": "a",
-         "m": 4,
-         "r": false
-        },
-        {
-         "n": "Marc Aguado",
-         "t": "h",
-         "m": 31,
-         "r": false
-        },
-        {
-         "n": "Ibrahima Konaté",
-         "t": "a",
-         "m": 73,
-         "r": false
-        },
-        {
-         "n": "Lucas Cepeda",
-         "t": "h",
-         "m": 78,
-         "r": false
-        },
-        {
-         "n": "Gonzalo Villar",
-         "t": "h",
-         "m": 90,
-         "r": false
-        },
-        {
-         "n": "Josan",
-         "t": "h",
-         "m": 90,
-         "r": false
-        }
-       ]
-      },
-      {
        "date": "11/10/2026",
-       "home": "Elche",
-       "away": "Celta Vigo",
-       "hg": 0,
-       "ag": 0,
+       "home": "Real Sociedad",
+       "away": "Deportivo La Coruna",
+       "hg": 3,
+       "ag": 2,
        "ht": [
-        0,
+        2,
         0
        ],
-       "ref": "J. Alberola",
+       "ref": "M. Sesma",
        "sx": {
         "h": {
-         "pos": 67.0,
-         "xg": 0.78,
-         "sh": 13.0,
-         "sot": 2.0,
-         "co": 5.0,
-         "fo": 19.0,
-         "of": 0.0,
-         "sv": 0.0,
-         "pp": 91.0,
+         "pos": 40.0,
+         "xg": 1.44,
+         "sh": 12.0,
+         "sot": 4.0,
+         "co": 7.0,
+         "fo": 14.0,
+         "of": 4.0,
+         "sv": 6.0,
+         "pp": 82.0,
          "yc": 1.0,
-         "rc": 0.0
+         "rc": 1.0
         },
         "a": {
-         "pos": 33.0,
-         "xg": 0.47,
-         "sh": 7.0,
-         "sot": 0.0,
-         "co": 2.0,
-         "fo": 21.0,
-         "of": 3.0,
-         "sv": 2.0,
-         "pp": 88.0,
-         "yc": 3.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [],
-       "cards": [
-        {
-         "n": "Yoel Lago",
-         "t": "a",
-         "m": 37,
-         "r": false
-        },
-        {
-         "n": "Javier Rueda",
-         "t": "a",
-         "m": 59,
-         "r": false
-        },
-        {
-         "n": "Aleix Febas",
-         "t": "a",
-         "m": 81,
-         "r": false
-        },
-        {
-         "n": "Marc Aguado",
-         "t": "h",
-         "m": 90,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "01/11/2026",
-       "home": "Elche",
-       "away": "Valencia",
-       "hg": 0,
-       "ag": 1,
-       "ht": [
-        0,
-        0
-       ],
-       "ref": "L. Bestard Servera",
-       "sx": {
-        "h": {
-         "pos": 69.0,
-         "xg": 1.33,
-         "sh": 16.0,
-         "sot": 3.0,
-         "co": 6.0,
-         "fo": 9.0,
-         "of": 2.0,
-         "sv": 2.0,
-         "yc": 3.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 31.0,
-         "xg": 0.96,
-         "sh": 5.0,
-         "sot": 3.0,
-         "co": 2.0,
-         "fo": 15.0,
-         "of": 6.0,
-         "sv": 3.0,
+         "pos": 60.0,
+         "xg": 2.13,
+         "sh": 21.0,
+         "sot": 7.0,
+         "co": 10.0,
+         "fo": 13.0,
+         "of": 0.0,
+         "sv": 1.0,
+         "pp": 86.0,
          "yc": 2.0,
-         "rc": 0.0
+         "rc": 1.0
         }
        },
        "goals": [
         {
-         "n": "Umar Sadiq",
+         "n": "J. Martin",
+         "t": "h",
+         "m": 29
+        },
+        {
+         "n": "A. Zakharyan",
+         "t": "h",
+         "m": 34
+        },
+        {
+         "n": "G. Guedes",
+         "t": "h",
+         "m": 54
+        },
+        {
+         "n": "M. Soriano",
+         "t": "a",
+         "m": 61
+        },
+        {
+         "n": "Y. Hernandez",
          "t": "a",
          "m": 69
         }
        ],
        "cards": [
         {
-         "n": "Germán Valera",
-         "t": "h",
-         "m": 36,
-         "r": false
-        },
-        {
-         "n": "Víctor Chust",
-         "t": "h",
-         "m": 42,
-         "r": false
-        },
-        {
-         "n": "Facundo Buonanotte",
-         "t": "h",
-         "m": 62,
-         "r": false
-        },
-        {
-         "n": "Javi Guerra",
+         "n": "David Mella",
          "t": "a",
-         "m": 73,
+         "m": 40,
          "r": false
         },
         {
-         "n": "Stole Dimitrievski",
+         "n": "Pablo Marín",
+         "t": "h",
+         "m": 66,
+         "r": true
+        },
+        {
+         "n": "José María Giménez",
+         "t": "a",
+         "m": 71,
+         "r": false
+        },
+        {
+         "n": "Yangel Herrera",
+         "t": "h",
+         "m": 90,
+         "r": false
+        },
+        {
+         "n": "Lorenzo Amatucci",
          "t": "a",
          "m": 90,
+         "r": true
+        }
+       ]
+      },
+      {
+       "date": "25/10/2026",
+       "home": "Real Sociedad",
+       "away": "Levante",
+       "hg": 2,
+       "ag": 1,
+       "ht": [
+        2,
+        1
+       ],
+       "ref": "J. Alberola",
+       "sx": {
+        "h": {
+         "pos": 62.0,
+         "xg": 2.3,
+         "sh": 17.0,
+         "sot": 3.0,
+         "co": 2.0,
+         "fo": 14.0,
+         "of": 1.0,
+         "sv": 1.0,
+         "yc": 1.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 38.0,
+         "xg": 0.54,
+         "sh": 6.0,
+         "sot": 2.0,
+         "co": 3.0,
+         "fo": 13.0,
+         "of": 0.0,
+         "sv": 1.0,
+         "yc": 3.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Orri Steinn Óskarsson",
+         "t": "h",
+         "m": 6
+        },
+        {
+         "n": "Nacho Pérez Gómez",
+         "t": "a",
+         "m": 22
+        },
+        {
+         "n": "Benat Turrientes",
+         "t": "h",
+         "m": 27
+        }
+       ],
+       "cards": [
+        {
+         "n": "Jon Martin",
+         "t": "h",
+         "m": 64,
+         "r": false
+        },
+        {
+         "n": "Manu Sánchez",
+         "t": "a",
+         "m": 75,
+         "r": false
+        },
+        {
+         "n": "Yanis Musuayi",
+         "t": "a",
+         "m": 81,
+         "r": false
+        },
+        {
+         "n": "Víctor García",
+         "t": "a",
+         "m": 87,
          "r": false
         }
        ]
       },
       {
        "date": "08/11/2026",
-       "home": "Elche",
-       "away": "Real Betis",
-       "hg": 0,
-       "ag": 2,
+       "home": "Real Sociedad",
+       "away": "Rayo Vallecano",
+       "hg": 1,
+       "ag": 0,
        "ht": [
         0,
         0
        ],
-       "ref": "C. Soto Grado",
+       "ref": "J. Martinez",
        "sx": {
         "h": {
-         "pos": 48.0,
-         "xg": 1.25,
-         "sh": 13.0,
-         "sot": 1.0,
-         "co": 9.0,
-         "fo": 12.0,
-         "of": 4.0,
-         "sv": 7.0,
-         "yc": 4.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 52.0,
-         "xg": 2.05,
-         "sh": 18.0,
-         "sot": 9.0,
-         "co": 8.0,
-         "fo": 7.0,
-         "of": 3.0,
-         "sv": 1.0,
-         "yc": 0.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Rodrigo Riquelme",
-         "t": "a",
-         "m": 81
-        },
-        {
-         "n": "Marc Bartra",
-         "t": "a",
-         "m": 89
-        }
-       ],
-       "cards": [
-        {
-         "n": "Martin Anselmi",
-         "t": "h",
-         "m": 58,
-         "r": false
-        },
-        {
-         "n": "Federico Redondo Solari",
-         "t": "h",
-         "m": 59,
-         "r": false
-        },
-        {
-         "n": "Grady Diangana",
-         "t": "h",
-         "m": 68,
-         "r": false
-        },
-        {
-         "n": "Martim Neto",
-         "t": "h",
-         "m": 82,
-         "r": false
-        },
-        {
-         "n": "Javier Morcillo Rodrigálvarez",
-         "t": "h",
-         "m": 84,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "28/11/2026",
-       "home": "Elche",
-       "away": "Atletico Madrid",
-       "hg": 2,
-       "ag": 3,
-       "ht": [
-        1,
-        3
-       ],
-       "ref": "A. Quintero Gonzalez",
-       "sx": {
-        "h": {
-         "pos": 53.0,
-         "xg": 0.89,
-         "sh": 10.0,
-         "sot": 5.0,
-         "co": 5.0,
-         "fo": 16.0,
-         "of": 0.0,
-         "sv": 1.0,
-         "yc": 3.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 47.0,
-         "xg": 2.38,
-         "sh": 14.0,
-         "sot": 4.0,
-         "co": 1.0,
-         "fo": 13.0,
-         "of": 3.0,
-         "sv": 2.0,
-         "yc": 3.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Alejandro Grimaldo",
-         "t": "a",
-         "m": 5
-        },
-        {
-         "n": "Lee Kang-In",
-         "t": "a",
-         "m": 7
-        },
-        {
-         "n": "Martim Neto",
-         "t": "h",
-         "m": 26
-        },
-        {
-         "n": "Julián Álvarez",
-         "t": "a",
-         "m": 41
-        },
-        {
-         "n": "Buba Sangaré",
-         "t": "h",
-         "m": 48
-        }
-       ],
-       "cards": [
-        {
-         "n": "Marc Pubill",
-         "t": "a",
-         "m": 43,
-         "r": false
-        },
-        {
-         "n": "Buba Sangaré",
-         "t": "h",
-         "m": 54,
-         "r": false
-        },
-        {
-         "n": "Roy Revivo",
-         "t": "h",
-         "m": 67,
-         "r": false
-        },
-        {
-         "n": "Alejandro Grimaldo",
-         "t": "a",
-         "m": 85,
-         "r": false
-        },
-        {
-         "n": "Ezequiel Ponce",
-         "t": "h",
-         "m": 90,
-         "r": false
-        },
-        {
-         "n": "Marcos Llorente",
-         "t": "a",
-         "m": 90,
-         "r": false
-        }
-       ]
-      }
-     ],
-     "played": 7,
-     "w": 0,
-     "d": 1,
-     "l": 6,
-     "last5": "LDLLL",
-     "gf": 0.86,
-     "ga": 2.43,
-     "cs": 14,
-     "fts": 57,
-     "sh": 12.9,
-     "sot": 3.7,
-     "co": 5.1,
-     "yc": 2.9
-    },
-    "away": {
-     "games": [
-      {
-       "date": "16/09/2026",
-       "home": "Deportivo La Coruna",
-       "away": "Sevilla",
-       "hg": 0,
-       "ag": 1,
-       "ht": [
-        0,
-        0
-       ],
-       "ref": "A. Hernandez",
-       "sx": {
-        "h": {
-         "pos": 53.0,
-         "xg": 0.14,
-         "sh": 4.0,
+         "pos": 51.0,
+         "xg": 1.7,
+         "sh": 17.0,
          "sot": 3.0,
-         "co": 4.0,
-         "fo": 15.0,
-         "of": 0.0,
-         "sv": 5.0,
-         "pp": 86.0,
-         "yc": 1.0,
-         "rc": 1.0
-        },
-        "a": {
-         "pos": 47.0,
-         "xg": 0.73,
-         "sh": 11.0,
-         "sot": 6.0,
-         "co": 4.0,
-         "fo": 16.0,
-         "of": 0.0,
-         "sv": 3.0,
-         "pp": 82.0,
-         "yc": 4.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "M. Sierra",
-         "t": "a",
-         "m": 52
-        }
-       ],
-       "cards": [
-        {
-         "n": "Angeliño",
-         "t": "h",
-         "m": 59,
-         "r": true
-        },
-        {
-         "n": "Kike Salas",
-         "t": "a",
-         "m": 65,
-         "r": false
-        },
-        {
-         "n": "Lorenzo Amatucci",
-         "t": "h",
-         "m": 77,
-         "r": false
-        },
-        {
-         "n": "Jon Guridi",
-         "t": "a",
-         "m": 79,
-         "r": false
-        },
-        {
-         "n": "Juan Iglesias",
-         "t": "a",
-         "m": 90,
-         "r": false
-        },
-        {
-         "n": "Isaac Romero",
-         "t": "a",
-         "m": 90,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "12/10/2026",
-       "home": "Levante",
-       "away": "Sevilla",
-       "hg": 3,
-       "ag": 3,
-       "ht": [
-        0,
-        1
-       ],
-       "ref": "A. Cordero",
-       "sx": {
-        "h": {
-         "pos": 56.0,
-         "xg": 1.87,
-         "sh": 20.0,
-         "sot": 8.0,
-         "co": 5.0,
-         "fo": 7.0,
-         "sv": 2.0,
-         "yc": 2.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 44.0,
-         "xg": 2.22,
-         "sh": 18.0,
-         "sot": 5.0,
-         "co": 2.0,
-         "fo": 17.0,
-         "sv": 5.0,
-         "yc": 4.0,
-         "rc": 1.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Robbie Ure",
-         "t": "a",
-         "m": 13
-        },
-        {
-         "n": "Felix Correia",
-         "t": "a",
-         "m": 54
-        },
-        {
-         "n": "Iván Romero",
-         "t": "h",
-         "m": 57
-        },
-        {
-         "n": "Adrián de la Fuente Barquilla",
-         "t": "h",
-         "m": 90
-        },
-        {
-         "n": "Isaac Romero",
-         "t": "a",
-         "m": 90
-        },
-        {
-         "n": "Ifeanyi Ndukwe",
-         "t": "h",
-         "m": 90
-        }
-       ],
-       "cards": [
-        {
-         "n": "Adrián de la Fuente Barquilla",
-         "t": "h",
-         "m": 39,
-         "r": false
-        },
-        {
-         "n": "Felix Correia",
-         "t": "a",
-         "m": 48,
-         "r": false
-        },
-        {
-         "n": "Andrés Castrín",
-         "t": "a",
-         "m": 63,
-         "r": false
-        },
-        {
-         "n": "Luis García Plaza",
-         "t": "a",
-         "m": 66,
-         "r": false
-        },
-        {
-         "n": "Daniel Requena Sánchez",
-         "t": "h",
-         "m": 76,
-         "r": false
-        },
-        {
-         "n": "Alfonso González Martínez",
-         "t": "a",
-         "m": 84,
-         "r": false
-        },
-        {
-         "n": "Isaac Romero",
-         "t": "a",
-         "m": 90,
-         "r": false
-        },
-        {
-         "n": "Juan Antonio Iglesias Sánchez",
-         "t": "a",
-         "m": 90,
-         "r": false
-        },
-        {
-         "n": "Isaac Romero",
-         "t": "a",
-         "m": 90,
-         "r": true
-        }
-       ]
-      },
-      {
-       "date": "18/10/2026",
-       "home": "Real Madrid",
-       "away": "Sevilla",
-       "hg": 4,
-       "ag": 1,
-       "ht": [
-        2,
-        0
-       ],
-       "ref": "M. Busquets",
-       "sx": {
-        "h": {
-         "pos": 65.0,
-         "xg": 2.36,
-         "sh": 15.0,
-         "sot": 8.0,
-         "co": 1.0,
-         "fo": 10.0,
-         "of": 1.0,
-         "sv": 4.0,
-         "yc": 2.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 35.0,
-         "xg": 0.81,
-         "sh": 11.0,
-         "sot": 5.0,
-         "co": 2.0,
-         "fo": 14.0,
-         "of": 0.0,
-         "sv": 3.0,
-         "yc": 2.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Arda Güler",
-         "t": "h",
-         "m": 30
-        },
-        {
-         "n": "Kylian Mbappé",
-         "t": "h",
-         "m": 37
-        },
-        {
-         "n": "Kylian Mbappé",
-         "t": "h",
-         "m": 63
-        },
-        {
-         "n": "Manuel Bueno Sebastián",
-         "t": "a",
-         "m": 80
-        },
-        {
-         "n": "Yan Diomande",
-         "t": "h",
-         "m": 82
-        }
-       ],
-       "cards": [
-        {
-         "n": "Felix Correia",
-         "t": "a",
-         "m": 23,
-         "r": false
-        },
-        {
-         "n": "Dean Huijsen",
-         "t": "h",
-         "m": 23,
-         "r": false
-        },
-        {
-         "n": "Juan Antonio Iglesias Sánchez",
-         "t": "a",
-         "m": 69,
-         "r": false
-        },
-        {
-         "n": "Marc Cucurella",
-         "t": "h",
-         "m": 73,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "01/11/2026",
-       "home": "Getafe",
-       "away": "Sevilla",
-       "hg": 3,
-       "ag": 1,
-       "ht": [
-        0,
-        1
-       ],
-       "ref": "V. Garcia",
-       "sx": {
-        "h": {
-         "pos": 47.0,
-         "xg": 1.62,
-         "sh": 11.0,
-         "sot": 5.0,
-         "co": 2.0,
-         "fo": 18.0,
-         "of": 0.0,
+         "co": 7.0,
+         "fo": 11.0,
+         "of": 2.0,
          "sv": 3.0,
          "yc": 2.0,
          "rc": 0.0
         },
         "a": {
-         "pos": 53.0,
-         "xg": 0.74,
-         "sh": 12.0,
-         "sot": 4.0,
-         "co": 2.0,
-         "fo": 18.0,
+         "pos": 49.0,
+         "xg": 1.39,
+         "sh": 11.0,
+         "sot": 3.0,
+         "co": 6.0,
+         "fo": 8.0,
          "of": 2.0,
          "sv": 2.0,
-         "yc": 4.0,
-         "rc": 1.0
+         "yc": 2.0,
+         "rc": 0.0
         }
        },
        "goals": [
         {
-         "n": "Kike Salas",
-         "t": "a",
-         "m": 19
-        },
-        {
-         "n": "Enes Ünal",
+         "n": "Orri Steinn Óskarsson",
          "t": "h",
-         "m": 68
-        },
-        {
-         "n": "Martin Satriano",
-         "t": "h",
-         "m": 73
-        },
-        {
-         "n": "Orel Mangala",
-         "t": "h",
-         "m": 90
+         "m": 67
         }
        ],
        "cards": [
         {
-         "n": "Gabriel Suazo",
+         "n": "Georgiy Tsitaishvili",
          "t": "a",
-         "m": 27,
+         "m": 34,
          "r": false
         },
         {
-         "n": "David Cordón Mancha",
+         "n": "Igor Zubeldia",
          "t": "h",
-         "m": 59,
+         "m": 50,
          "r": false
         },
         {
-         "n": "Lucien Agoumé",
-         "t": "a",
-         "m": 77,
-         "r": false
-        },
-        {
-         "n": "Andrés Castrín",
-         "t": "a",
-         "m": 77,
-         "r": false
-        },
-        {
-         "n": "Arouna Sangante",
-         "t": "a",
-         "m": 77,
-         "r": false
-        },
-        {
-         "n": "Nemanja Gudelj",
+         "n": "Benat Turrientes",
          "t": "h",
-         "m": 84,
+         "m": 61,
          "r": false
         },
         {
-         "n": "Manuel Bueno Sebastián",
+         "n": "Gnangoro Bouare",
          "t": "a",
-         "m": 90,
-         "r": true
+         "m": 88,
+         "r": false
         }
        ]
       },
@@ -15127,189 +14311,717 @@
          "r": false
         }
        ]
+      },
+      {
+       "date": "02/12/2026",
+       "home": "Real Sociedad",
+       "away": "Real Madrid",
+       "hg": 0,
+       "ag": 4,
+       "ht": [
+        0,
+        0
+       ],
+       "ref": "J. Maria Sanchez Martinez",
+       "sx": {
+        "h": {
+         "pos": 44.0,
+         "xg": 0.33,
+         "sh": 8.0,
+         "sot": 3.0,
+         "co": 4.0,
+         "fo": 10.0,
+         "of": 2.0,
+         "sv": 4.0,
+         "yc": 3.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 56.0,
+         "xg": 1.67,
+         "sh": 16.0,
+         "sot": 9.0,
+         "co": 12.0,
+         "fo": 9.0,
+         "of": 4.0,
+         "sv": 3.0,
+         "yc": 1.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Eduardo Camavinga",
+         "t": "a",
+         "m": 51
+        },
+        {
+         "n": "Antonio Rüdiger",
+         "t": "a",
+         "m": 65
+        },
+        {
+         "n": "Arda Güler",
+         "t": "a",
+         "m": 71
+        },
+        {
+         "n": "Vinícius",
+         "t": "a",
+         "m": 76
+        }
+       ],
+       "cards": [
+        {
+         "n": "Hector Fort",
+         "t": "h",
+         "m": 36,
+         "r": false
+        },
+        {
+         "n": "Igor Zubeldia",
+         "t": "h",
+         "m": 59,
+         "r": false
+        },
+        {
+         "n": "Jon Martin",
+         "t": "h",
+         "m": 68,
+         "r": false
+        },
+        {
+         "n": "Aurelien Tchouameni",
+         "t": "a",
+         "m": 90,
+         "r": false
+        }
+       ]
+      }
+     ],
+     "played": 8,
+     "w": 4,
+     "d": 1,
+     "l": 3,
+     "last5": "WWWLL",
+     "gf": 1.25,
+     "ga": 1.88,
+     "cs": 25,
+     "fts": 38,
+     "sh": 14.5,
+     "sot": 5.0,
+     "co": 6.1,
+     "yc": 1.8
+    },
+    "away": {
+     "games": [
+      {
+       "date": "17/09/2026",
+       "home": "Real Betis",
+       "away": "Getafe",
+       "hg": 1,
+       "ag": 0,
+       "ht": [
+        1,
+        0
+       ],
+       "ref": "J. Sanchez",
+       "sx": {
+        "h": {
+         "pos": 75.0,
+         "xg": 1.89,
+         "sh": 22.0,
+         "sot": 8.0,
+         "co": 4.0,
+         "fo": 13.0,
+         "of": 0.0,
+         "sv": 2.0,
+         "pp": 89.0,
+         "yc": 1.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 25.0,
+         "xg": 0.29,
+         "sh": 8.0,
+         "sot": 2.0,
+         "co": 3.0,
+         "fo": 24.0,
+         "of": 3.0,
+         "sv": 6.0,
+         "pp": 68.0,
+         "yc": 5.0,
+         "rc": 1.0
+        }
+       },
+       "goals": [
+        {
+         "n": "A. Ezzalzouli",
+         "t": "h",
+         "m": 45
+        }
+       ],
+       "cards": [
+        {
+         "n": "Angel Ortiz",
+         "t": "h",
+         "m": 24,
+         "r": false
+        },
+        {
+         "n": "Davinchi",
+         "t": "a",
+         "m": 25,
+         "r": false
+        },
+        {
+         "n": "Mario Martín",
+         "t": "a",
+         "m": 53,
+         "r": false
+        },
+        {
+         "n": "Nemanja Gudelj",
+         "t": "a",
+         "m": 70,
+         "r": false
+        },
+        {
+         "n": "Sebastián Boselli",
+         "t": "a",
+         "m": 74,
+         "r": false
+        },
+        {
+         "n": "Mario Martín",
+         "t": "a",
+         "m": 87,
+         "r": false
+        },
+        {
+         "n": "Mario Martín",
+         "t": "a",
+         "m": 87,
+         "r": true
+        }
+       ]
+      },
+      {
+       "date": "10/10/2026",
+       "home": "Barcelona",
+       "away": "Getafe",
+       "hg": 3,
+       "ag": 0,
+       "ht": [
+        2,
+        0
+       ],
+       "ref": "J. Manzano",
+       "sx": {
+        "h": {
+         "pos": 83.0,
+         "xg": 1.93,
+         "sh": 23.0,
+         "sot": 8.0,
+         "co": 9.0,
+         "fo": 9.0,
+         "of": 1.0,
+         "sv": 1.0,
+         "pp": 91.0,
+         "yc": 2.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 17.0,
+         "xg": 0.14,
+         "sh": 4.0,
+         "sot": 1.0,
+         "co": 2.0,
+         "fo": 11.0,
+         "of": 3.0,
+         "sv": 5.0,
+         "pp": 62.0,
+         "yc": 4.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "A. Gordon",
+         "t": "h",
+         "m": 2
+        },
+        {
+         "n": "Gabriel Jesus",
+         "t": "h",
+         "m": 30
+        },
+        {
+         "n": "J. Kounde",
+         "t": "h",
+         "m": 73
+        }
+       ],
+       "cards": [
+        {
+         "n": "Kiko Femenía",
+         "t": "a",
+         "m": 34,
+         "r": false
+        },
+        {
+         "n": "Johan Mojica",
+         "t": "a",
+         "m": 45,
+         "r": false
+        },
+        {
+         "n": "Dani Olmo",
+         "t": "h",
+         "m": 46,
+         "r": false
+        },
+        {
+         "n": "Sebastián Boselli",
+         "t": "a",
+         "m": 71,
+         "r": false
+        },
+        {
+         "n": "Ramón Terrats",
+         "t": "a",
+         "m": 75,
+         "r": false
+        },
+        {
+         "n": "Fermín López",
+         "t": "h",
+         "m": 90,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "25/10/2026",
+       "home": "Athletic Club",
+       "away": "Getafe",
+       "hg": 4,
+       "ag": 0,
+       "ht": [
+        2,
+        0
+       ],
+       "ref": "F. Maeso",
+       "sx": {
+        "h": {
+         "pos": 62.0,
+         "xg": 0.77,
+         "sh": 11.0,
+         "sot": 4.0,
+         "co": 2.0,
+         "fo": 11.0,
+         "of": 0.0,
+         "sv": 1.0,
+         "yc": 1.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 38.0,
+         "xg": 0.42,
+         "sh": 7.0,
+         "sot": 1.0,
+         "co": 4.0,
+         "fo": 15.0,
+         "of": 2.0,
+         "sv": 0.0,
+         "yc": 3.0,
+         "rc": 1.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Alex Berenguer",
+         "t": "h",
+         "m": 17
+        },
+        {
+         "n": "Iñaki Williams",
+         "t": "h",
+         "m": 35
+        },
+        {
+         "n": "Aitor Paredes",
+         "t": "h",
+         "m": 70
+        },
+        {
+         "n": "Yuri Berchiche",
+         "t": "h",
+         "m": 88
+        }
+       ],
+       "cards": [
+        {
+         "n": "Ramón Terrats",
+         "t": "a",
+         "m": 39,
+         "r": false
+        },
+        {
+         "n": "Daniel Carvajal",
+         "t": "a",
+         "m": 43,
+         "r": false
+        },
+        {
+         "n": "Johan Mojica",
+         "t": "a",
+         "m": 63,
+         "r": false
+        },
+        {
+         "n": "Beñat Gerenabarrena",
+         "t": "h",
+         "m": 72,
+         "r": false
+        },
+        {
+         "n": "Mario Martín Rielves",
+         "t": "a",
+         "m": 86,
+         "r": true
+        }
+       ]
+      },
+      {
+       "date": "08/11/2026",
+       "home": "Villarreal",
+       "away": "Getafe",
+       "hg": 2,
+       "ag": 0,
+       "ht": [
+        0,
+        0
+       ],
+       "ref": "C. Muniz",
+       "sx": {
+        "h": {
+         "pos": 73.0,
+         "xg": 2.38,
+         "sh": 22.0,
+         "sot": 7.0,
+         "co": 9.0,
+         "fo": 6.0,
+         "of": 2.0,
+         "sv": 1.0,
+         "yc": 2.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 27.0,
+         "xg": 0.68,
+         "sh": 9.0,
+         "sot": 1.0,
+         "co": 4.0,
+         "fo": 13.0,
+         "of": 1.0,
+         "sv": 5.0,
+         "yc": 2.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Tajon Buchanan",
+         "t": "h",
+         "m": 80
+        },
+        {
+         "n": "Carlos Romero",
+         "t": "h",
+         "m": 90
+        }
+       ],
+       "cards": [
+        {
+         "n": "Mario Martín Rielves",
+         "t": "a",
+         "m": 32,
+         "r": false
+        },
+        {
+         "n": "Nemanja Gudelj",
+         "t": "a",
+         "m": 62,
+         "r": false
+        },
+        {
+         "n": "Santi Comesaña",
+         "t": "h",
+         "m": 67,
+         "r": false
+        },
+        {
+         "n": "Renato Veiga",
+         "t": "h",
+         "m": 76,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "30/11/2026",
+       "home": "Espanyol",
+       "away": "Getafe",
+       "hg": 0,
+       "ag": 0,
+       "ht": [
+        0,
+        0
+       ],
+       "ref": "J. Martinez Munuera",
+       "sx": {
+        "h": {
+         "pos": 70.0,
+         "xg": 1.43,
+         "sh": 12.0,
+         "sot": 3.0,
+         "co": 4.0,
+         "fo": 12.0,
+         "of": 1.0,
+         "sv": 3.0,
+         "yc": 2.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 30.0,
+         "xg": 0.45,
+         "sh": 11.0,
+         "sot": 3.0,
+         "co": 3.0,
+         "fo": 20.0,
+         "of": 7.0,
+         "sv": 3.0,
+         "yc": 3.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [],
+       "cards": [
+        {
+         "n": "Alejandro Santiago Vargas",
+         "t": "h",
+         "m": 11,
+         "r": false
+        },
+        {
+         "n": "Martin Satriano",
+         "t": "a",
+         "m": 43,
+         "r": false
+        },
+        {
+         "n": "Andrés García",
+         "t": "a",
+         "m": 55,
+         "r": false
+        },
+        {
+         "n": "Orel Mangala",
+         "t": "a",
+         "m": 77,
+         "r": false
+        },
+        {
+         "n": "Leandro Cabrera",
+         "t": "h",
+         "m": 83,
+         "r": false
+        }
+       ]
       }
      ],
      "played": 7,
-     "w": 3,
-     "d": 2,
-     "l": 2,
-     "last5": "WDLLW",
-     "gf": 2.0,
+     "w": 0,
+     "d": 1,
+     "l": 6,
+     "last5": "LLLLD",
+     "gf": 0.0,
      "ga": 2.0,
      "cs": 14,
-     "fts": 0,
-     "sh": 10.6,
-     "sot": 4.9,
-     "co": 2.9,
-     "yc": 3.6
+     "fts": 100,
+     "sh": 8.0,
+     "sot": 1.6,
+     "co": 3.1,
+     "yc": 3.4
     }
    },
    "goals": {
     "home": {
-     "fh": 45.40692582500391,
-     "sh": 56.00317138410388,
-     "any": 75.98077871907792
+     "fh": 50.200537336379504,
+     "sh": 53.512740623191426,
+     "any": 76.84959462330579
     },
     "away": {
-     "fh": 45.11883639059736,
-     "sh": 57.14588106468925,
-     "any": 76.48116087374412
+     "fh": 34.95523539755935,
+     "sh": 51.53975673709637,
+     "any": 68.47914884387423
     },
-    "match_fh": 70.03868564261786,
-    "match_sh": 81.14554673717905
+    "match_fh": 67.60805673716771,
+    "match_sh": 77.47216101974158
    },
    "players": {
     "home": {
      "scorers": [
       {
-       "id": 184277,
-       "name": "Fer Niño",
-       "p": 29.1,
-       "gl": 6,
-       "as": 0,
+       "id": 47323,
+       "name": "Mikel Oyarzabal",
+       "p": 25.7,
+       "gl": 3,
+       "as": 4,
        "ap": 14
       },
       {
-       "id": 318592,
-       "name": "L. Cepeda",
-       "p": 13.8,
-       "gl": 0,
-       "as": 2,
+       "id": 7332,
+       "name": "L. Sučić",
+       "p": 24.7,
+       "gl": 5,
+       "as": 0,
        "ap": 14
       }
      ],
      "bookings": [
       {
-       "id": 311345,
-       "name": "F. Redondo",
-       "p": 30.3,
-       "yc": 4,
-       "rc": 1,
-       "ap": 11
+       "id": 199044,
+       "name": "J. Aramburu",
+       "p": 28.4,
+       "yc": 5,
+       "rc": 0,
+       "ap": 12
       },
       {
-       "id": 46982,
-       "name": "Gonzalo Villar",
-       "p": 23.3,
+       "id": 2449,
+       "name": "Y. Herrera",
+       "p": 26.3,
        "yc": 4,
        "rc": 0,
-       "ap": 13
+       "ap": 9
       }
      ],
      "defender": {
-      "id": 315127,
-      "name": "R. Revivo",
-      "sot": 3
+      "id": 23,
+      "name": "Sergio Gómez",
+      "sot": 2
      },
      "cap": [
       {
-       "id": 184277,
-       "name": "Fer Niño",
+       "id": 47323,
+       "name": "Mikel Oyarzabal",
        "pos": "Attacker",
-       "g": 29.1,
-       "a": 3.3,
-       "inv": 31.5
+       "g": 25.7,
+       "a": 23.0,
+       "inv": 42.9
       },
       {
-       "id": 318592,
-       "name": "L. Cepeda",
+       "id": 47317,
+       "name": "Barrenetxea",
        "pos": "Attacker",
-       "g": 13.8,
-       "a": 12.8,
-       "inv": 24.8
+       "g": 16.6,
+       "a": 14.9,
+       "inv": 29.1
       },
       {
-       "id": 47182,
-       "name": "Tete Morente",
-       "pos": "Attacker",
-       "g": 7.4,
-       "a": 17.3,
-       "inv": 23.4
+       "id": 7332,
+       "name": "L. Sučić",
+       "pos": "Midfielder",
+       "g": 24.7,
+       "a": 3.0,
+       "inv": 27.0
       },
       {
-       "id": 315127,
-       "name": "R. Revivo",
-       "pos": "Defender",
-       "g": 7.9,
-       "a": 15.2,
-       "inv": 21.9
+       "id": 925,
+       "name": "Gonçalo Guedes",
+       "pos": "Attacker",
+       "g": 20.4,
+       "a": 8.0,
+       "inv": 26.7
       }
      ]
     },
     "away": {
      "scorers": [
       {
-       "id": 135749,
-       "name": "Félix Correia",
-       "p": 22.7,
+       "id": 195512,
+       "name": "M. Satriano",
+       "p": 23.3,
        "gl": 3,
        "as": 2,
-       "ap": 10
+       "ap": 14
       },
       {
-       "id": 185398,
-       "name": "Isaac",
-       "p": 18.4,
-       "gl": 4,
-       "as": 2,
-       "ap": 12
+       "id": 47499,
+       "name": "E. Ünal",
+       "p": 19.8,
+       "gl": 2,
+       "as": 1,
+       "ap": 13
       }
      ],
      "bookings": [
       {
-       "id": 174927,
-       "name": "A. Sangante",
-       "p": 26.3,
-       "yc": 2,
+       "id": 343205,
+       "name": "Mario Martín",
+       "p": 39.7,
+       "yc": 6,
        "rc": 1,
-       "ap": 6
+       "ap": 10
       },
       {
-       "id": 185398,
-       "name": "Isaac",
-       "p": 25.9,
-       "yc": 6,
-       "rc": 0,
+       "id": 47250,
+       "name": "D. Dakonam",
+       "p": 33.5,
+       "yc": 4,
+       "rc": 2,
        "ap": 12
       }
      ],
      "defender": {
-      "id": 297311,
-      "name": "Kike Salas",
-      "sot": 6
+      "id": 64268,
+      "name": "J. Mojica",
+      "sot": 1
      },
      "cap": [
       {
-       "id": 135749,
-       "name": "Félix Correia",
+       "id": 195512,
+       "name": "M. Satriano",
        "pos": "Attacker",
-       "g": 22.7,
-       "a": 17.0,
+       "g": 23.3,
+       "a": 16.3,
        "inv": 35.8
       },
       {
-       "id": 22254,
-       "name": "Y. Fofana",
-       "pos": "Midfielder",
-       "g": 16.2,
-       "a": 21.7,
-       "inv": 34.4
+       "id": 47499,
+       "name": "E. Ünal",
+       "pos": "Attacker",
+       "g": 19.8,
+       "a": 10.7,
+       "inv": 28.4
       },
       {
-       "id": 185398,
-       "name": "Isaac",
+       "id": 161590,
+       "name": "Iván Azón",
        "pos": "Attacker",
-       "g": 18.4,
-       "a": 12.1,
-       "inv": 28.3
+       "g": 18.5,
+       "a": 11.2,
+       "inv": 27.6
       },
       {
-       "id": 322560,
-       "name": "L. Stassin",
+       "id": 388013,
+       "name": "Andrés García",
        "pos": "Attacker",
-       "g": 17.3,
-       "a": 11.0,
-       "inv": 26.4
+       "g": 10.9,
+       "a": 10.8,
+       "inv": 20.5
       }
      ]
     }
@@ -15321,87 +15033,173 @@
    "lineup_confirmed": false,
    "previous": [
     {
-     "date": "19/01/2026",
-     "home": "Elche",
-     "away": "Sevilla",
-     "hg": 2,
-     "ag": 2,
+     "date": "22/04/2026",
+     "home": "Real Sociedad",
+     "away": "Getafe",
+     "hg": 0,
+     "ag": 1,
      "ht": [
-      1,
-      0
+      0,
+      1
      ],
-     "ref": "R. De Burgos",
+     "ref": "M. Busquets",
      "sx": {
       "h": {
-       "pos": 50.0,
-       "xg": 1.54,
-       "sh": 10.0,
-       "sot": 5.0,
-       "co": 9.0,
-       "fo": 11.0,
-       "of": 0.0,
-       "sv": 6.0,
-       "pp": 74.0,
-       "yc": 3.0,
+       "pos": 67.0,
+       "xg": 1.89,
+       "sh": 13.0,
+       "sot": 4.0,
+       "co": 6.0,
+       "fo": 13.0,
+       "of": 5.0,
+       "sv": 0.0,
+       "pp": 83.0,
+       "yc": 4.0,
        "rc": 0.0
       },
       "a": {
-       "pos": 50.0,
-       "xg": 3.0,
-       "sh": 25.0,
-       "sot": 8.0,
-       "co": 7.0,
-       "fo": 12.0,
+       "pos": 33.0,
+       "xg": 0.12,
+       "sh": 5.0,
+       "sot": 0.0,
+       "co": 3.0,
+       "fo": 22.0,
        "of": 1.0,
        "sv": 3.0,
-       "pp": 79.0,
+       "pp": 62.0,
+       "yc": 5.0,
+       "rc": 0.0
+      }
+     },
+     "goals": [],
+     "cards": [
+      {
+       "n": "Abdelkabir Abqar",
+       "t": "a",
+       "m": 27,
+       "r": false
+      },
+      {
+       "n": "Orri Steinn Óskarsson",
+       "t": "h",
+       "m": 31,
+       "r": false
+      },
+      {
+       "n": "Juan Iglesias",
+       "t": "a",
+       "m": 37,
+       "r": false
+      },
+      {
+       "n": "Pablo Marín",
+       "t": "h",
+       "m": 45,
+       "r": false
+      },
+      {
+       "n": "Duje Caleta-Car",
+       "t": "h",
+       "m": 67,
+       "r": false
+      },
+      {
+       "n": "Álex Remiro",
+       "t": "h",
+       "m": 90,
+       "r": false
+      },
+      {
+       "n": "Luis Milla",
+       "t": "a",
+       "m": 90,
+       "r": false
+      },
+      {
+       "n": "Allan Nyom",
+       "t": "a",
+       "m": 90,
+       "r": false
+      },
+      {
+       "n": "Sebastián Boselli",
+       "t": "a",
+       "m": 90,
+       "r": false
+      }
+     ]
+    },
+    {
+     "date": "09/01/2026",
+     "home": "Getafe",
+     "away": "Real Sociedad",
+     "hg": 1,
+     "ag": 2,
+     "ht": [
+      0,
+      1
+     ],
+     "ref": "F. Hernandez Maeso",
+     "sx": {
+      "h": {
+       "pos": 43.0,
+       "xg": 0.24,
+       "sh": 6.0,
+       "sot": 3.0,
+       "co": 2.0,
+       "fo": 17.0,
+       "of": 4.0,
+       "sv": 3.0,
+       "pp": 68.0,
+       "yc": 2.0,
+       "rc": 0.0
+      },
+      "a": {
+       "pos": 57.0,
+       "xg": 1.11,
+       "sh": 12.0,
+       "sot": 5.0,
+       "co": 4.0,
+       "fo": 17.0,
+       "of": 2.0,
+       "sv": 2.0,
+       "pp": 80.0,
        "yc": 1.0,
        "rc": 0.0
       }
      },
      "goals": [
       {
-       "n": "A. Febas",
-       "t": "h",
-       "m": 14
-      },
-      {
-       "n": "G. Valera",
-       "t": "h",
-       "m": 55
-      },
-      {
-       "n": "A. Adams",
+       "n": "B. Mendez",
        "t": "a",
-       "m": 75
+       "m": 36
       },
       {
-       "n": "A. Adams",
+       "n": "Juanmi",
+       "t": "h",
+       "m": 90
+      },
+      {
+       "n": "J. Aramburu",
        "t": "a",
        "m": 90
       }
      ],
      "cards": [
       {
-       "n": "Víctor Chust",
+       "n": "Allan Nyom",
        "t": "h",
-       "m": 21,
+       "m": 22,
        "r": false
       },
       {
-       "n": "Batista Mendy",
+       "n": "Jon Aramburu",
        "t": "a",
-       "m": 59,
+       "m": 63,
        "r": false
       },
       {
-       "n": "Yago Santiago",
-       "t": "h",
-       "m": 80,
-       "r": false
-      },
-      {
-       "n": "Bambo Diaby",
+       "n": "Ismael Bekhoucha",
        "t": "h",
        "m": 90,
        "r": false
@@ -15409,110 +15207,157 @@
      ]
     },
     {
-     "date": "12/09/2025",
-     "home": "Sevilla",
-     "away": "Elche",
-     "hg": 2,
-     "ag": 2,
+     "date": "26/01/2025",
+     "home": "Real Sociedad",
+     "away": "Getafe",
+     "hg": 0,
+     "ag": 3,
      "ht": [
-      1,
+      0,
       0
      ],
-     "ref": "J. Alberola Rojas",
+     "ref": "G. Cuadra",
      "sx": {
       "h": {
-       "pos": 53.0,
-       "xg": 0.4,
-       "sh": 7.0,
-       "sot": 3.0,
-       "co": 2.0,
-       "fo": 23.0,
+       "pos": 57.0,
+       "xg": 0.96,
+       "sh": 13.0,
+       "sot": 4.0,
+       "co": 5.0,
+       "fo": 11.0,
        "of": 1.0,
-       "sv": 0.0,
-       "pp": 86.0,
-       "yc": 4.0,
+       "sv": 1.0,
+       "pp": 66.0,
+       "yc": 3.0,
        "rc": 0.0
       },
       "a": {
-       "pos": 47.0,
-       "xg": 0.95,
-       "sh": 5.0,
-       "sot": 2.0,
+       "pos": 43.0,
+       "xg": 1.45,
+       "sh": 13.0,
+       "sot": 4.0,
        "co": 2.0,
-       "fo": 19.0,
-       "of": 0.0,
-       "sv": 1.0,
-       "pp": 82.0,
-       "yc": 3.0,
+       "fo": 15.0,
+       "of": 2.0,
+       "sv": 4.0,
+       "pp": 66.0,
+       "yc": 6.0,
        "rc": 0.0
       }
      },
      "goals": [
       {
-       "n": "I. Romero",
-       "t": "h",
-       "m": 28
-      },
-      {
-       "n": "Andre Silva",
+       "n": "C. Uche",
        "t": "a",
-       "m": 54
+       "m": 72
       },
       {
-       "n": "R. Mir",
+       "n": "Carles Pérez",
        "t": "a",
-       "m": 70
+       "m": 74
       },
       {
-       "n": "Peque",
-       "t": "h",
+       "n": "Carles Pérez",
+       "t": "a",
        "m": 85
       }
      ],
      "cards": [
       {
-       "n": "Lucien Agoumé",
+       "n": "Beñat Turrientes",
        "t": "h",
-       "m": 8,
+       "m": 15,
        "r": false
       },
       {
-       "n": "Isaac Romero",
-       "t": "h",
-       "m": 44,
-       "r": false
-      },
-      {
-       "n": "Víctor Chust",
+       "n": "Luis Milla",
        "t": "a",
-       "m": 44,
+       "m": 25,
        "r": false
       },
       {
-       "n": "Tanguy Nianzou",
-       "t": "h",
-       "m": 52,
-       "r": false
-      },
-      {
-       "n": "Adrià Pedrosa",
+       "n": "Bertuğ Yıldırım",
        "t": "a",
-       "m": 83,
+       "m": 45,
        "r": false
       },
       {
-       "n": "César Azpilicueta",
+       "n": "Omar Alderete",
+       "t": "a",
+       "m": 54,
+       "r": false
+      },
+      {
+       "n": "Jon Aramburu",
        "t": "h",
        "m": 90,
        "r": false
       },
       {
-       "n": "John Nwankwo",
+       "n": "Takefusa Kubo",
+       "t": "h",
+       "m": 90,
+       "r": false
+      },
+      {
+       "n": "Coba da Costa",
+       "t": "a",
+       "m": 90,
+       "r": false
+      },
+      {
+       "n": "Juan Berrocal",
+       "t": "a",
+       "m": 90,
+       "r": false
+      },
+      {
+       "n": "Yellu Santiago",
        "t": "a",
        "m": 90,
        "r": false
       }
      ]
+    },
+    {
+     "date": "01/09/2024",
+     "home": "Getafe",
+     "away": "Real Sociedad",
+     "hg": 0,
+     "ag": 0,
+     "ht": [
+      0,
+      0
+     ],
+     "ref": "J. Munuera",
+     "sx": {
+      "h": {
+       "pos": 53.0,
+       "xg": 0.57,
+       "sh": 16.0,
+       "sot": 1.0,
+       "co": 4.0,
+       "fo": 14.0,
+       "of": 2.0,
+       "sv": 0.0,
+       "pp": 67.0,
+       "yc": 1.0,
+       "rc": 0.0
+      },
+      "a": {
+       "pos": 47.0,
+       "xg": 0.02,
+       "sh": 1.0,
+       "sot": 0.0,
+       "co": 1.0,
+       "fo": 16.0,
+       "of": 1.0,
+       "sv": 1.0,
+       "pp": 67.0,
+       "yc": 1.0,
+       "rc": 0.0
+      }
+     }
     }
    ],
    "odds": null
