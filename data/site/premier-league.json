@@ -3,1683 +3,9 @@
  "name": "Premier League",
  "country": "England",
  "season": 2026,
- "updated": "2026-12-05T21:38:26.818505+00:00",
+ "updated": "2026-12-05T23:59:41.471948+00:00",
  "matches_used": 890,
  "fixtures": [
-  {
-   "id": 1557499,
-   "kickoff": "2026-12-05T20:00:00",
-   "round": "Regular Season - 14",
-   "home": "Brentford",
-   "away": "Manchester City",
-   "referee": "J. Gillett",
-   "ref_cards": 4.13,
-   "ref_games": 46,
-   "pick": "Away",
-   "model_pick": "Away",
-   "call_reason": "",
-   "low_data": false,
-   "market": {
-    "home": 28.5,
-    "draw": 24.6,
-    "away": 47.0
-   },
-   "injury_effect": {
-    "home": {
-     "goals_lost_pct": 0.4,
-     "defence_hit_pct": 0.0,
-     "key_out": []
-    },
-    "away": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
-    }
-   },
-   "home_pct": 35.9,
-   "draw_pct": 26.2,
-   "away_pct": 37.9,
-   "xg_home": 1.47,
-   "xg_away": 1.52,
-   "over25": 57.3,
-   "btts": 61.0,
-   "cards5": 37.4,
-   "cards": {
-    "exp": 4.02,
-    "home": 2.15,
-    "away": 1.87,
-    "over": {
-     "2.5": 74.0,
-     "3.5": 55.4,
-     "4.5": 37.4,
-     "5.5": 23.0,
-     "6.5": 13.0
-    }
-   },
-   "form": {
-    "home": {
-     "played": 7,
-     "win": 57.14285714285714,
-     "over25": 57.14285714285714,
-     "btts": 42.857142857142854
-    },
-    "away": {
-     "played": 6,
-     "win": 50.0,
-     "over25": 83.33333333333334,
-     "btts": 66.66666666666666
-    }
-   },
-   "venue": {
-    "home": {
-     "games": [
-      {
-       "date": "18/09/2026",
-       "home": "Brentford",
-       "away": "Chelsea",
-       "hg": 3,
-       "ag": 0,
-       "ht": [
-        0,
-        0
-       ],
-       "ref": "A. Madley",
-       "sx": {
-        "h": {
-         "pos": 40.0,
-         "xg": 2.65,
-         "sh": 13.0,
-         "sot": 6.0,
-         "co": 4.0,
-         "fo": 10.0,
-         "of": 2.0,
-         "sv": 2.0,
-         "yc": 2.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 60.0,
-         "xg": 0.83,
-         "sh": 12.0,
-         "sot": 2.0,
-         "co": 12.0,
-         "fo": 7.0,
-         "of": 2.0,
-         "sv": 3.0,
-         "yc": 0.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "J. Anthony",
-         "t": "h",
-         "m": 61
-        },
-        {
-         "n": "I. Thiago",
-         "t": "h",
-         "m": 83
-        },
-        {
-         "n": "F. Carvalho",
-         "t": "h",
-         "m": 90
-        }
-       ],
-       "cards": [
-        {
-         "n": "Igor Thiago",
-         "t": "h",
-         "m": 84,
-         "r": false
-        },
-        {
-         "n": "Mamadou Sangare",
-         "t": "h",
-         "m": 85,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "17/10/2026",
-       "home": "Brentford",
-       "away": "Liverpool",
-       "hg": 1,
-       "ag": 2,
-       "ht": [
-        0,
-        1
-       ],
-       "ref": "J. Brooks",
-       "sx": {
-        "h": {
-         "pos": 40.0,
-         "xg": 0.9,
-         "sh": 10.0,
-         "sot": 2.0,
-         "co": 3.0,
-         "fo": 7.0,
-         "of": 1.0,
-         "sv": 3.0,
-         "yc": 2.0,
-         "rc": 2.0
-        },
-        "a": {
-         "pos": 60.0,
-         "xg": 1.54,
-         "sh": 21.0,
-         "sot": 5.0,
-         "co": 9.0,
-         "fo": 13.0,
-         "of": 2.0,
-         "sv": 1.0,
-         "yc": 3.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Keane Lewis-Potter",
-         "t": "h",
-         "m": 44
-        },
-        {
-         "n": "Víctor Muñoz",
-         "t": "a",
-         "m": 62
-        },
-        {
-         "n": "Alexander Isak",
-         "t": "a",
-         "m": 70
-        }
-       ],
-       "cards": [
-        {
-         "n": "Bradley Barcola",
-         "t": "a",
-         "m": 31,
-         "r": false
-        },
-        {
-         "n": "Yehor Yarmoliuk",
-         "t": "h",
-         "m": 45,
-         "r": true
-        },
-        {
-         "n": "Igor Thiago",
-         "t": "h",
-         "m": 46,
-         "r": false
-        },
-        {
-         "n": "Jérémy Jacquet",
-         "t": "a",
-         "m": 49,
-         "r": false
-        },
-        {
-         "n": "Alexis Mac Allister",
-         "t": "a",
-         "m": 53,
-         "r": false
-        },
-        {
-         "n": "Kevin Schade",
-         "t": "h",
-         "m": 60,
-         "r": false
-        },
-        {
-         "n": "Vitaly Janelt",
-         "t": "h",
-         "m": 63,
-         "r": false
-        },
-        {
-         "n": "Vitaly Janelt",
-         "t": "h",
-         "m": 90,
-         "r": true
-        }
-       ]
-      },
-      {
-       "date": "31/10/2026",
-       "home": "Brentford",
-       "away": "Nottingham Forest",
-       "hg": 2,
-       "ag": 0,
-       "ht": [
-        1,
-        0
-       ],
-       "ref": "D. England",
-       "sx": {
-        "h": {
-         "pos": 42.0,
-         "xg": 0.51,
-         "sh": 7.0,
-         "sot": 1.0,
-         "co": 3.0,
-         "fo": 6.0,
-         "of": 1.0,
-         "sv": 1.0,
-         "yc": 1.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 58.0,
-         "xg": 0.88,
-         "sh": 15.0,
-         "sot": 1.0,
-         "co": 4.0,
-         "fo": 17.0,
-         "of": 1.0,
-         "sv": 0.0,
-         "yc": 3.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Igor Thiago",
-         "t": "h",
-         "m": 76
-        }
-       ],
-       "cards": [
-        {
-         "n": "Nikola Milenković",
-         "t": "a",
-         "m": 36,
-         "r": false
-        },
-        {
-         "n": "Daniel Muñoz",
-         "t": "a",
-         "m": 64,
-         "r": false
-        },
-        {
-         "n": "Michael Kayode",
-         "t": "h",
-         "m": 68,
-         "r": false
-        },
-        {
-         "n": "James Mcatee",
-         "t": "a",
-         "m": 83,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "23/11/2026",
-       "home": "Brentford",
-       "away": "Everton",
-       "hg": 4,
-       "ag": 0,
-       "ht": [
-        2,
-        0
-       ],
-       "ref": "C. Pawson",
-       "sx": {
-        "h": {
-         "pos": 72.0,
-         "xg": 2.61,
-         "sh": 21.0,
-         "sot": 7.0,
-         "co": 6.0,
-         "fo": 8.0,
-         "of": 2.0,
-         "sv": 2.0,
-         "yc": 0.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 28.0,
-         "xg": 0.25,
-         "sh": 4.0,
-         "sot": 2.0,
-         "co": 3.0,
-         "fo": 9.0,
-         "of": 0.0,
-         "sv": 3.0,
-         "yc": 1.0,
-         "rc": 1.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Keane Lewis-Potter",
-         "t": "h",
-         "m": 23
-        },
-        {
-         "n": "Keane Lewis-Potter",
-         "t": "h",
-         "m": 25
-        },
-        {
-         "n": "Vitaly Janelt",
-         "t": "h",
-         "m": 67
-        },
-        {
-         "n": "Fabio Carvalho",
-         "t": "h",
-         "m": 90
-        }
-       ],
-       "cards": [
-        {
-         "n": "Vitaliy Mykolenko",
-         "t": "a",
-         "m": 24,
-         "r": false
-        },
-        {
-         "n": "James Tarkowski",
-         "t": "a",
-         "m": 40,
-         "r": true
-        }
-       ]
-      },
-      {
-       "date": "02/12/2026",
-       "home": "Brentford",
-       "away": "Arsenal",
-       "hg": 1,
-       "ag": 1,
-       "ht": [
-        0,
-        1
-       ],
-       "ref": "S. Barrott",
-       "sx": {
-        "h": {
-         "pos": 43.0,
-         "xg": 1.08,
-         "sh": 13.0,
-         "sot": 4.0,
-         "co": 3.0,
-         "fo": 8.0,
-         "of": 2.0,
-         "sv": 4.0,
-         "yc": 1.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 57.0,
-         "xg": 3.24,
-         "sh": 17.0,
-         "sot": 6.0,
-         "co": 3.0,
-         "fo": 11.0,
-         "of": 1.0,
-         "sv": 2.0,
-         "yc": 2.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Eberechi Eze",
-         "t": "a",
-         "m": 29
-        },
-        {
-         "n": "Dango Ouattara",
-         "t": "h",
-         "m": 88
-        }
-       ],
-       "cards": [
-        {
-         "n": "Bruno Guimarães",
-         "t": "a",
-         "m": 13,
-         "r": false
-        },
-        {
-         "n": "William Saliba",
-         "t": "a",
-         "m": 45,
-         "r": false
-        },
-        {
-         "n": "Fabio Carvalho",
-         "t": "h",
-         "m": 90,
-         "r": false
-        }
-       ]
-      }
-     ],
-     "played": 7,
-     "w": 4,
-     "d": 2,
-     "l": 1,
-     "last5": "WLWWD",
-     "gf": 2.14,
-     "ga": 0.57,
-     "cs": 57,
-     "fts": 0,
-     "sh": 14.6,
-     "sot": 4.3,
-     "co": 4.3,
-     "yc": 1.4
-    },
-    "away": {
-     "games": [
-      {
-       "date": "13/09/2026",
-       "home": "Manchester United",
-       "away": "Manchester City",
-       "hg": 0,
-       "ag": 1,
-       "ht": [
-        0,
-        0
-       ],
-       "ref": "M. Oliver",
-       "sx": {
-        "h": {
-         "pos": 55.0,
-         "xg": 1.0,
-         "sh": 16.0,
-         "sot": 3.0,
-         "co": 6.0,
-         "fo": 17.0,
-         "of": 4.0,
-         "sv": 1.0,
-         "pp": 87.0,
-         "yc": 1.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 45.0,
-         "xg": 1.1,
-         "sh": 6.0,
-         "sot": 2.0,
-         "co": 7.0,
-         "fo": 10.0,
-         "of": 1.0,
-         "sv": 3.0,
-         "pp": 82.0,
-         "yc": 2.0,
-         "rc": 1.0
-        }
-       },
-       "goals": [
-        {
-         "n": "E. Haaland",
-         "t": "a",
-         "m": 60
-        }
-       ],
-       "cards": [
-        {
-         "n": "Phil Foden",
-         "t": "a",
-         "m": 23,
-         "r": true
-        },
-        {
-         "n": "Joško Gvardiol",
-         "t": "a",
-         "m": 79,
-         "r": false
-        },
-        {
-         "n": "Enzo Fernández",
-         "t": "a",
-         "m": 80,
-         "r": false
-        },
-        {
-         "n": "Harry Maguire",
-         "t": "h",
-         "m": 81,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "11/10/2026",
-       "home": "Liverpool",
-       "away": "Manchester City",
-       "hg": 0,
-       "ag": 3,
-       "ht": [
-        0,
-        0
-       ],
-       "ref": "C. Kavanagh",
-       "sx": {
-        "h": {
-         "pos": 35.0,
-         "xg": 0.94,
-         "sh": 13.0,
-         "sot": 6.0,
-         "co": 5.0,
-         "fo": 19.0,
-         "of": 2.0,
-         "sv": 1.0,
-         "pp": 80.0,
-         "yc": 4.0,
-         "rc": 1.0
-        },
-        "a": {
-         "pos": 65.0,
-         "xg": 1.28,
-         "sh": 15.0,
-         "sot": 4.0,
-         "co": 6.0,
-         "fo": 14.0,
-         "of": 2.0,
-         "sv": 6.0,
-         "pp": 88.0,
-         "yc": 2.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "E. Haaland",
-         "t": "a",
-         "m": 65
-        },
-        {
-         "n": "J. Doku",
-         "t": "a",
-         "m": 68
-        },
-        {
-         "n": "R. Cherki",
-         "t": "a",
-         "m": 78
-        }
-       ],
-       "cards": [
-        {
-         "n": "Ronald Araújo",
-         "t": "h",
-         "m": 8,
-         "r": false
-        },
-        {
-         "n": "Ryan Gravenberch",
-         "t": "h",
-         "m": 47,
-         "r": false
-        },
-        {
-         "n": "Nico O'Reilly",
-         "t": "a",
-         "m": 58,
-         "r": false
-        },
-        {
-         "n": "Ryan Gravenberch",
-         "t": "h",
-         "m": 62,
-         "r": false
-        },
-        {
-         "n": "Ryan Gravenberch",
-         "t": "h",
-         "m": 62,
-         "r": true
-        },
-        {
-         "n": "Ayyoub Bouaddi",
-         "t": "a",
-         "m": 86,
-         "r": false
-        },
-        {
-         "n": "Virgil van Dijk",
-         "t": "h",
-         "m": 90,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "24/10/2026",
-       "home": "Aston Villa",
-       "away": "Manchester City",
-       "hg": 2,
-       "ag": 1,
-       "ht": [
-        1,
-        0
-       ],
-       "ref": "P. Bankes",
-       "sx": {
-        "h": {
-         "pos": 37.0,
-         "xg": 0.64,
-         "sh": 8.0,
-         "sot": 2.0,
-         "co": 4.0,
-         "fo": 21.0,
-         "of": 1.0,
-         "sv": 6.0,
-         "yc": 4.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 63.0,
-         "xg": 1.81,
-         "sh": 15.0,
-         "sot": 7.0,
-         "co": 7.0,
-         "fo": 17.0,
-         "of": 2.0,
-         "sv": 0.0,
-         "yc": 4.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Nicolas Jackson",
-         "t": "h",
-         "m": 6
-        },
-        {
-         "n": "Erling Haaland",
-         "t": "a",
-         "m": 52
-        },
-        {
-         "n": "Nicolas Jackson",
-         "t": "h",
-         "m": 60
-        }
-       ],
-       "cards": [
-        {
-         "n": "Marc Guehi",
-         "t": "a",
-         "m": 32,
-         "r": false
-        },
-        {
-         "n": "Rayan Cherki",
-         "t": "a",
-         "m": 38,
-         "r": false
-        },
-        {
-         "n": "Johan Manzambi",
-         "t": "h",
-         "m": 54,
-         "r": false
-        },
-        {
-         "n": "Matty Cash",
-         "t": "h",
-         "m": 55,
-         "r": false
-        },
-        {
-         "n": "Elliot Anderson",
-         "t": "a",
-         "m": 74,
-         "r": false
-        },
-        {
-         "n": "Ryan McAidoo",
-         "t": "a",
-         "m": 76,
-         "r": false
-        },
-        {
-         "n": "Brian Madjo",
-         "t": "h",
-         "m": 83,
-         "r": false
-        },
-        {
-         "n": "Emiliano Buendía",
-         "t": "h",
-         "m": 90,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "07/11/2026",
-       "home": "Nottingham Forest",
-       "away": "Manchester City",
-       "hg": 3,
-       "ag": 1,
-       "ht": [
-        2,
-        0
-       ],
-       "ref": "S. Barrott",
-       "sx": {
-        "h": {
-         "pos": 22.0,
-         "xg": 1.1,
-         "sh": 11.0,
-         "sot": 5.0,
-         "co": 3.0,
-         "fo": 13.0,
-         "of": 2.0,
-         "sv": 2.0,
-         "yc": 4.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 78.0,
-         "xg": 1.78,
-         "sh": 12.0,
-         "sot": 4.0,
-         "co": 7.0,
-         "fo": 7.0,
-         "of": 0.0,
-         "sv": 2.0,
-         "yc": 0.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Jair Cunha",
-         "t": "h",
-         "m": 6
-        },
-        {
-         "n": "Liam Delap",
-         "t": "h",
-         "m": 18
-        },
-        {
-         "n": "Rayan Cherki",
-         "t": "a",
-         "m": 52
-        },
-        {
-         "n": "Liam Delap",
-         "t": "h",
-         "m": 73
-        }
-       ],
-       "cards": [
-        {
-         "n": "James Mcatee",
-         "t": "h",
-         "m": 64,
-         "r": false
-        },
-        {
-         "n": "Dan Ndoye",
-         "t": "h",
-         "m": 69,
-         "r": false
-        },
-        {
-         "n": "Luca Netz",
-         "t": "h",
-         "m": 90,
-         "r": false
-        },
-        {
-         "n": "Igor Jesus",
-         "t": "h",
-         "m": 90,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "29/11/2026",
-       "home": "Arsenal",
-       "away": "Manchester City",
-       "hg": 2,
-       "ag": 2,
-       "ht": [
-        1,
-        1
-       ],
-       "ref": "J. Brooks",
-       "sx": {
-        "h": {
-         "pos": 56.0,
-         "xg": 1.99,
-         "sh": 13.0,
-         "sot": 5.0,
-         "co": 6.0,
-         "fo": 18.0,
-         "of": 3.0,
-         "sv": 4.0,
-         "yc": 4.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 44.0,
-         "xg": 1.07,
-         "sh": 15.0,
-         "sot": 5.0,
-         "co": 3.0,
-         "fo": 14.0,
-         "of": 0.0,
-         "sv": 4.0,
-         "yc": 4.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Erling Haaland",
-         "t": "a",
-         "m": 34
-        },
-        {
-         "n": "Kai Havertz",
-         "t": "h",
-         "m": 40
-        },
-        {
-         "n": "Enzo Fernández",
-         "t": "a",
-         "m": 48
-        },
-        {
-         "n": "Jurriën Timber",
-         "t": "h",
-         "m": 83
-        }
-       ],
-       "cards": [
-        {
-         "n": "Riccardo Calafiori",
-         "t": "h",
-         "m": 12,
-         "r": false
-        },
-        {
-         "n": "Mikel Merino",
-         "t": "h",
-         "m": 13,
-         "r": false
-        },
-        {
-         "n": "Mikel Arteta",
-         "t": "h",
-         "m": 14,
-         "r": false
-        },
-        {
-         "n": "Enzo Fernández",
-         "t": "a",
-         "m": 23,
-         "r": false
-        },
-        {
-         "n": "Iliman Ndiaye",
-         "t": "a",
-         "m": 39,
-         "r": false
-        },
-        {
-         "n": "Bruno Guimarães",
-         "t": "h",
-         "m": 45,
-         "r": false
-        },
-        {
-         "n": "Gianluigi Donnarumma",
-         "t": "a",
-         "m": 89,
-         "r": false
-        },
-        {
-         "n": "Marc Guehi",
-         "t": "a",
-         "m": 90,
-         "r": false
-        },
-        {
-         "n": "Jurriën Timber",
-         "t": "h",
-         "m": 90,
-         "r": false
-        }
-       ]
-      }
-     ],
-     "played": 6,
-     "w": 3,
-     "d": 1,
-     "l": 2,
-     "last5": "WWLLD",
-     "gf": 2.0,
-     "ga": 1.33,
-     "cs": 33,
-     "fts": 0,
-     "sh": 13.5,
-     "sot": 5.2,
-     "co": 6.0,
-     "yc": 2.3
-    }
-   },
-   "goals": {
-    "home": {
-     "fh": 42.69353587965294,
-     "sh": 54.08500245442174,
-     "any": 73.68773840568497
-    },
-    "away": {
-     "fh": 54.33252205577115,
-     "sh": 56.02819802086682,
-     "any": 79.91918702949935
-    },
-    "match_fh": 73.82958313722308,
-    "match_sh": 79.81034820053446
-   },
-   "players": {
-    "home": {
-     "scorers": [
-      {
-       "id": 178077,
-       "name": "K. Schade",
-       "p": 19.2,
-       "gl": 4,
-       "as": 0,
-       "ap": 13,
-       "price": {
-        "odd": 3.5,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 3.5
-        }
-       }
-      },
-      {
-       "id": 196156,
-       "name": "Thiago",
-       "p": 18.4,
-       "gl": 2,
-       "as": 2,
-       "ap": 10,
-       "price": null
-      }
-     ],
-     "bookings": [
-      {
-       "id": 25073,
-       "name": "V. Janelt",
-       "p": 34.0,
-       "yc": 6,
-       "rc": 0,
-       "ap": 12,
-       "price": null
-      },
-      {
-       "id": 196156,
-       "name": "Thiago",
-       "p": 31.2,
-       "yc": 4,
-       "rc": 1,
-       "ap": 10,
-       "price": null
-      }
-     ],
-     "defender": {
-      "id": 106725,
-      "name": "K. Lewis-Potter",
-      "sot": 6
-     },
-     "cap": [
-      {
-       "id": 196156,
-       "name": "Thiago",
-       "pos": "Attacker",
-       "g": 18.4,
-       "a": 15.8,
-       "inv": 31.3
-      },
-      {
-       "id": 196855,
-       "name": "J. Anthony",
-       "pos": "Attacker",
-       "g": 12.0,
-       "a": 21.7,
-       "inv": 31.1
-      },
-      {
-       "id": 284797,
-       "name": "D. Ouattara",
-       "pos": "Midfielder",
-       "g": 9.0,
-       "a": 15.8,
-       "inv": 23.3
-      },
-      {
-       "id": 178077,
-       "name": "K. Schade",
-       "pos": "Midfielder",
-       "g": 19.2,
-       "a": 2.7,
-       "inv": 21.4
-      }
-     ]
-    },
-    "away": {
-     "scorers": [
-      {
-       "id": 1100,
-       "name": "E. Haaland",
-       "p": 32.0,
-       "gl": 11,
-       "as": 0,
-       "ap": 13,
-       "price": {
-        "odd": 1.8,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 1.8
-        }
-       }
-      },
-      {
-       "id": 156477,
-       "name": "R. Cherki",
-       "p": 15.0,
-       "gl": 5,
-       "as": 2,
-       "ap": 10,
-       "price": {
-        "odd": 3.5,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 3.5
-        }
-       }
-      }
-     ],
-     "bookings": [
-      {
-       "id": 156477,
-       "name": "R. Cherki",
-       "p": 15.2,
-       "yc": 2,
-       "rc": 0,
-       "ap": 10,
-       "price": null
-      },
-      {
-       "id": 5996,
-       "name": "E. Fernández",
-       "p": 15.1,
-       "yc": 2,
-       "rc": 0,
-       "ap": 11,
-       "price": null
-      }
-     ],
-     "defender": {
-      "id": 129033,
-      "name": "J. Gvardiol",
-      "sot": 3
-     },
-     "cap": [
-      {
-       "id": 1100,
-       "name": "E. Haaland",
-       "pos": "Attacker",
-       "g": 32.0,
-       "a": 2.1,
-       "inv": 33.4
-      },
-      {
-       "id": 19281,
-       "name": "A. Semenyo",
-       "pos": "Midfielder",
-       "g": 9.9,
-       "a": 16.2,
-       "inv": 24.5
-      },
-      {
-       "id": 156477,
-       "name": "R. Cherki",
-       "pos": "Midfielder",
-       "g": 15.0,
-       "a": 9.7,
-       "inv": 23.2
-      },
-      {
-       "id": 1422,
-       "name": "J. Doku",
-       "pos": "Attacker",
-       "g": 10.4,
-       "a": 11.1,
-       "inv": 20.4
-      }
-     ]
-    }
-   },
-   "injuries": {
-    "home": [
-     {
-      "id": 19495,
-      "name": "N. Collins",
-      "type": "Missing Fixture",
-      "reason": "Knee Injury"
-     },
-     {
-      "id": 393193,
-      "name": "K. Furo",
-      "type": "Missing Fixture",
-      "reason": "Surgery"
-     },
-     {
-      "id": 19346,
-      "name": "R. Henry",
-      "type": "Missing Fixture",
-      "reason": "Hip Injury"
-     },
-     {
-      "id": 44871,
-      "name": "A. Hickey",
-      "type": "Missing Fixture",
-      "reason": "Hamstring Injury"
-     },
-     {
-      "id": 319517,
-      "name": "A. Milambo",
-      "type": "Missing Fixture",
-      "reason": "Knee Injury"
-     },
-     {
-      "id": 2939,
-      "name": "C. Wilson",
-      "type": "Missing Fixture",
-      "reason": "Foot Injury"
-     }
-    ],
-    "away": []
-   },
-   "lineup_confirmed": true,
-   "previous": [
-    {
-     "date": "09/05/2026",
-     "home": "Manchester City",
-     "away": "Brentford",
-     "hg": 3,
-     "ag": 0,
-     "ht": [
-      0,
-      0
-     ],
-     "ref": "M. Salisbury",
-     "sx": {
-      "h": {
-       "pos": 59.0,
-       "xg": 2.98,
-       "sh": 25.0,
-       "sot": 10.0,
-       "co": 10.0,
-       "fo": 8.0,
-       "of": 0.0,
-       "sv": 2.0,
-       "pp": 86.0,
-       "yc": 4.0,
-       "rc": 0.0
-      },
-      "a": {
-       "pos": 41.0,
-       "xg": 0.24,
-       "sh": 4.0,
-       "sot": 2.0,
-       "co": 2.0,
-       "fo": 14.0,
-       "of": 2.0,
-       "sv": 7.0,
-       "pp": 76.0,
-       "yc": 2.0,
-       "rc": 0.0
-      }
-     },
-     "goals": [
-      {
-       "n": "J. Doku",
-       "t": "h",
-       "m": 60
-      },
-      {
-       "n": "E. Haaland",
-       "t": "h",
-       "m": 75
-      },
-      {
-       "n": "O. Marmoush",
-       "t": "h",
-       "m": 90
-      }
-     ],
-     "cards": [
-      {
-       "n": "Bernardo Silva",
-       "t": "h",
-       "m": 36,
-       "r": false
-      },
-      {
-       "n": "Nico O'Reilly",
-       "t": "h",
-       "m": 74,
-       "r": false
-      },
-      {
-       "n": "Kristoffer Ajer",
-       "t": "a",
-       "m": 80,
-       "r": false
-      },
-      {
-       "n": "Matheus Nunes",
-       "t": "h",
-       "m": 88,
-       "r": false
-      },
-      {
-       "n": "Jordan Henderson",
-       "t": "a",
-       "m": 88,
-       "r": false
-      },
-      {
-       "n": "Omar Marmoush",
-       "t": "h",
-       "m": 90,
-       "r": false
-      }
-     ]
-    },
-    {
-     "date": "05/10/2025",
-     "home": "Brentford",
-     "away": "Manchester City",
-     "hg": 0,
-     "ag": 1,
-     "ht": [
-      0,
-      1
-     ],
-     "ref": "D. England",
-     "sx": {
-      "h": {
-       "pos": 30.0,
-       "xg": 0.7,
-       "sh": 6.0,
-       "sot": 1.0,
-       "co": 3.0,
-       "fo": 10.0,
-       "of": 1.0,
-       "sv": 3.0,
-       "pp": 80.0,
-       "yc": 3.0,
-       "rc": 0.0
-      },
-      "a": {
-       "pos": 70.0,
-       "xg": 0.85,
-       "sh": 10.0,
-       "sot": 4.0,
-       "co": 2.0,
-       "fo": 6.0,
-       "of": 1.0,
-       "sv": 1.0,
-       "pp": 91.0,
-       "yc": 2.0,
-       "rc": 0.0
-      }
-     },
-     "goals": [
-      {
-       "n": "E. Haaland",
-       "t": "a",
-       "m": 9
-      }
-     ],
-     "cards": [
-      {
-       "n": "Kevin Schade",
-       "t": "h",
-       "m": 45,
-       "r": false
-      },
-      {
-       "n": "Jordan Henderson",
-       "t": "h",
-       "m": 70,
-       "r": false
-      },
-      {
-       "n": "Matheus Nunes",
-       "t": "a",
-       "m": 77,
-       "r": false
-      },
-      {
-       "n": "Nico O'Reilly",
-       "t": "a",
-       "m": 83,
-       "r": false
-      },
-      {
-       "n": "Dango Ouattara",
-       "t": "h",
-       "m": 84,
-       "r": false
-      }
-     ]
-    },
-    {
-     "date": "14/01/2025",
-     "home": "Brentford",
-     "away": "Manchester City",
-     "hg": 2,
-     "ag": 2,
-     "ht": [
-      0,
-      0
-     ],
-     "ref": "A. Taylor",
-     "sx": {
-      "h": {
-       "pos": 45.0,
-       "xg": 2.47,
-       "sh": 18.0,
-       "sot": 6.0,
-       "co": 4.0,
-       "fo": 4.0,
-       "of": 4.0,
-       "sv": 6.0,
-       "pp": 81.0,
-       "yc": 0.0,
-       "rc": 0.0
-      },
-      "a": {
-       "pos": 55.0,
-       "xg": 2.1,
-       "sh": 21.0,
-       "sot": 8.0,
-       "co": 5.0,
-       "fo": 4.0,
-       "of": 0.0,
-       "sv": 3.0,
-       "pp": 87.0,
-       "yc": 0.0,
-       "rc": 0.0
-      }
-     },
-     "goals": [
-      {
-       "n": "P. Foden",
-       "t": "a",
-       "m": 66
-      },
-      {
-       "n": "P. Foden",
-       "t": "a",
-       "m": 78
-      },
-      {
-       "n": "Y. Wissa",
-       "t": "h",
-       "m": 82
-      },
-      {
-       "n": "C. Nørgaard",
-       "t": "h",
-       "m": 90
-      }
-     ],
-     "cards": []
-    },
-    {
-     "date": "14/09/2024",
-     "home": "Manchester City",
-     "away": "Brentford",
-     "hg": 2,
-     "ag": 1,
-     "ht": [
-      2,
-      1
-     ],
-     "ref": "D. Bond",
-     "sx": {
-      "h": {
-       "pos": 54.0,
-       "xg": 2.17,
-       "sh": 18.0,
-       "sot": 7.0,
-       "co": 12.0,
-       "fo": 9.0,
-       "of": 1.0,
-       "sv": 5.0,
-       "pp": 89.0,
-       "yc": 3.0,
-       "rc": 0.0
-      },
-      "a": {
-       "pos": 46.0,
-       "xg": 0.96,
-       "sh": 8.0,
-       "sot": 5.0,
-       "co": 3.0,
-       "fo": 3.0,
-       "of": 1.0,
-       "sv": 5.0,
-       "pp": 85.0,
-       "yc": 1.0,
-       "rc": 0.0
-      }
-     },
-     "goals": [
-      {
-       "n": "Y. Wissa",
-       "t": "a",
-       "m": 1
-      },
-      {
-       "n": "E. Haaland",
-       "t": "h",
-       "m": 19
-      },
-      {
-       "n": "E. Haaland",
-       "t": "h",
-       "m": 32
-      }
-     ],
-     "cards": [
-      {
-       "n": "Mateo Kovačić",
-       "t": "h",
-       "m": 42,
-       "r": false
-      },
-      {
-       "n": "Savinho",
-       "t": "h",
-       "m": 47,
-       "r": false
-      },
-      {
-       "n": "John Stones",
-       "t": "h",
-       "m": 79,
-       "r": false
-      },
-      {
-       "n": "Nathan Collins",
-       "t": "a",
-       "m": 82,
-       "r": false
-      }
-     ]
-    }
-   ],
-   "odds": {
-    "home": {
-     "odd": 3.54,
-     "bookie": "1xBet",
-     "books": {
-      "William Hill": 3.3,
-      "Bet365": 3.3,
-      "Betfair": 3.4,
-      "BetVictor": 3.2
-     }
-    },
-    "draw": {
-     "odd": 4.03,
-     "bookie": "1xBet",
-     "books": {
-      "William Hill": 3.7,
-      "Bet365": 3.9,
-      "Betfair": 3.9,
-      "BetVictor": 3.8
-     }
-    },
-    "away": {
-     "odd": 2.07,
-     "bookie": "Betano",
-     "books": {
-      "William Hill": 2.0,
-      "Bet365": 2.0,
-      "Betfair": 2.0,
-      "BetVictor": 2.0
-     }
-    },
-    "over25": {
-     "odd": 1.52,
-     "bookie": "Pinnacle",
-     "books": {
-      "Bet365": 1.5,
-      "Betfair": 1.44,
-      "BetVictor": 1.47
-     }
-    },
-    "under25": {
-     "odd": 2.63,
-     "bookie": "Betfair",
-     "books": {
-      "Bet365": 2.62,
-      "Betfair": 2.63,
-      "BetVictor": 2.44
-     }
-    },
-    "btts_yes": {
-     "odd": 1.45,
-     "bookie": "Betfair",
-     "books": {
-      "William Hill": 1.4,
-      "Bet365": 1.44,
-      "Betfair": 1.45,
-      "BetVictor": 1.4
-     }
-    },
-    "btts_no": {
-     "odd": 2.75,
-     "bookie": "William Hill",
-     "books": {
-      "William Hill": 2.75,
-      "Bet365": 2.62,
-      "Betfair": 2.75,
-      "BetVictor": 2.7
-     }
-    },
-    "cards_over45": {
-     "odd": 2.32,
-     "bookie": "Pinnacle",
-     "books": {
-      "Bet365": 2.1
-     }
-    },
-    "cards": {
-     "2.5": {
-      "over": {
-       "odd": 1.28,
-       "bookie": "Betano",
-       "books": {}
-      },
-      "under": {
-       "odd": 3.45,
-       "bookie": "Betano",
-       "books": {}
-      }
-     },
-     "3.5": {
-      "over": {
-       "odd": 1.62,
-       "bookie": "Betano",
-       "books": {}
-      },
-      "under": {
-       "odd": 2.37,
-       "bookie": "Pinnacle",
-       "books": {}
-      }
-     },
-     "4.5": {
-      "over": {
-       "odd": 2.32,
-       "bookie": "Pinnacle",
-       "books": {
-        "Bet365": 2.1
-       }
-      },
-      "under": {
-       "odd": 1.67,
-       "bookie": "Bet365",
-       "books": {
-        "Bet365": 1.67
-       }
-      }
-     },
-     "5.5": {
-      "over": {
-       "odd": 3.25,
-       "bookie": "Betano",
-       "books": {}
-      },
-      "under": {
-       "odd": 1.31,
-       "bookie": "Betano",
-       "books": {}
-      }
-     },
-     "6.5": {
-      "over": {
-       "odd": 4.8,
-       "bookie": "Betano",
-       "books": {}
-      },
-      "under": {
-       "odd": 1.16,
-       "bookie": "Betano",
-       "books": {}
-      }
-     }
-    }
-   }
-  },
   {
    "id": 1557504,
    "kickoff": "2026-12-06T14:00:00",
@@ -7423,11 +5749,11 @@
     },
     "away": {
      "fh": 45.708950712919005,
-     "sh": 56.50100851575458,
-     "any": 76.38394109390516
+     "sh": 56.50100851575457,
+     "any": 76.38394109390515
     },
     "match_fh": 67.33672797276064,
-    "match_sh": 76.38394109390516
+    "match_sh": 76.38394109390515
    },
    "players": {
     "home": {
@@ -11726,11 +10052,11 @@
      "any": 83.8788088970421
     },
     "away": {
-     "fh": 43.87939446592917,
+     "fh": 43.87939446592915,
      "sh": 51.15414737154753,
-     "any": 72.58741172663262
+     "any": 72.58741172663261
     },
-    "match_fh": 76.05582806400031,
+    "match_fh": 76.0558280640003,
     "match_sh": 81.54358499584474
    },
    "players": {
@@ -15183,6 +13509,1261 @@
        "rc": 0.0
       }
      }
+    }
+   ],
+   "odds": null
+  },
+  {
+   "id": 1557516,
+   "kickoff": "2026-12-13T14:00:00",
+   "round": "Regular Season - 15",
+   "home": "Sunderland",
+   "away": "Nottingham Forest",
+   "referee": "",
+   "ref_cards": null,
+   "ref_games": null,
+   "pick": "Away",
+   "model_pick": "Away",
+   "call_reason": "",
+   "low_data": false,
+   "market": null,
+   "injury_effect": {
+    "home": {
+     "goals_lost_pct": 0.0,
+     "defence_hit_pct": 0.0,
+     "key_out": []
+    },
+    "away": {
+     "goals_lost_pct": 0.0,
+     "defence_hit_pct": 0.0,
+     "key_out": []
+    }
+   },
+   "home_pct": 30.6,
+   "draw_pct": 31.8,
+   "away_pct": 37.6,
+   "xg_home": 0.99,
+   "xg_away": 1.13,
+   "over25": 35.7,
+   "btts": 43.7,
+   "cards5": 38.0,
+   "cards": {
+    "exp": 4.05,
+    "home": 2.19,
+    "away": 1.86,
+    "over": {
+     "2.5": 74.4,
+     "3.5": 55.9,
+     "4.5": 38.0,
+     "5.5": 23.4,
+     "6.5": 13.3
+    }
+   },
+   "form": {
+    "home": {
+     "played": 6,
+     "win": 33.33333333333333,
+     "over25": 0.0,
+     "btts": 0.0
+    },
+    "away": {
+     "played": 7,
+     "win": 14.285714285714285,
+     "over25": 42.857142857142854,
+     "btts": 71.42857142857143
+    }
+   },
+   "venue": {
+    "home": {
+     "games": [
+      {
+       "date": "12/09/2026",
+       "home": "Sunderland",
+       "away": "Arsenal",
+       "hg": 0,
+       "ag": 2,
+       "ht": [
+        0,
+        0
+       ],
+       "ref": "J. Brooks",
+       "sx": {
+        "h": {
+         "pos": 43.0,
+         "xg": 1.8,
+         "sh": 12.0,
+         "sot": 3.0,
+         "co": 4.0,
+         "fo": 18.0,
+         "of": 2.0,
+         "sv": 3.0,
+         "pp": 76.0,
+         "yc": 6.0,
+         "rc": 1.0
+        },
+        "a": {
+         "pos": 57.0,
+         "xg": 1.88,
+         "sh": 11.0,
+         "sot": 5.0,
+         "co": 2.0,
+         "fo": 11.0,
+         "of": 2.0,
+         "sv": 2.0,
+         "pp": 83.0,
+         "yc": 2.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Bruno Guimaraes",
+         "t": "a",
+         "m": 58
+        },
+        {
+         "n": "B. Saka",
+         "t": "a",
+         "m": 90
+        }
+       ],
+       "cards": [
+        {
+         "n": "Reinildo Mandava",
+         "t": "h",
+         "m": 28,
+         "r": false
+        },
+        {
+         "n": "Daniel Ballard",
+         "t": "h",
+         "m": 66,
+         "r": false
+        },
+        {
+         "n": "Granit Xhaka",
+         "t": "h",
+         "m": 69,
+         "r": false
+        },
+        {
+         "n": "Brian Brobbey",
+         "t": "h",
+         "m": 81,
+         "r": false
+        },
+        {
+         "n": "Reinildo Mandava",
+         "t": "h",
+         "m": 90,
+         "r": false
+        },
+        {
+         "n": "Nordi Mukiele",
+         "t": "h",
+         "m": 90,
+         "r": false
+        },
+        {
+         "n": "Reinildo Mandava",
+         "t": "h",
+         "m": 90,
+         "r": true
+        },
+        {
+         "n": "Kai Havertz",
+         "t": "a",
+         "m": 90,
+         "r": false
+        },
+        {
+         "n": "Gabriel Magalhães",
+         "t": "a",
+         "m": 90,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "10/10/2026",
+       "home": "Sunderland",
+       "away": "Brighton",
+       "hg": 0,
+       "ag": 2,
+       "ht": [
+        0,
+        0
+       ],
+       "ref": "T. Bramall",
+       "sx": {
+        "h": {
+         "pos": 62.0,
+         "xg": 0.72,
+         "sh": 12.0,
+         "sot": 3.0,
+         "co": 7.0,
+         "fo": 8.0,
+         "of": 5.0,
+         "sv": 2.0,
+         "pp": 77.0,
+         "yc": 0.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 38.0,
+         "xg": 1.41,
+         "sh": 13.0,
+         "sot": 4.0,
+         "co": 5.0,
+         "fo": 12.0,
+         "of": 0.0,
+         "sv": 3.0,
+         "pp": 67.0,
+         "yc": 1.0,
+         "rc": 1.0
+        }
+       },
+       "goals": [
+        {
+         "n": "M. De Cuyper",
+         "t": "a",
+         "m": 53
+        },
+        {
+         "n": "J. Hadjam",
+         "t": "a",
+         "m": 90
+        }
+       ],
+       "cards": [
+        {
+         "n": "Olivier Boscagli",
+         "t": "a",
+         "m": 36,
+         "r": false
+        },
+        {
+         "n": "Pascal Struijk",
+         "t": "a",
+         "m": 57,
+         "r": true
+        }
+       ]
+      },
+      {
+       "date": "25/10/2026",
+       "home": "Sunderland",
+       "away": "Leeds",
+       "hg": 0,
+       "ag": 0,
+       "ht": [
+        0,
+        0
+       ],
+       "ref": "S. Attwell",
+       "sx": {
+        "h": {
+         "pos": 45.0,
+         "xg": 0.91,
+         "sh": 15.0,
+         "sot": 4.0,
+         "co": 4.0,
+         "fo": 10.0,
+         "of": 3.0,
+         "sv": 3.0,
+         "yc": 1.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 55.0,
+         "xg": 0.81,
+         "sh": 11.0,
+         "sot": 4.0,
+         "co": 5.0,
+         "fo": 14.0,
+         "of": 0.0,
+         "sv": 4.0,
+         "yc": 2.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [],
+       "cards": [
+        {
+         "n": "Ethan Ampadu",
+         "t": "a",
+         "m": 29,
+         "r": false
+        },
+        {
+         "n": "Reinildo Isnard Mandava",
+         "t": "h",
+         "m": 39,
+         "r": false
+        },
+        {
+         "n": "Jayden Bogle",
+         "t": "a",
+         "m": 67,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "08/11/2026",
+       "home": "Sunderland",
+       "away": "Chelsea",
+       "hg": 1,
+       "ag": 0,
+       "ht": [
+        1,
+        0
+       ],
+       "ref": "J. Gillett",
+       "sx": {
+        "h": {
+         "pos": 31.0,
+         "xg": 2.58,
+         "sh": 9.0,
+         "sot": 2.0,
+         "co": 2.0,
+         "fo": 17.0,
+         "of": 2.0,
+         "sv": 4.0,
+         "yc": 5.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 69.0,
+         "xg": 0.55,
+         "sh": 10.0,
+         "sot": 4.0,
+         "co": 2.0,
+         "fo": 8.0,
+         "of": 0.0,
+         "sv": 1.0,
+         "yc": 4.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Enzo Le Fée",
+         "t": "h",
+         "m": 36
+        }
+       ],
+       "cards": [
+        {
+         "n": "Jules Ahoka",
+         "t": "h",
+         "m": 21,
+         "r": false
+        },
+        {
+         "n": "Levi Colwill",
+         "t": "a",
+         "m": 35,
+         "r": false
+        },
+        {
+         "n": "Thomas Meunier",
+         "t": "h",
+         "m": 50,
+         "r": false
+        },
+        {
+         "n": "Brian Brobbey",
+         "t": "h",
+         "m": 53,
+         "r": false
+        },
+        {
+         "n": "Pedro Neto",
+         "t": "a",
+         "m": 55,
+         "r": false
+        },
+        {
+         "n": "Moises Caicedo",
+         "t": "a",
+         "m": 76,
+         "r": false
+        },
+        {
+         "n": "Luke O'Nien",
+         "t": "h",
+         "m": 90,
+         "r": false
+        },
+        {
+         "n": "Régis Le Bris",
+         "t": "h",
+         "m": 90,
+         "r": false
+        },
+        {
+         "n": "Nilson Angulo",
+         "t": "h",
+         "m": 90,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "29/11/2026",
+       "home": "Sunderland",
+       "away": "Tottenham",
+       "hg": 0,
+       "ag": 2,
+       "ht": [
+        0,
+        1
+       ],
+       "ref": "P. Bankes",
+       "sx": {
+        "h": {
+         "pos": 24.0,
+         "xg": 0.71,
+         "sh": 7.0,
+         "sot": 1.0,
+         "co": 1.0,
+         "fo": 10.0,
+         "of": 0.0,
+         "sv": 2.0,
+         "yc": 2.0,
+         "rc": 1.0
+        },
+        "a": {
+         "pos": 76.0,
+         "xg": 1.57,
+         "sh": 10.0,
+         "sot": 4.0,
+         "co": 6.0,
+         "fo": 13.0,
+         "of": 3.0,
+         "sv": 1.0,
+         "yc": 2.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "James Maddison",
+         "t": "a",
+         "m": 35
+        },
+        {
+         "n": "James Maddison",
+         "t": "a",
+         "m": 70
+        }
+       ],
+       "cards": [
+        {
+         "n": "Thomas Meunier",
+         "t": "h",
+         "m": 12,
+         "r": true
+        },
+        {
+         "n": "Micky van de Ven",
+         "t": "a",
+         "m": 23,
+         "r": false
+        },
+        {
+         "n": "Rodrigo Bentancur",
+         "t": "a",
+         "m": 61,
+         "r": false
+        },
+        {
+         "n": "Enzo Le Fée",
+         "t": "h",
+         "m": 64,
+         "r": false
+        },
+        {
+         "n": "Trai Hume",
+         "t": "h",
+         "m": 66,
+         "r": false
+        }
+       ]
+      }
+     ],
+     "played": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "last5": "LLDWL",
+     "gf": 0.33,
+     "ga": 1.0,
+     "cs": 50,
+     "fts": 67,
+     "sh": 11.2,
+     "sot": 2.8,
+     "co": 3.5,
+     "yc": 2.3
+    },
+    "away": {
+     "games": [
+      {
+       "date": "11/10/2026",
+       "home": "Crystal Palace",
+       "away": "Nottingham Forest",
+       "hg": 3,
+       "ag": 1,
+       "ht": [
+        2,
+        1
+       ],
+       "ref": "P. Bankes",
+       "sx": {
+        "h": {
+         "pos": 43.0,
+         "xg": 2.41,
+         "sh": 13.0,
+         "sot": 7.0,
+         "co": 5.0,
+         "fo": 11.0,
+         "of": 2.0,
+         "sv": 4.0,
+         "pp": 75.0,
+         "yc": 2.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 57.0,
+         "xg": 3.34,
+         "sh": 24.0,
+         "sot": 6.0,
+         "co": 8.0,
+         "fo": 10.0,
+         "of": 1.0,
+         "sv": 4.0,
+         "pp": 82.0,
+         "yc": 2.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "D. Ndoye",
+         "t": "a",
+         "m": 3
+        },
+        {
+         "n": "D. Kamada",
+         "t": "h",
+         "m": 41
+        },
+        {
+         "n": "J. Lerma",
+         "t": "h",
+         "m": 45
+        },
+        {
+         "n": "Y. Pino",
+         "t": "h",
+         "m": 59
+        }
+       ],
+       "cards": [
+        {
+         "n": "Jefferson Lerma",
+         "t": "h",
+         "m": 16,
+         "r": false
+        },
+        {
+         "n": "Yéremy Pino",
+         "t": "h",
+         "m": 59,
+         "r": false
+        },
+        {
+         "n": "Ola Aina",
+         "t": "a",
+         "m": 73,
+         "r": false
+        },
+        {
+         "n": "Murillo",
+         "t": "a",
+         "m": 90,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "23/10/2026",
+       "home": "Ipswich",
+       "away": "Nottingham Forest",
+       "hg": 1,
+       "ag": 1,
+       "ht": [
+        1,
+        1
+       ],
+       "ref": "T. Bramall",
+       "sx": {
+        "h": {
+         "pos": 49.0,
+         "xg": 0.49,
+         "sh": 7.0,
+         "sot": 3.0,
+         "co": 0.0,
+         "fo": 9.0,
+         "of": 2.0,
+         "sv": 3.0,
+         "yc": 1.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 51.0,
+         "xg": 2.31,
+         "sh": 17.0,
+         "sot": 5.0,
+         "co": 5.0,
+         "fo": 11.0,
+         "of": 1.0,
+         "sv": 2.0,
+         "yc": 1.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Neco Williams",
+         "t": "a",
+         "m": 13
+        },
+        {
+         "n": "Julio Enciso",
+         "t": "h",
+         "m": 41
+        }
+       ],
+       "cards": [
+        {
+         "n": "Issa Diop",
+         "t": "h",
+         "m": 51,
+         "r": false
+        },
+        {
+         "n": "Murillo Santiago",
+         "t": "a",
+         "m": 54,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "31/10/2026",
+       "home": "Brentford",
+       "away": "Nottingham Forest",
+       "hg": 2,
+       "ag": 0,
+       "ht": [
+        1,
+        0
+       ],
+       "ref": "D. England",
+       "sx": {
+        "h": {
+         "pos": 42.0,
+         "xg": 0.51,
+         "sh": 7.0,
+         "sot": 1.0,
+         "co": 3.0,
+         "fo": 6.0,
+         "of": 1.0,
+         "sv": 1.0,
+         "yc": 1.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 58.0,
+         "xg": 0.88,
+         "sh": 15.0,
+         "sot": 1.0,
+         "co": 4.0,
+         "fo": 17.0,
+         "of": 1.0,
+         "sv": 0.0,
+         "yc": 3.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Igor Thiago",
+         "t": "h",
+         "m": 76
+        }
+       ],
+       "cards": [
+        {
+         "n": "Nikola Milenković",
+         "t": "a",
+         "m": 36,
+         "r": false
+        },
+        {
+         "n": "Daniel Muñoz",
+         "t": "a",
+         "m": 64,
+         "r": false
+        },
+        {
+         "n": "Michael Kayode",
+         "t": "h",
+         "m": 68,
+         "r": false
+        },
+        {
+         "n": "James Mcatee",
+         "t": "a",
+         "m": 83,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "21/11/2026",
+       "home": "Bournemouth",
+       "away": "Nottingham Forest",
+       "hg": 2,
+       "ag": 0,
+       "ht": [
+        2,
+        0
+       ],
+       "ref": "A. Herczeg",
+       "sx": {
+        "h": {
+         "pos": 51.0,
+         "xg": 2.93,
+         "sh": 19.0,
+         "sot": 7.0,
+         "co": 6.0,
+         "fo": 13.0,
+         "of": 2.0,
+         "sv": 1.0,
+         "yc": 1.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 49.0,
+         "xg": 2.01,
+         "sh": 18.0,
+         "sot": 1.0,
+         "co": 4.0,
+         "fo": 15.0,
+         "of": 0.0,
+         "sv": 5.0,
+         "yc": 3.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Francisco Evanilson",
+         "t": "h",
+         "m": 19
+        },
+        {
+         "n": "Justin Kluivert",
+         "t": "h",
+         "m": 45
+        }
+       ],
+       "cards": [
+        {
+         "n": "Liam Delap",
+         "t": "a",
+         "m": 45,
+         "r": false
+        },
+        {
+         "n": "Daniel Muñoz",
+         "t": "a",
+         "m": 57,
+         "r": false
+        },
+        {
+         "n": "Alex Scott",
+         "t": "h",
+         "m": 87,
+         "r": false
+        },
+        {
+         "n": "Murillo Santiago",
+         "t": "a",
+         "m": 90,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "02/12/2026",
+       "home": "Hull City",
+       "away": "Nottingham Forest",
+       "hg": 1,
+       "ag": 1,
+       "ht": [
+        1,
+        1
+       ],
+       "ref": "C. Pawson",
+       "sx": {
+        "h": {
+         "pos": 37.0,
+         "xg": 2.07,
+         "sh": 17.0,
+         "sot": 6.0,
+         "co": 8.0,
+         "fo": 11.0,
+         "sv": 3.0,
+         "yc": 3.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 63.0,
+         "xg": 0.87,
+         "sh": 12.0,
+         "sot": 4.0,
+         "co": 2.0,
+         "fo": 13.0,
+         "sv": 5.0,
+         "yc": 1.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Ryan Yates",
+         "t": "a",
+         "m": 43
+        },
+        {
+         "n": "Oliver McBurnie",
+         "t": "h",
+         "m": 45
+        }
+       ],
+       "cards": [
+        {
+         "n": "Nobel Mendy",
+         "t": "h",
+         "m": 45,
+         "r": false
+        },
+        {
+         "n": "Liam Delap",
+         "t": "a",
+         "m": 45,
+         "r": false
+        },
+        {
+         "n": "Matt Crooks",
+         "t": "h",
+         "m": 48,
+         "r": false
+        },
+        {
+         "n": "Oliver McBurnie",
+         "t": "h",
+         "m": 62,
+         "r": false
+        }
+       ]
+      }
+     ],
+     "played": 7,
+     "w": 1,
+     "d": 3,
+     "l": 3,
+     "last5": "LDLLD",
+     "gf": 1.0,
+     "ga": 1.71,
+     "cs": 0,
+     "fts": 29,
+     "sh": 17.1,
+     "sot": 3.9,
+     "co": 4.1,
+     "yc": 2.4
+    }
+   },
+   "goals": {
+    "home": {
+     "fh": 35.79576397252953,
+     "sh": 45.22022982821533,
+     "any": 64.8290670636015
+    },
+    "away": {
+     "fh": 45.009433566113835,
+     "sh": 52.93437640971115,
+     "any": 74.11834699205941
+    },
+    "match_fh": 64.69372693394477,
+    "match_sh": 74.2175595673225
+   },
+   "players": {
+    "home": {
+     "scorers": [
+      {
+       "id": 38750,
+       "name": "B. Brobbey",
+       "p": 28.1,
+       "gl": 3,
+       "as": 0,
+       "ap": 8
+      },
+      {
+       "id": 20638,
+       "name": "E. Le Fée",
+       "p": 17.5,
+       "gl": 3,
+       "as": 1,
+       "ap": 12
+      }
+     ],
+     "bookings": [
+      {
+       "id": 22225,
+       "name": "Reinildo",
+       "p": 20.5,
+       "yc": 3,
+       "rc": 0,
+       "ap": 12
+      },
+      {
+       "id": 19911,
+       "name": "L. O&apos;Nien",
+       "p": 19.3,
+       "yc": 2,
+       "rc": 0,
+       "ap": 8
+      }
+     ],
+     "defender": {
+      "id": 264,
+      "name": "T. Meunier",
+      "sot": 4
+     },
+     "cap": [
+      {
+       "id": 38750,
+       "name": "B. Brobbey",
+       "pos": "Attacker",
+       "g": 28.1,
+       "a": 4.7,
+       "inv": 31.5
+      },
+      {
+       "id": 20638,
+       "name": "E. Le Fée",
+       "pos": "Midfielder",
+       "g": 17.5,
+       "a": 9.7,
+       "inv": 25.5
+      },
+      {
+       "id": 84087,
+       "name": "W. Isidor",
+       "pos": "Attacker",
+       "g": 15.3,
+       "a": 3.2,
+       "inv": 18.0
+      },
+      {
+       "id": 311543,
+       "name": "N. Angulo",
+       "pos": "Midfielder",
+       "g": 8.4,
+       "a": 8.1,
+       "inv": 15.8
+      }
+     ]
+    },
+    "away": {
+     "scorers": [
+      {
+       "id": 18746,
+       "name": "M. Gibbs-White",
+       "p": 23.8,
+       "gl": 3,
+       "as": 4,
+       "ap": 12
+      },
+      {
+       "id": 161948,
+       "name": "L. Delap",
+       "p": 21.3,
+       "gl": 3,
+       "as": 0,
+       "ap": 12
+      }
+     ],
+     "bookings": [
+      {
+       "id": 161948,
+       "name": "L. Delap",
+       "p": 27.6,
+       "yc": 5,
+       "rc": 0,
+       "ap": 12
+      },
+      {
+       "id": 2771,
+       "name": "O. Aina",
+       "p": 25.2,
+       "yc": 3,
+       "rc": 0,
+       "ap": 7
+      }
+     ],
+     "defender": {
+      "id": 363695,
+      "name": "Murillo",
+      "sot": 6
+     },
+     "cap": [
+      {
+       "id": 18746,
+       "name": "M. Gibbs-White",
+       "pos": "Attacker",
+       "g": 23.8,
+       "a": 26.7,
+       "inv": 44.1
+      },
+      {
+       "id": 161948,
+       "name": "L. Delap",
+       "pos": "Attacker",
+       "g": 21.3,
+       "a": 3.6,
+       "inv": 24.2
+      },
+      {
+       "id": 9366,
+       "name": "Igor Jesus",
+       "pos": "Attacker",
+       "g": 19.3,
+       "a": 3.7,
+       "inv": 22.2
+      },
+      {
+       "id": 48648,
+       "name": "D. Ndoye",
+       "pos": "Attacker",
+       "g": 15.8,
+       "a": 3.3,
+       "inv": 18.6
+      }
+     ]
+    }
+   },
+   "injuries": {
+    "home": [],
+    "away": []
+   },
+   "lineup_confirmed": false,
+   "previous": [
+    {
+     "date": "24/04/2026",
+     "home": "Sunderland",
+     "away": "Nottingham Forest",
+     "hg": 0,
+     "ag": 5,
+     "ht": [
+      0,
+      4
+     ],
+     "ref": "D. England",
+     "sx": {
+      "h": {
+       "pos": 61.0,
+       "xg": 0.7,
+       "sh": 14.0,
+       "sot": 4.0,
+       "co": 3.0,
+       "fo": 13.0,
+       "of": 1.0,
+       "sv": 2.0,
+       "pp": 82.0,
+       "yc": 2.0,
+       "rc": 0.0
+      },
+      "a": {
+       "pos": 39.0,
+       "xg": 1.1,
+       "sh": 10.0,
+       "sot": 6.0,
+       "co": 6.0,
+       "fo": 15.0,
+       "of": 1.0,
+       "sv": 4.0,
+       "pp": 73.0,
+       "yc": 5.0,
+       "rc": 0.0
+      }
+     },
+     "goals": [
+      {
+       "n": "C. Wood",
+       "t": "a",
+       "m": 31
+      },
+      {
+       "n": "M. Gibbs-White",
+       "t": "a",
+       "m": 34
+      },
+      {
+       "n": "Igor Jesus",
+       "t": "a",
+       "m": 37
+      },
+      {
+       "n": "E. Anderson",
+       "t": "a",
+       "m": 90
+      }
+     ],
+     "cards": [
+      {
+       "n": "Habib Diarra",
+       "t": "h",
+       "m": 51,
+       "r": false
+      },
+      {
+       "n": "Nicolás Domínguez",
+       "t": "a",
+       "m": 51,
+       "r": false
+      },
+      {
+       "n": "Elliot Anderson",
+       "t": "a",
+       "m": 58,
+       "r": false
+      },
+      {
+       "n": "Igor Jesus",
+       "t": "a",
+       "m": 60,
+       "r": false
+      },
+      {
+       "n": "Neco Williams",
+       "t": "a",
+       "m": 69,
+       "r": false
+      },
+      {
+       "n": "Granit Xhaka",
+       "t": "h",
+       "m": 75,
+       "r": false
+      },
+      {
+       "n": "Ryan Yates",
+       "t": "a",
+       "m": 76,
+       "r": false
+      }
+     ]
+    },
+    {
+     "date": "27/09/2025",
+     "home": "Nottingham Forest",
+     "away": "Sunderland",
+     "hg": 0,
+     "ag": 1,
+     "ht": [
+      0,
+      1
+     ],
+     "ref": "T. Harrington",
+     "sx": {
+      "h": {
+       "pos": 65.0,
+       "xg": 1.68,
+       "sh": 22.0,
+       "sot": 6.0,
+       "co": 7.0,
+       "fo": 11.0,
+       "of": 0.0,
+       "sv": 2.0,
+       "pp": 90.0,
+       "yc": 4.0,
+       "rc": 0.0
+      },
+      "a": {
+       "pos": 35.0,
+       "xg": 1.66,
+       "sh": 11.0,
+       "sot": 3.0,
+       "co": 4.0,
+       "fo": 6.0,
+       "of": 1.0,
+       "sv": 6.0,
+       "pp": 81.0,
+       "yc": 2.0,
+       "rc": 0.0
+      }
+     },
+     "goals": [
+      {
+       "n": "O. Alderete",
+       "t": "a",
+       "m": 38
+      }
+     ],
+     "cards": [
+      {
+       "n": "Noah Sadiki",
+       "t": "a",
+       "m": 9,
+       "r": false
+      },
+      {
+       "n": "Arthur Masuaku",
+       "t": "a",
+       "m": 31,
+       "r": false
+      },
+      {
+       "n": "Nicolás Domínguez",
+       "t": "h",
+       "m": 36,
+       "r": false
+      },
+      {
+       "n": "Nikola Milenković",
+       "t": "h",
+       "m": 38,
+       "r": false
+      },
+      {
+       "n": "Neco Williams",
+       "t": "h",
+       "m": 49,
+       "r": false
+      },
+      {
+       "n": "Elliot Anderson",
+       "t": "h",
+       "m": 82,
+       "r": false
+      }
+     ]
     }
    ],
    "odds": null
