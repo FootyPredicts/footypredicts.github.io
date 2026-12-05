@@ -16255,7 +16255,10 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-05T02:32:18Z"
   },
   {
    "id": 1570473,
@@ -16285,15 +16288,25 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "win",
+   "goals": [
+    {
+     "min": 76,
+     "side": "away",
+     "player": "Roberto Fernández Jaén",
+     "own": false
+    }
+   ],
+   "by_flagged_side": true,
+   "resolved_at": "2026-12-05T02:32:18Z"
   }
  ],
  "summary": {
   "by_minute": {
    "0-30": {
-    "flags": 90,
-    "wins": 26,
-    "avg_model_chance": 0.457
+    "flags": 79,
+    "wins": 22,
+    "avg_model_chance": 0.458
    },
    "30-60": {
     "flags": 167,
@@ -16301,23 +16314,23 @@
     "avg_model_chance": 0.461
    },
    "60-75": {
-    "flags": 69,
-    "wins": 31,
-    "avg_model_chance": 0.474
+    "flags": 70,
+    "wins": 32,
+    "avg_model_chance": 0.473
    },
    "75+": {
-    "flags": 134,
+    "flags": 135,
     "wins": 41,
     "avg_model_chance": 0.377
    }
   },
   "flags": 451,
-  "resolved": 449,
-  "wins": 168,
-  "hit_rate": 0.374,
-  "avg_model_chance": 0.438,
-  "side_flags": 377,
-  "side_scored": 87,
-  "updated": "2026-12-04T21:30:12Z"
+  "resolved": 451,
+  "wins": 169,
+  "hit_rate": 0.375,
+  "avg_model_chance": 0.437,
+  "side_flags": 378,
+  "side_scored": 88,
+  "updated": "2026-12-05T04:26:31Z"
  }
 }
