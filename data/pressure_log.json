@@ -17632,7 +17632,10 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-06T01:47:54Z"
   },
   {
    "id": 1552843,
@@ -17662,7 +17665,17 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "win",
+   "goals": [
+    {
+     "min": 58,
+     "side": "away",
+     "player": "Mamadou Kone",
+     "own": false
+    }
+   ],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-06T01:47:55Z"
   },
   {
    "id": 1550225,
@@ -17692,7 +17705,10 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-06T01:47:55Z"
   },
   {
    "id": 1552840,
@@ -17722,7 +17738,10 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-06T01:47:55Z"
   },
   {
    "id": 1575555,
@@ -17752,7 +17771,17 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "win",
+   "goals": [
+    {
+     "min": 35,
+     "side": "home",
+     "player": "Gabriel Martínez Aguilera",
+     "own": false
+    }
+   ],
+   "by_flagged_side": true,
+   "resolved_at": "2026-12-06T01:47:55Z"
   },
   {
    "id": 1576254,
@@ -17782,25 +17811,41 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "win",
+   "goals": [
+    {
+     "min": 74,
+     "side": "home",
+     "player": "Ime Okon",
+     "own": false
+    },
+    {
+     "min": 75,
+     "side": "away",
+     "player": "Oluwaseun Adewumi",
+     "own": false
+    }
+   ],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-06T01:47:56Z"
   }
  ],
  "summary": {
   "by_minute": {
    "0-30": {
-    "flags": 97,
+    "flags": 87,
     "wins": 26,
-    "avg_model_chance": 0.462
+    "avg_model_chance": 0.459
    },
    "30-60": {
-    "flags": 179,
-    "wins": 78,
+    "flags": 183,
+    "wins": 79,
     "avg_model_chance": 0.463
    },
    "60-75": {
-    "flags": 81,
+    "flags": 76,
     "wins": 35,
-    "avg_model_chance": 0.476
+    "avg_model_chance": 0.472
    },
    "75+": {
     "flags": 147,
@@ -17809,12 +17854,12 @@
    }
   },
   "flags": 493,
-  "resolved": 487,
-  "wins": 183,
-  "hit_rate": 0.376,
+  "resolved": 493,
+  "wins": 186,
+  "hit_rate": 0.377,
   "avg_model_chance": 0.438,
-  "side_flags": 408,
-  "side_scored": 96,
-  "updated": "2026-12-05T21:04:38Z"
+  "side_flags": 412,
+  "side_scored": 97,
+  "updated": "2026-12-06T03:42:07Z"
  }
 }
