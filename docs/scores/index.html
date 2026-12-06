@@ -695,6 +695,7 @@ a.chip { text-decoration:none; }
 .ls-mb:hover { background:#f1f4f0; }
 .ls-ts { border:0; background:none; font-size:15px; line-height:1; cursor:pointer; color:#b5b5b5; padding:0 3px; vertical-align:middle; }
 .ls-ts.on { color:#b8a24a; }
+.ls-ms { font:700 10.5px Barlow,sans-serif; padding:0; white-space:nowrap; }
 .ls-fol { border-color:#b8a24a; } .ls-fol .ls-lgh { background:#faf3d9; cursor:default; }
 .ls-lgtag { grid-column:2 / 5; font-size:11px; color:var(--muted); text-align:center; margin-top:-5px; }
 .md-top { display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap; margin:2px 0 6px; font:700 17px Barlow,sans-serif; text-align:center; }
@@ -900,6 +901,11 @@ a.chip { text-decoration:none; }
     var r = h('div', 'ls-m');
     var t = h('span', 'ls-tc'); t.appendChild(h('span', 'ls-t' + (isLive(m) ? ' live' : ''), label(m)));
     var started = isLive(m) || !!DONE[m.st];
+    if (!DONE[m.st] && !OFF[m.st]) {
+      var ms = h('button', 'ls-ts ls-ms' + (isFM(m.id) ? ' on' : ''), isFM(m.id) ? '\u2605 Match' : '\u2606 Match'); ms.type = 'button';
+      ms.title = isFM(m.id) ? 'Stop following this match' : 'Follow this match only'; ms.setAttribute('aria-label', ms.title);
+      ms.onclick = function (e) { e.stopPropagation(); toggle(store.fm, m.id); render(); if (dm) mdDraw(); }; t.appendChild(ms);
+    }
     if (started || (CFG.picks[String(m.id)] && !OFF[m.st])) {
       var mb = h('button', 'ls-mb', started ? 'Stats' : 'Preview'); mb.type = 'button';
       mb.onclick = function (e) { e.stopPropagation(); openMatch(m, started ? 'stats' : 'sum'); }; t.appendChild(mb);
