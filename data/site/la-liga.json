@@ -3,7 +3,7 @@
  "name": "La Liga",
  "country": "Spain",
  "season": 2026,
- "updated": "2026-12-06T06:02:01.795824+00:00",
+ "updated": "2026-12-06T09:26:40.673279+00:00",
  "matches_used": 906,
  "fixtures": [
   {
@@ -3175,9 +3175,11 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 0.2,
+     "defence_hit_pct": 2.0,
+     "key_out": [
+      "D. Dakonam"
+     ]
     },
     "away": {
      "goals_lost_pct": 2.4,
@@ -3185,13 +3187,13 @@
      "key_out": []
     }
    },
-   "home_pct": 34.1,
-   "draw_pct": 37.0,
-   "away_pct": 28.9,
+   "home_pct": 33.7,
+   "draw_pct": 36.8,
+   "away_pct": 29.5,
    "xg_home": 0.86,
-   "xg_away": 0.77,
-   "over25": 22.4,
-   "btts": 32.0,
+   "xg_away": 0.78,
+   "over25": 22.7,
+   "btts": 32.3,
    "cards5": 55.6,
    "cards": {
     "exp": 5.11,
@@ -4322,6 +4324,12 @@
       "name": "C. Uche",
       "type": "Missing Fixture",
       "reason": "Knee Injury"
+     },
+     {
+      "id": 47250,
+      "name": "Djene",
+      "type": "Questionable",
+      "reason": "Injury"
      }
     ],
     "away": [
@@ -12653,7 +12661,7 @@
     },
     "away": {
      "fh": 34.364444452915976,
-     "sh": 49.01731957886317,
+     "sh": 49.01731957886318,
      "any": 66.5372344727924
     },
     "match_fh": 69.56185773352216,
