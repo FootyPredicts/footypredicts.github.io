@@ -3,7 +3,7 @@
  "name": "Ligue 1",
  "country": "France",
  "season": 2026,
- "updated": "2026-12-06T10:08:35.709614+00:00",
+ "updated": "2026-12-06T10:38:50.765352+00:00",
  "matches_used": 729,
  "fixtures": [
   {
@@ -26,9 +26,11 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.3,
+     "goals_lost_pct": 4.4,
      "defence_hit_pct": 0.0,
-     "key_out": []
+     "key_out": [
+      "J. Le Douaron"
+     ]
     },
     "away": {
      "goals_lost_pct": 13.0,
@@ -38,13 +40,13 @@
      ]
     }
    },
-   "home_pct": 21.8,
+   "home_pct": 20.8,
    "draw_pct": 28.2,
-   "away_pct": 50.1,
-   "xg_home": 0.9,
+   "away_pct": 51.0,
+   "xg_home": 0.86,
    "xg_away": 1.49,
-   "over25": 42.9,
-   "btts": 47.0,
+   "over25": 41.9,
+   "btts": 45.8,
    "cards5": 37.4,
    "cards": {
     "exp": 4.01,
@@ -1113,6 +1115,12 @@
       "name": "Y. Kone",
       "type": "Missing Fixture",
       "reason": "Knee Injury"
+     },
+     {
+      "id": 85772,
+      "name": "J. Le Douaron",
+      "type": "Missing Fixture",
+      "reason": "Calf Injury"
      },
      {
       "id": 395810,
@@ -5508,11 +5516,11 @@
      "any": 73.29860955789655
     },
     "away": {
-     "fh": 47.068641920836576,
+     "fh": 47.06864192083656,
      "sh": 57.54089412030585,
      "any": 77.52581862960795
     },
-    "match_fh": 71.18081249530375,
+    "match_fh": 71.18081249530374,
     "match_sh": 79.17734871811714
    },
    "players": {
@@ -12614,7 +12622,7 @@
    },
    "goals": {
     "home": {
-     "fh": 41.961055510708235,
+     "fh": 41.96105551070822,
      "sh": 50.16753449056569,
      "any": 71.07776300533395
     },
