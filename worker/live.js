@@ -17,6 +17,17 @@ const STAT_KEYS = {
   "Fouls": "fo", "Offsides": "of", "Yellow Cards": "yc", "Red Cards": "rc", "expected_goals": "xg",
 };
 
+function lineupsOf(f) {
+  const L = f.lineups || [];
+  if (!L.length) return null;
+  const side = (t) => ({
+    f: t.formation || "", co: (t.coach && t.coach.name) || "",
+    xi: (t.startXI || []).map((p) => ({ n: p.player.name, no: p.player.number })),
+    sub: (t.substitutes || []).map((p) => ({ n: p.player.name, no: p.player.number })),
+  });
+  const hm = L.find((t) => t.team && t.team.id === f.teams.home.id), aw = L.find((t) => t.team && t.team.id === f.teams.away.id);
+  return hm && aw ? { h: side(hm), a: side(aw) } : null;
+}
 function statsOf(f) {
   const out = { h: {}, a: {} };
   const list = f.statistics || [];
@@ -269,6 +280,7 @@ export default {
         const jf = await rf.json();
         return json({ ts: Date.now(), matches: (jf.response || []).map((f) => ({
           id: f.fixture.id, hg: f.goals.home ?? 0, ag: f.goals.away ?? 0, st: f.fixture.status.short, el: f.fixture.status.elapsed,
+          sx: statsOf(f), lu: lineupsOf(f),
           ev: (f.events || []).filter((e) => e.type === "Goal" || e.type === "Card").map((e) => ({
             m: e.time.elapsed, x: e.time.extra, s: e.team && e.team.id === f.teams.home.id ? "h" : "a", t: e.type, d: e.detail, p: e.player && e.player.name })),
         })) }, cors, 30);
