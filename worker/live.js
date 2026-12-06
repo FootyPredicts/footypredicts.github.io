@@ -106,11 +106,14 @@ async function sendPush(env, endpoint) {
 // so one bad minute cannot keep the site empty for longer than that minute.
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 // API-Football refuses bursts of calls, so every upstream call in this worker goes through one queue with a short gap.
-let gate = Promise.resolve();
-function queued(fn) {
-  const run = gate.then(fn);
-  gate = run.catch(() => {}).then(() => sleep(300));
-  return run;
+// (A plain number is shared between visitors; a shared promise is not allowed in Cloudflare Workers.)
+let nextSlot = 0;
+async function queued(fn) {
+  const now = Date.now();
+  const slot = Math.max(now, nextSlot);
+  nextSlot = slot + 300;
+  if (slot > now) await sleep(slot - now);
+  return fn();
 }
 async function apif(env, path, ttl) {
   const ck = new Request("https://cache.footypredicts.invalid/" + path);
@@ -396,7 +399,8 @@ export default {
       dbg.stats = matches.filter((m) => m.sx).length;
       return json({ ts: Date.now(), matches, dbg }, cors, 20);
     } catch (e) {
-      return json({ ts: Date.now(), matches: [], error: "failed" }, cors, 10);
+      console.error("live feed failed", e && e.stack || e);
+      return json({ ts: Date.now(), matches: [], error: "failed", detail: String((e && e.message) || e).slice(0, 200) }, cors, 10);
     }
   },
 };
