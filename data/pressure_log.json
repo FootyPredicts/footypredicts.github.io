@@ -18668,7 +18668,17 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "win",
+   "goals": [
+    {
+     "min": 48,
+     "side": "home",
+     "player": "Andrea Adorante",
+     "own": false
+    }
+   ],
+   "by_flagged_side": true,
+   "resolved_at": "2026-12-07T20:01:23Z"
   },
   {
    "id": 1570052,
@@ -18698,19 +18708,125 @@
      "xg": null
     }
    },
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-07T20:01:23Z"
+  },
+  {
+   "id": 1550219,
+   "lg": 135,
+   "home": "Fiorentina",
+   "away": "Cagliari",
+   "date": "2026-12-07",
+   "at": "2026-12-07T20:04:24Z",
+   "min": 16,
+   "sh": 0,
+   "sa": 1,
+   "who": "away",
+   "who_name": "Cagliari",
+   "ratio": 1.31,
+   "P": 0.408,
+   "stats": {
+    "h": {
+     "sh": 1,
+     "sot": 0,
+     "co": 0,
+     "xg": null
+    },
+    "a": {
+     "sh": 3,
+     "sot": 2,
+     "co": 0,
+     "xg": null
+    }
+   },
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-07T20:19:29Z"
+  },
+  {
+   "id": 1552547,
+   "lg": 62,
+   "home": "Rodez",
+   "away": "Reims",
+   "date": "2026-12-07",
+   "at": "2026-12-07T20:04:24Z",
+   "min": 19,
+   "sh": 0,
+   "sa": 0,
+   "who": "home",
+   "who_name": "Rodez",
+   "ratio": 1.49,
+   "P": 0.469,
+   "stats": {
+    "h": {
+     "sh": 3,
+     "sot": 1,
+     "co": 2,
+     "xg": null
+    },
+    "a": {
+     "sh": 6,
+     "sot": 3,
+     "co": 2,
+     "xg": null
+    }
+   },
+   "result": "win",
+   "goals": [
+    {
+     "min": 31,
+     "side": "away",
+     "player": "Mohammed Daramy",
+     "own": false
+    }
+   ],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-07T20:19:29Z"
+  },
+  {
+   "id": 1550219,
+   "lg": 135,
+   "home": "Fiorentina",
+   "away": "Cagliari",
+   "date": "2026-12-07",
+   "at": "2026-12-07T20:19:29Z",
+   "min": 31,
+   "sh": 0,
+   "sa": 1,
+   "who": "home",
+   "who_name": "Fiorentina",
+   "ratio": 1.97,
+   "P": 0.544,
+   "stats": {
+    "h": {
+     "sh": 6,
+     "sot": 2,
+     "co": 2,
+     "xg": null
+    },
+    "a": {
+     "sh": 4,
+     "sot": 3,
+     "co": 1,
+     "xg": null
+    }
+   },
    "result": "open"
   }
  ],
  "summary": {
   "by_minute": {
    "0-30": {
-    "flags": 89,
-    "wins": 28,
-    "avg_model_chance": 0.458
+    "flags": 91,
+    "wins": 29,
+    "avg_model_chance": 0.457
    },
    "30-60": {
-    "flags": 192,
-    "wins": 83,
+    "flags": 194,
+    "wins": 84,
     "avg_model_chance": 0.463
    },
    "60-75": {
@@ -18724,13 +18840,13 @@
     "avg_model_chance": 0.376
    }
   },
-  "flags": 516,
-  "resolved": 514,
-  "wins": 196,
-  "hit_rate": 0.381,
+  "flags": 519,
+  "resolved": 518,
+  "wins": 198,
+  "hit_rate": 0.382,
   "avg_model_chance": 0.437,
-  "side_flags": 431,
-  "side_scored": 104,
-  "updated": "2026-12-07T18:20:58Z"
+  "side_flags": 435,
+  "side_scored": 105,
+  "updated": "2026-12-07T20:21:00Z"
  }
 }
