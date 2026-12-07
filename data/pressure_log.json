@@ -18583,7 +18583,29 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "win",
+   "goals": [
+    {
+     "min": 46,
+     "side": "away",
+     "player": "Abde Ezzalzouli",
+     "own": false
+    },
+    {
+     "min": 51,
+     "side": "away",
+     "player": "Cucho Hernández",
+     "own": false
+    },
+    {
+     "min": 55,
+     "side": "away",
+     "player": "Nelson Deossa",
+     "own": false
+    }
+   ],
+   "by_flagged_side": true,
+   "resolved_at": "2026-12-07T01:56:56Z"
   },
   {
    "id": 1552839,
@@ -18613,25 +18635,28 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-07T01:56:56Z"
   }
  ],
  "summary": {
   "by_minute": {
    "0-30": {
-    "flags": 90,
+    "flags": 89,
     "wins": 28,
     "avg_model_chance": 0.458
    },
    "30-60": {
-    "flags": 190,
-    "wins": 82,
-    "avg_model_chance": 0.462
+    "flags": 192,
+    "wins": 83,
+    "avg_model_chance": 0.463
    },
    "60-75": {
-    "flags": 83,
-    "wins": 38,
-    "avg_model_chance": 0.469
+    "flags": 80,
+    "wins": 37,
+    "avg_model_chance": 0.472
    },
    "75+": {
     "flags": 153,
@@ -18640,12 +18665,12 @@
    }
   },
   "flags": 514,
-  "resolved": 512,
-  "wins": 195,
+  "resolved": 514,
+  "wins": 196,
   "hit_rate": 0.381,
   "avg_model_chance": 0.437,
-  "side_flags": 429,
-  "side_scored": 103,
-  "updated": "2026-12-06T21:01:31Z"
+  "side_flags": 431,
+  "side_scored": 104,
+  "updated": "2026-12-07T03:51:18Z"
  }
 }
