@@ -19105,7 +19105,10 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-08T21:58:51Z"
   },
   {
    "id": 1601651,
@@ -19135,7 +19138,10 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-08T21:58:52Z"
   },
   {
    "id": 1635608,
@@ -19165,7 +19171,17 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "win",
+   "goals": [
+    {
+     "min": 25,
+     "side": "home",
+     "player": "Luka Jovic",
+     "own": false
+    }
+   ],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-08T21:58:52Z"
   },
   {
    "id": 1635699,
@@ -19195,7 +19211,10 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-08T21:58:52Z"
   },
   {
    "id": 1563313,
@@ -19225,7 +19244,10 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-08T21:58:52Z"
   },
   {
    "id": 1563314,
@@ -19255,7 +19277,10 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-08T21:58:53Z"
   },
   {
    "id": 1635633,
@@ -19285,20 +19310,56 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-08T21:58:53Z"
+  },
+  {
+   "id": 1635608,
+   "lg": 2,
+   "home": "AEK Athens FC",
+   "away": "Galatasaray",
+   "date": "2026-12-08",
+   "at": "2026-12-08T21:58:51Z",
+   "min": 90,
+   "sh": 3,
+   "sa": 3,
+   "who": "away",
+   "who_name": "Galatasaray",
+   "ratio": 1.39,
+   "P": 0.207,
+   "stats": {
+    "h": {
+     "sh": 14,
+     "sot": 5,
+     "co": 5,
+     "xg": null
+    },
+    "a": {
+     "sh": 22,
+     "sot": 6,
+     "co": 5,
+     "xg": null
+    }
+   },
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-08T22:04:55Z"
   }
  ],
  "summary": {
   "by_minute": {
    "0-30": {
-    "flags": 96,
-    "wins": 30,
-    "avg_model_chance": 0.458
+    "flags": 100,
+    "wins": 31,
+    "avg_model_chance": 0.461
    },
    "30-60": {
-    "flags": 196,
+    "flags": 198,
     "wins": 86,
-    "avg_model_chance": 0.463
+    "avg_model_chance": 0.464
    },
    "60-75": {
     "flags": 80,
@@ -19306,18 +19367,18 @@
     "avg_model_chance": 0.472
    },
    "75+": {
-    "flags": 154,
+    "flags": 156,
     "wins": 48,
     "avg_model_chance": 0.375
    }
   },
-  "flags": 533,
-  "resolved": 526,
-  "wins": 201,
-  "hit_rate": 0.382,
+  "flags": 534,
+  "resolved": 534,
+  "wins": 202,
+  "hit_rate": 0.378,
   "avg_model_chance": 0.438,
-  "side_flags": 442,
+  "side_flags": 447,
   "side_scored": 108,
-  "updated": "2026-12-08T20:20:57Z"
+  "updated": "2026-12-08T23:53:11Z"
  }
 }
