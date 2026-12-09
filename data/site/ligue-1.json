@@ -3,7 +3,7 @@
  "name": "Ligue 1",
  "country": "France",
  "season": 2026,
- "updated": "2026-12-09T11:08:49.453288+00:00",
+ "updated": "2026-12-09T19:00:30.272330+00:00",
  "matches_used": 732,
  "fixtures": [
   {
@@ -36,15 +36,15 @@
      ]
     },
     "away": {
-     "goals_lost_pct": 0.6,
+     "goals_lost_pct": 0.5,
      "defence_hit_pct": 4.0,
      "key_out": [
       "R. Nicolaisen"
      ]
     }
    },
-   "home_pct": 25.7,
-   "draw_pct": 27.8,
+   "home_pct": 25.6,
+   "draw_pct": 27.7,
    "away_pct": 46.6,
    "xg_home": 1.06,
    "xg_away": 1.51,
@@ -871,10 +871,10 @@
        "as": 0,
        "ap": 11,
        "price": {
-        "odd": 3.2,
+        "odd": 3.0,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.2
+         "Bet365": 3.0
         }
        }
       },
@@ -886,10 +886,10 @@
        "as": 0,
        "ap": 9,
        "price": {
-        "odd": 5.0,
+        "odd": 4.5,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 5.0
+         "Bet365": 4.5
         }
        }
       }
@@ -964,10 +964,10 @@
        "as": 2,
        "ap": 11,
        "price": {
-        "odd": 2.38,
+        "odd": 2.5,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 2.38
+         "Bet365": 2.5
         }
        }
       },
@@ -1117,12 +1117,6 @@
       "name": "D. Odogu",
       "type": "Missing Fixture",
       "reason": "Inactive"
-     },
-     {
-      "id": 437174,
-      "name": "I. Diallo",
-      "type": "Questionable",
-      "reason": "Injury"
      }
     ]
    },
@@ -1466,11 +1460,11 @@
      }
     },
     "btts_yes": {
-     "odd": 1.75,
-     "bookie": "Bet365",
+     "odd": 1.73,
+     "bookie": "Betfair",
      "books": {
       "William Hill": 1.62,
-      "Bet365": 1.75,
+      "Bet365": 1.7,
       "Betfair": 1.73,
       "BetVictor": 1.65
      }
@@ -1480,32 +1474,76 @@
      "bookie": "William Hill",
      "books": {
       "William Hill": 2.2,
-      "Bet365": 2.0,
+      "Bet365": 2.05,
       "Betfair": 2.05,
       "BetVictor": 2.1
      }
     },
-    "cards_over45": null,
+    "cards_over45": {
+     "odd": 2.05,
+     "bookie": "Betano",
+     "books": {}
+    },
     "cards": {
      "2.5": {
-      "over": null,
-      "under": null
+      "over": {
+       "odd": 1.23,
+       "bookie": "Betano",
+       "books": {}
+      },
+      "under": {
+       "odd": 3.85,
+       "bookie": "Betano",
+       "books": {}
+      }
      },
      "3.5": {
-      "over": null,
-      "under": null
+      "over": {
+       "odd": 1.52,
+       "bookie": "Betano",
+       "books": {}
+      },
+      "under": {
+       "odd": 2.42,
+       "bookie": "Betano",
+       "books": {}
+      }
      },
      "4.5": {
-      "over": null,
-      "under": null
+      "over": {
+       "odd": 2.05,
+       "bookie": "Betano",
+       "books": {}
+      },
+      "under": {
+       "odd": 1.75,
+       "bookie": "Betano",
+       "books": {}
+      }
      },
      "5.5": {
-      "over": null,
-      "under": null
+      "over": {
+       "odd": 2.85,
+       "bookie": "Betano",
+       "books": {}
+      },
+      "under": {
+       "odd": 1.39,
+       "bookie": "Betano",
+       "books": {}
+      }
      },
      "6.5": {
-      "over": null,
-      "under": null
+      "over": {
+       "odd": 4.15,
+       "bookie": "Betano",
+       "books": {}
+      },
+      "under": {
+       "odd": 1.21,
+       "bookie": "Betano",
+       "books": {}
+      }
      }
     }
    }
