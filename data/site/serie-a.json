@@ -3,7 +3,7 @@
  "name": "Serie A",
  "country": "Italy",
  "season": 2026,
- "updated": "2026-12-09T19:00:17.304175+00:00",
+ "updated": "2026-12-10T00:01:37.670138+00:00",
  "matches_used": 900,
  "fixtures": [
   {
@@ -1275,9 +1275,12 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 5.8,
+     "defence_hit_pct": 4.0,
+     "key_out": [
+      "A. Deiola",
+      "P. Mendy"
+     ]
     },
     "away": {
      "goals_lost_pct": 0.0,
@@ -1285,13 +1288,13 @@
      "key_out": []
     }
    },
-   "home_pct": 46.0,
-   "draw_pct": 31.8,
-   "away_pct": 22.2,
-   "xg_home": 1.23,
-   "xg_away": 0.77,
-   "over25": 32.4,
-   "btts": 39.1,
+   "home_pct": 43.1,
+   "draw_pct": 32.6,
+   "away_pct": 24.3,
+   "xg_home": 1.16,
+   "xg_away": 0.8,
+   "over25": 31.3,
+   "btts": 39.0,
    "cards5": 29.4,
    "cards": {
     "exp": 3.59,
@@ -2148,21 +2151,21 @@
      ],
      "bookings": [
       {
-       "id": 30561,
-       "name": "A. Deiola",
-       "p": 26.1,
-       "yc": 5,
-       "rc": 0,
-       "ap": 14,
-       "price": null
-      },
-      {
        "id": 340700,
        "name": "J. Fazzini",
        "p": 19.3,
        "yc": 3,
        "rc": 0,
        "ap": 10,
+       "price": null
+      },
+      {
+       "id": 41964,
+       "name": "Zé Pedro",
+       "p": 18.1,
+       "yc": 3,
+       "rc": 0,
+       "ap": 14,
        "price": null
       }
      ],
@@ -2172,14 +2175,6 @@
       "sot": 2
      },
      "cap": [
-      {
-       "id": 626704,
-       "name": "P. Mendy",
-       "pos": "Attacker",
-       "g": 18.2,
-       "a": 15.9,
-       "inv": 31.2
-      },
       {
        "id": 134926,
        "name": "D. Maldini",
@@ -2203,6 +2198,14 @@
        "g": 21.2,
        "a": 4.8,
        "inv": 24.9
+      },
+      {
+       "id": 394183,
+       "name": "A. Romano",
+       "pos": "Midfielder",
+       "g": 14.4,
+       "a": 3.6,
+       "inv": 17.5
       }
      ]
     },
@@ -2303,16 +2306,52 @@
    "injuries": {
     "home": [
      {
-      "id": 383026,
-      "name": "Riyad Idrissi",
+      "id": 30561,
+      "name": "A. Deiola",
       "type": "Missing Fixture",
-      "reason": "Jumpers Knee"
+      "reason": "Yellow Cards"
+     },
+     {
+      "id": 31734,
+      "name": "M. Felici",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 377118,
+      "name": "R. Kofler",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 417892,
+      "name": "J. Liteta",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 626704,
+      "name": "P. Mendy",
+      "type": "Missing Fixture",
+      "reason": "Red Card"
+     },
+     {
+      "id": 2484,
+      "name": "Y. Mina",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
      }
     ],
     "away": [
      {
+      "id": 14704,
+      "name": "B. Franjic",
+      "type": "Missing Fixture",
+      "reason": "Shoulder Injury"
+     },
+     {
       "id": 26095,
-      "name": "M. Šverko",
+      "name": "M. Sverko",
       "type": "Missing Fixture",
       "reason": "Hip Injury"
      }
@@ -2583,23 +2622,29 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 8.8,
+     "defence_hit_pct": 8.0,
+     "key_out": [
+      "Kialonda Gaspar",
+      "Tiago Gabriel"
+     ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 8.5,
      "defence_hit_pct": 0.0,
-     "key_out": []
+     "key_out": [
+      "K. Bowie",
+      "Vasilije Adžić"
+     ]
     }
    },
-   "home_pct": 33.4,
-   "draw_pct": 29.1,
-   "away_pct": 37.5,
-   "xg_home": 1.2,
-   "xg_away": 1.28,
-   "over25": 45.2,
-   "btts": 51.6,
+   "home_pct": 30.8,
+   "draw_pct": 29.9,
+   "away_pct": 39.4,
+   "xg_home": 1.09,
+   "xg_away": 1.27,
+   "over25": 42.1,
+   "btts": 48.9,
    "cards5": 31.2,
    "cards": {
     "exp": 3.68,
@@ -3498,15 +3543,6 @@
      ],
      "bookings": [
       {
-       "id": 291589,
-       "name": "Kialonda Gaspar",
-       "p": 39.9,
-       "yc": 5,
-       "rc": 1,
-       "ap": 9,
-       "price": null
-      },
-      {
        "id": 161702,
        "name": "Danilo Veiga",
        "p": 28.4,
@@ -3514,12 +3550,21 @@
        "rc": 0,
        "ap": 13,
        "price": null
+      },
+      {
+       "id": 203219,
+       "name": "J. Siebert",
+       "p": 21.7,
+       "yc": 4,
+       "rc": 0,
+       "ap": 14,
+       "price": null
       }
      ],
      "defender": {
-      "id": 291589,
-      "name": "Kialonda Gaspar",
-      "sot": 5
+      "id": 203219,
+      "name": "J. Siebert",
+      "sot": 1
      },
      "cap": [
       {
@@ -3547,12 +3592,12 @@
        "inv": 24.4
       },
       {
-       "id": 455316,
-       "name": "Tiago Gabriel",
-       "pos": "Defender",
-       "g": 13.1,
-       "a": 11.3,
-       "inv": 22.9
+       "id": 345107,
+       "name": "A. Ahmed Fatah",
+       "pos": "Attacker",
+       "g": 17.8,
+       "a": 4.3,
+       "inv": 21.3
       }
      ]
     },
@@ -3632,50 +3677,105 @@
        "inv": 27.3
       },
       {
-       "id": 339872,
-       "name": "Vasilije Adžić",
-       "pos": "Midfielder",
-       "g": 17.7,
-       "a": 10.3,
-       "inv": 26.2
-      },
-      {
        "id": 215,
        "name": "S. Esposito",
        "pos": "Attacker",
        "g": 16.2,
        "a": 9.6,
        "inv": 24.3
+      },
+      {
+       "id": 455245,
+       "name": "D. Bakola",
+       "pos": "Midfielder",
+       "g": 6.3,
+       "a": 16.2,
+       "inv": 21.6
       }
      ]
     }
    },
    "injuries": {
-    "home": [],
-    "away": [
+    "home": [
      {
-      "id": 342055,
-      "name": "E. Pieragnolo",
+      "id": 335071,
+      "name": "M. Berisha",
       "type": "Missing Fixture",
-      "reason": "Jumpers Knee"
+      "reason": "Thigh Injury"
      },
      {
-      "id": 41371,
-      "name": "Fali Candé",
+      "id": 126974,
+      "name": "O. Gandelman",
       "type": "Missing Fixture",
-      "reason": "Jumpers Knee"
+      "reason": "Back Injury"
+     },
+     {
+      "id": 291589,
+      "name": "K. Gaspar",
+      "type": "Missing Fixture",
+      "reason": "Yellow Cards"
+     },
+     {
+      "id": 46170,
+      "name": "I. Ilic",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 197779,
+      "name": "M. Kaba",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 455316,
+      "name": "T. Oliveira",
+      "type": "Missing Fixture",
+      "reason": "Injury"
+     },
+     {
+      "id": 6662,
+      "name": "S. Pierotti",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 339872,
+      "name": "V. Adzic",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
      },
      {
       "id": 291780,
       "name": "D. Boloca",
       "type": "Missing Fixture",
-      "reason": "Muscle Bruise"
+      "reason": "Muscle Injury"
      },
      {
-      "id": 59513,
-      "name": "Y. Paz",
+      "id": 126690,
+      "name": "K. Bowie",
       "type": "Missing Fixture",
-      "reason": "Jumpers Knee"
+      "reason": "Red Card"
+     },
+     {
+      "id": 328046,
+      "name": "I. Kone",
+      "type": "Missing Fixture",
+      "reason": "Broken Leg"
+     },
+     {
+      "id": 290546,
+      "name": "F. Leysen",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 30519,
+      "name": "S. Turati",
+      "type": "Missing Fixture",
+      "reason": "Head Injury"
      }
     ]
    },
@@ -3962,7 +4062,7 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 0.7,
      "defence_hit_pct": 0.0,
      "key_out": []
     },
@@ -3972,13 +4072,13 @@
      "key_out": []
     }
    },
-   "home_pct": 52.8,
-   "draw_pct": 28.0,
-   "away_pct": 19.2,
-   "xg_home": 1.51,
+   "home_pct": 52.5,
+   "draw_pct": 28.2,
+   "away_pct": 19.3,
+   "xg_home": 1.5,
    "xg_away": 0.81,
-   "over25": 40.8,
-   "btts": 44.2,
+   "over25": 40.6,
+   "btts": 44.1,
    "cards5": 34.6,
    "cards": {
     "exp": 3.86,
@@ -4999,8 +5099,46 @@
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 877,
+      "name": "M. Kean",
+      "type": "Missing Fixture",
+      "reason": "Leg Injury"
+     },
+     {
+      "id": 47085,
+      "name": "L. Milla",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 443162,
+      "name": "J. Rodriguez",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 319919,
+      "name": "O. El Azzouzi",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 349185,
+      "name": "J. Enem",
+      "type": "Missing Fixture",
+      "reason": "Achilles Tendon Injury"
+     },
+     {
+      "id": 47985,
+      "name": "E. Holm",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
@@ -9514,8 +9652,8 @@
    "goals": {
     "home": {
      "fh": 31.319749459399837,
-     "sh": 48.310681350342534,
-     "any": 64.4996464486861
+     "sh": 48.31068135034252,
+     "any": 64.49964644868608
     },
     "away": {
      "fh": 39.99013787697743,
@@ -9523,7 +9661,7 @@
      "any": 74.16851910899813
     },
     "match_fh": 58.78507634483938,
-    "match_sh": 77.75012973317124
+    "match_sh": 77.75012973317122
    },
    "players": {
     "home": {

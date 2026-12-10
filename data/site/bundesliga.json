@@ -3,7 +3,7 @@
  "name": "Bundesliga",
  "country": "Germany",
  "season": 2026,
- "updated": "2026-12-09T18:59:57.696487+00:00",
+ "updated": "2026-12-10T00:01:34.316462+00:00",
  "matches_used": 724,
  "fixtures": [
   {
@@ -26,7 +26,7 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 10.8,
+     "goals_lost_pct": 9.3,
      "defence_hit_pct": 8.0,
      "key_out": [
       "M. Muheim",
@@ -40,13 +40,13 @@
      "key_out": []
     }
    },
-   "home_pct": 50.4,
-   "draw_pct": 32.8,
-   "away_pct": 16.8,
-   "xg_home": 1.19,
+   "home_pct": 51.1,
+   "draw_pct": 32.4,
+   "away_pct": 16.5,
+   "xg_home": 1.21,
    "xg_away": 0.57,
-   "over25": 26.0,
-   "btts": 31.2,
+   "over25": 26.5,
+   "btts": 31.5,
    "cards5": 33.8,
    "cards": {
     "exp": 3.82,
@@ -1129,6 +1129,12 @@
       "reason": "Ankle Injury"
      },
      {
+      "id": 161923,
+      "name": "I. Pherai",
+      "type": "Missing Fixture",
+      "reason": "Illness"
+     },
+     {
       "id": 1167,
       "name": "Y. Poulsen",
       "type": "Missing Fixture",
@@ -1139,12 +1145,6 @@
       "name": "N. Remberg",
       "type": "Missing Fixture",
       "reason": "Knee Injury - ACL"
-     },
-     {
-      "id": 41725,
-      "name": "F. Vieira",
-      "type": "Questionable",
-      "reason": "Injury"
      }
     ],
     "away": [
@@ -2480,12 +2480,6 @@
      }
     ],
     "away": [
-     {
-      "id": 413065,
-      "name": "N. Banks",
-      "type": "Missing Fixture",
-      "reason": "Knee Injury"
-     },
      {
       "id": 163039,
       "name": "C. Matsima",
@@ -7298,23 +7292,29 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 2.5,
+     "defence_hit_pct": 8.0,
+     "key_out": [
+      "D. Hashioka",
+      "L. Ullrich"
+     ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 3.8,
+     "defence_hit_pct": 4.0,
+     "key_out": [
+      "F. Chaïbi",
+      "R. Koch"
+     ]
     }
    },
-   "home_pct": 37.6,
-   "draw_pct": 23.9,
-   "away_pct": 38.5,
-   "xg_home": 1.73,
-   "xg_away": 1.75,
-   "over25": 67.5,
-   "btts": 68.7,
+   "home_pct": 36.9,
+   "draw_pct": 23.5,
+   "away_pct": 39.6,
+   "xg_home": 1.75,
+   "xg_away": 1.82,
+   "over25": 69.2,
+   "btts": 69.9,
    "cards5": 39.1,
    "cards": {
     "exp": 4.12,
@@ -8418,9 +8418,9 @@
       }
      ],
      "defender": {
-      "id": 26238,
-      "name": "R. Koch",
-      "sot": 5
+      "id": 126757,
+      "name": "L. Brassier",
+      "sot": 2
      },
      "cap": [
       {
@@ -8459,8 +8459,64 @@
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 33095,
+      "name": "D. Hashioka",
+      "type": "Missing Fixture",
+      "reason": "Injury"
+     },
+     {
+      "id": 178250,
+      "name": "E. Leopold",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 462217,
+      "name": "J. Leszczynski",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 327646,
+      "name": "L. Ullrich",
+      "type": "Missing Fixture",
+      "reason": "Broken Collarbone"
+     },
+     {
+      "id": 20784,
+      "name": "F. Honorat",
+      "type": "Questionable",
+      "reason": "Face Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 339874,
+      "name": "O. Hojlund",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 26238,
+      "name": "R. Koch",
+      "type": "Missing Fixture",
+      "reason": "Injury"
+     },
+     {
+      "id": 276670,
+      "name": "F. Chaibi",
+      "type": "Questionable",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 2598,
+      "name": "R. Doan",
+      "type": "Questionable",
+      "reason": "Ankle Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
