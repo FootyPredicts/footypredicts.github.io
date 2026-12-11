@@ -3,7 +3,7 @@
  "name": "Premier League",
  "country": "England",
  "season": 2026,
- "updated": "2026-12-11T02:33:34.919991+00:00",
+ "updated": "2026-12-11T21:59:45.588946+00:00",
  "matches_used": 900,
  "fixtures": [
   {
@@ -20,13 +20,13 @@
    "call_reason": "",
    "low_data": false,
    "market": {
-    "home": 30.9,
-    "draw": 27.6,
-    "away": 41.5
+    "home": 30.1,
+    "draw": 27.2,
+    "away": 42.7
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 11.6,
+     "goals_lost_pct": 13.0,
      "defence_hit_pct": 4.0,
      "key_out": [
       "C. Bassey",
@@ -40,13 +40,13 @@
      "key_out": []
     }
    },
-   "home_pct": 24.7,
+   "home_pct": 24.2,
    "draw_pct": 28.4,
-   "away_pct": 47.0,
-   "xg_home": 0.99,
+   "away_pct": 47.4,
+   "xg_home": 0.98,
    "xg_away": 1.46,
-   "over25": 44.5,
-   "btts": 49.4,
+   "over25": 44.1,
+   "btts": 48.9,
    "cards5": 37.8,
    "cards": {
     "exp": 4.04,
@@ -1152,12 +1152,6 @@
    "injuries": {
     "home": [
      {
-      "id": 2729,
-      "name": "J. Andersen",
-      "type": "Missing Fixture",
-      "reason": "Knee Injury"
-     },
-     {
       "id": 152967,
       "name": "C. Bassey",
       "type": "Missing Fixture",
@@ -1176,28 +1170,28 @@
       "reason": "Ankle Injury"
      },
      {
+      "id": 335094,
+      "name": "H. Larsson",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
       "id": 21566,
       "name": "B. Lecomte",
       "type": "Missing Fixture",
       "reason": "Achilles Tendon Injury"
      },
      {
+      "id": 19032,
+      "name": "R. Sessegnon",
+      "type": "Missing Fixture",
+      "reason": "Hamstring Injury"
+     },
+     {
       "id": 1161,
       "name": "E. Smith Rowe",
       "type": "Missing Fixture",
       "reason": "Injury"
-     },
-     {
-      "id": 335094,
-      "name": "H. Larsson",
-      "type": "Questionable",
-      "reason": "Muscle Injury"
-     },
-     {
-      "id": 19032,
-      "name": "R. Sessegnon",
-      "type": "Questionable",
-      "reason": "Hamstring Injury"
      }
     ],
     "away": [
@@ -1206,12 +1200,6 @@
       "name": "N. Collins",
       "type": "Missing Fixture",
       "reason": "Knee Injury"
-     },
-     {
-      "id": 393193,
-      "name": "K. Furo",
-      "type": "Missing Fixture",
-      "reason": "Surgery"
      },
      {
       "id": 19346,
@@ -1232,16 +1220,16 @@
       "reason": "Injury"
      },
      {
+      "id": 441271,
+      "name": "J. Schuster",
+      "type": "Missing Fixture",
+      "reason": "Knock"
+     },
+     {
       "id": 2939,
       "name": "C. Wilson",
       "type": "Missing Fixture",
       "reason": "Foot Injury"
-     },
-     {
-      "id": 441271,
-      "name": "J. Schuster",
-      "type": "Questionable",
-      "reason": "Injury"
      }
     ]
    },
@@ -1582,60 +1570,60 @@
    ],
    "odds": {
     "home": {
-     "odd": 3.2,
-     "bookie": "Bet365",
+     "odd": 3.28,
+     "bookie": "1xBet",
      "books": {
       "William Hill": 3.0,
       "Bet365": 3.2,
-      "Betfair": 3.1,
-      "BetVictor": 2.9
+      "Betfair": 3.25,
+      "BetVictor": 3.0
      }
     },
     "draw": {
-     "odd": 3.62,
+     "odd": 3.64,
      "bookie": "1xBet",
      "books": {
-      "William Hill": 3.4,
-      "Bet365": 3.4,
-      "Betfair": 3.4,
+      "William Hill": 3.3,
+      "Bet365": 3.5,
+      "Betfair": 3.5,
       "BetVictor": 3.5
      }
     },
     "away": {
-     "odd": 2.38,
+     "odd": 2.29,
      "bookie": "1xBet",
      "books": {
-      "William Hill": 2.3,
-      "Bet365": 2.25,
-      "Betfair": 2.3,
-      "BetVictor": 2.25
+      "William Hill": 2.2,
+      "Bet365": 2.2,
+      "Betfair": 2.2,
+      "BetVictor": 2.2
      }
     },
     "over25": {
-     "odd": 1.81,
-     "bookie": "1xBet",
+     "odd": 1.82,
+     "bookie": "Marathonbet",
      "books": {
       "Bet365": 1.73,
-      "Betfair": 1.75,
+      "Betfair": 1.8,
       "BetVictor": 1.7
      }
     },
     "under25": {
-     "odd": 2.15,
+     "odd": 2.18,
      "bookie": "1xBet",
      "books": {
       "Bet365": 2.1,
-      "Betfair": 2.0,
+      "Betfair": 1.95,
       "BetVictor": 1.99
      }
     },
     "btts_yes": {
-     "odd": 1.62,
-     "bookie": "Bet365",
+     "odd": 1.63,
+     "bookie": "Marathonbet",
      "books": {
       "William Hill": 1.53,
       "Bet365": 1.62,
-      "Betfair": 1.57,
+      "Betfair": 1.62,
       "BetVictor": 1.57
      }
     },
@@ -1645,7 +1633,7 @@
      "books": {
       "William Hill": 2.38,
       "Bet365": 2.2,
-      "Betfair": 2.38,
+      "Betfair": 2.3,
       "BetVictor": 2.25
      }
     },
@@ -1653,7 +1641,7 @@
      "odd": 2.12,
      "bookie": "Pinnacle",
      "books": {
-      "Bet365": 1.91
+      "Bet365": 2.1
      }
     },
     "cards": {
@@ -1676,7 +1664,7 @@
        "books": {}
       },
       "under": {
-       "odd": 2.62,
+       "odd": 2.58,
        "bookie": "Pinnacle",
        "books": {}
       }
@@ -1686,21 +1674,21 @@
        "odd": 2.12,
        "bookie": "Pinnacle",
        "books": {
-        "Bet365": 1.91
+        "Bet365": 2.1
        }
       },
       "under": {
        "odd": 1.8,
-       "bookie": "Bet365",
+       "bookie": "1xBet",
        "books": {
-        "Bet365": 1.8
+        "Bet365": 1.67
        }
       }
      },
      "5.5": {
       "over": {
-       "odd": 2.95,
-       "bookie": "Betano",
+       "odd": 3.04,
+       "bookie": "Pinnacle",
        "books": {}
       },
       "under": {
@@ -1738,9 +1726,9 @@
    "call_reason": "",
    "low_data": false,
    "market": {
-    "home": 52.7,
-    "draw": 25.1,
-    "away": 22.2
+    "home": 48.5,
+    "draw": 26.3,
+    "away": 25.2
    },
    "injury_effect": {
     "home": {
@@ -1751,20 +1739,20 @@
      ]
     },
     "away": {
-     "goals_lost_pct": 2.7,
+     "goals_lost_pct": 7.8,
      "defence_hit_pct": 0.0,
      "key_out": [
       "N. Okafor"
      ]
     }
    },
-   "home_pct": 45.3,
-   "draw_pct": 28.3,
-   "away_pct": 26.4,
+   "home_pct": 46.7,
+   "draw_pct": 28.4,
+   "away_pct": 24.9,
    "xg_home": 1.45,
-   "xg_away": 1.05,
-   "over25": 45.8,
-   "btts": 50.9,
+   "xg_away": 1.0,
+   "over25": 44.4,
+   "btts": 49.4,
    "cards5": 40.4,
    "cards": {
     "exp": 4.18,
@@ -2623,10 +2611,10 @@
        "as": 0,
        "ap": 13,
        "price": {
-        "odd": 2.3,
+        "odd": 2.4,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 2.3
+         "Bet365": 2.4
         }
        }
       },
@@ -2638,10 +2626,10 @@
        "as": 1,
        "ap": 12,
        "price": {
-        "odd": 4.5,
+        "odd": 4.75,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 4.5
+         "Bet365": 4.75
         }
        }
       }
@@ -2670,10 +2658,10 @@
        "rc": 0,
        "ap": 14,
        "price": {
-        "odd": 6.5,
+        "odd": 7.0,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 6.5
+         "Bet365": 7.0
         }
        }
       }
@@ -2728,25 +2716,25 @@
        "as": 1,
        "ap": 14,
        "price": {
-        "odd": 2.6,
+        "odd": 2.4,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 2.6
+         "Bet365": 2.4
         }
        }
       },
       {
-       "id": 48389,
-       "name": "N. Okafor",
-       "p": 14.0,
-       "gl": 4,
-       "as": 0,
-       "ap": 13,
+       "id": 18901,
+       "name": "S. Longstaff",
+       "p": 8.7,
+       "gl": 2,
+       "as": 1,
+       "ap": 10,
        "price": {
-        "odd": 3.75,
+        "odd": 7.5,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.75
+         "Bet365": 7.5
         }
        }
       }
@@ -2760,10 +2748,10 @@
        "rc": 0,
        "ap": 13,
        "price": {
-        "odd": 2.88,
+        "odd": 3.0,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 2.88
+         "Bet365": 3.0
         }
        }
       },
@@ -2775,10 +2763,10 @@
        "rc": 0,
        "ap": 14,
        "price": {
-        "odd": 2.88,
+        "odd": 3.0,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 2.88
+         "Bet365": 3.0
         }
        }
       }
@@ -2798,14 +2786,6 @@
        "inv": 31.3
       },
       {
-       "id": 48389,
-       "name": "N. Okafor",
-       "pos": "Attacker",
-       "g": 14.0,
-       "a": 2.1,
-       "inv": 15.8
-      },
-      {
        "id": 18901,
        "name": "S. Longstaff",
        "pos": "Midfielder",
@@ -2820,6 +2800,14 @@
        "g": 1.4,
        "a": 10.0,
        "inv": 11.3
+      },
+      {
+       "id": 19760,
+       "name": "J. Justin",
+       "pos": "Midfielder",
+       "g": 5.5,
+       "a": 5.9,
+       "inv": 11.1
       }
      ]
     }
@@ -2877,6 +2865,12 @@
     ],
     "away": [
      {
+      "id": 50739,
+      "name": "B. Aaronson",
+      "type": "Missing Fixture",
+      "reason": "Foot Injury"
+     },
+     {
       "id": 19329,
       "name": "D. James",
       "type": "Missing Fixture",
@@ -2891,8 +2885,8 @@
      {
       "id": 48389,
       "name": "N. Okafor",
-      "type": "Questionable",
-      "reason": "Calf Injury"
+      "type": "Missing Fixture",
+      "reason": "Groin Injury"
      }
     ]
    },
@@ -3066,33 +3060,33 @@
    ],
    "odds": {
     "home": {
-     "odd": 1.86,
-     "bookie": "1xBet",
+     "odd": 2.01,
+     "bookie": "Pinnacle",
      "books": {
-      "William Hill": 1.8,
-      "Bet365": 1.8,
-      "Betfair": 1.8,
-      "BetVictor": 1.75
+      "William Hill": 1.91,
+      "Bet365": 1.95,
+      "Betfair": 1.95,
+      "BetVictor": 1.93
      }
     },
     "draw": {
-     "odd": 3.91,
-     "bookie": "Pinnacle",
+     "odd": 3.8,
+     "bookie": "Betano",
      "books": {
-      "William Hill": 3.6,
-      "Bet365": 3.75,
-      "Betfair": 3.9,
-      "BetVictor": 3.75
+      "William Hill": 3.5,
+      "Bet365": 3.6,
+      "Betfair": 3.6,
+      "BetVictor": 3.6
      }
     },
     "away": {
-     "odd": 4.52,
+     "odd": 4.01,
      "bookie": "1xBet",
      "books": {
-      "William Hill": 4.2,
-      "Bet365": 4.33,
-      "Betfair": 4.2,
-      "BetVictor": 4.2
+      "William Hill": 3.6,
+      "Bet365": 3.8,
+      "Betfair": 3.9,
+      "BetVictor": 3.6
      }
     },
     "over25": {
@@ -3101,7 +3095,7 @@
      "books": {
       "Bet365": 1.73,
       "Betfair": 1.73,
-      "BetVictor": 1.68
+      "BetVictor": 1.71
      }
     },
     "under25": {
@@ -3110,31 +3104,31 @@
      "books": {
       "Bet365": 2.1,
       "Betfair": 2.05,
-      "BetVictor": 2.02
+      "BetVictor": 1.98
      }
     },
     "btts_yes": {
-     "odd": 1.67,
-     "bookie": "Bet365",
+     "odd": 1.65,
+     "bookie": "Betano",
      "books": {
       "William Hill": 1.62,
-      "Bet365": 1.67,
-      "Betfair": 1.65,
-      "BetVictor": 1.65
+      "Bet365": 1.62,
+      "Betfair": 1.62,
+      "BetVictor": 1.62
      }
     },
     "btts_no": {
-     "odd": 2.2,
-     "bookie": "William Hill",
+     "odd": 2.3,
+     "bookie": "Betfair",
      "books": {
       "William Hill": 2.2,
-      "Bet365": 2.1,
-      "Betfair": 2.2,
-      "BetVictor": 2.1
+      "Bet365": 2.2,
+      "Betfair": 2.3,
+      "BetVictor": 2.15
      }
     },
     "cards_over45": {
-     "odd": 2.42,
+     "odd": 2.18,
      "bookie": "Pinnacle",
      "books": {}
     },
@@ -3160,8 +3154,8 @@
        }
       },
       "under": {
-       "odd": 2.35,
-       "bookie": "Betano",
+       "odd": 2.54,
+       "bookie": "Pinnacle",
        "books": {
         "Bet365": 2.0
        }
@@ -3169,7 +3163,7 @@
      },
      "4.5": {
       "over": {
-       "odd": 2.42,
+       "odd": 2.18,
        "bookie": "Pinnacle",
        "books": {}
       },
@@ -3220,9 +3214,9 @@
    "call_reason": "",
    "low_data": false,
    "market": {
-    "home": 27.1,
-    "draw": 26.1,
-    "away": 46.8
+    "home": 26.7,
+    "draw": 26.7,
+    "away": 46.7
    },
    "injury_effect": {
     "home": {
@@ -4164,10 +4158,10 @@
        "as": 3,
        "ap": 14,
        "price": {
-        "odd": 3.5,
+        "odd": 3.6,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.5
+         "Bet365": 3.6
         }
        }
       },
@@ -4190,10 +4184,10 @@
        "rc": 0,
        "ap": 10,
        "price": {
-        "odd": 3.4,
+        "odd": 3.0,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.4
+         "Bet365": 3.0
         }
        }
       },
@@ -4257,10 +4251,10 @@
        "as": 2,
        "ap": 14,
        "price": {
-        "odd": 3.0,
+        "odd": 3.1,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.0
+         "Bet365": 3.1
         }
        }
       },
@@ -4272,10 +4266,10 @@
        "as": 1,
        "ap": 10,
        "price": {
-        "odd": 3.6,
+        "odd": 3.75,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.6
+         "Bet365": 3.75
         }
        }
       }
@@ -4289,10 +4283,10 @@
        "rc": 1,
        "ap": 9,
        "price": {
-        "odd": 3.25,
+        "odd": 3.0,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.25
+         "Bet365": 3.0
         }
        }
       },
@@ -4304,10 +4298,10 @@
        "rc": 0,
        "ap": 9,
        "price": {
-        "odd": 3.1,
+        "odd": 2.75,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.1
+         "Bet365": 2.75
         }
        }
       }
@@ -4356,16 +4350,16 @@
    "injuries": {
     "home": [
      {
+      "id": 19577,
+      "name": "D. Furlong",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
       "id": 6002,
       "name": "E. Palacios",
       "type": "Missing Fixture",
       "reason": "Hamstring Injury"
-     },
-     {
-      "id": 19577,
-      "name": "D. Furlong",
-      "type": "Questionable",
-      "reason": "Knee Injury"
      }
     ],
     "away": [
@@ -4577,77 +4571,79 @@
    ],
    "odds": {
     "home": {
-     "odd": 3.63,
+     "odd": 3.8,
      "bookie": "Pinnacle",
      "books": {
       "William Hill": 3.4,
       "Bet365": 3.6,
-      "Betfair": 3.5,
+      "Betfair": 3.7,
       "BetVictor": 3.4
      }
     },
     "draw": {
-     "odd": 3.75,
+     "odd": 3.72,
      "bookie": "1xBet",
      "books": {
-      "William Hill": 3.5,
+      "William Hill": 3.4,
       "Bet365": 3.6,
-      "Betfair": 3.6,
-      "BetVictor": 3.7
+      "Betfair": 3.5,
+      "BetVictor": 3.6
      }
     },
     "away": {
-     "odd": 2.14,
+     "odd": 2.1,
      "bookie": "1xBet",
      "books": {
-      "William Hill": 2.05,
+      "William Hill": 2.0,
       "Bet365": 2.0,
       "Betfair": 2.05,
-      "BetVictor": 1.95
+      "BetVictor": 2.0
      }
     },
     "over25": {
-     "odd": 1.68,
+     "odd": 1.78,
      "bookie": "Pinnacle",
      "books": {
-      "Bet365": 1.67,
-      "Betfair": 1.6,
-      "BetVictor": 1.61
+      "Bet365": 1.73,
+      "Betfair": 1.67,
+      "BetVictor": 1.67
      }
     },
     "under25": {
-     "odd": 2.38,
-     "bookie": "1xBet",
+     "odd": 2.25,
+     "bookie": "SBO",
      "books": {
-      "Bet365": 2.2,
-      "Betfair": 2.25,
-      "BetVictor": 2.13
+      "Bet365": 2.1,
+      "Betfair": 2.15,
+      "BetVictor": 2.03
      }
     },
     "btts_yes": {
-     "odd": 1.57,
+     "odd": 1.62,
      "bookie": "Bet365",
      "books": {
-      "William Hill": 1.5,
-      "Bet365": 1.57,
-      "Betfair": 1.5,
-      "BetVictor": 1.53
+      "William Hill": 1.6,
+      "Bet365": 1.62,
+      "Betfair": 1.57,
+      "BetVictor": 1.57
      }
     },
     "btts_no": {
-     "odd": 2.55,
+     "odd": 2.4,
      "bookie": "Betfair",
      "books": {
-      "William Hill": 2.5,
-      "Bet365": 2.25,
-      "Betfair": 2.55,
-      "BetVictor": 2.3
+      "William Hill": 2.25,
+      "Bet365": 2.2,
+      "Betfair": 2.4,
+      "BetVictor": 2.25
      }
     },
     "cards_over45": {
-     "odd": 2.21,
+     "odd": 2.06,
      "bookie": "Pinnacle",
-     "books": {}
+     "books": {
+      "Bet365": 1.91
+     }
     },
     "cards": {
      "2.5": {
@@ -4671,7 +4667,7 @@
        }
       },
       "under": {
-       "odd": 2.49,
+       "odd": 2.7,
        "bookie": "Pinnacle",
        "books": {
         "Bet365": 2.1
@@ -4680,20 +4676,24 @@
      },
      "4.5": {
       "over": {
-       "odd": 2.21,
+       "odd": 2.06,
        "bookie": "Pinnacle",
-       "books": {}
+       "books": {
+        "Bet365": 1.91
+       }
       },
       "under": {
-       "odd": 1.75,
-       "bookie": "Betano",
-       "books": {}
+       "odd": 1.8,
+       "bookie": "Bet365",
+       "books": {
+        "Bet365": 1.8
+       }
       }
      },
      "5.5": {
       "over": {
-       "odd": 2.85,
-       "bookie": "Betano",
+       "odd": 3.14,
+       "bookie": "Pinnacle",
        "books": {}
       },
       "under": {
@@ -4731,9 +4731,9 @@
    "call_reason": "",
    "low_data": false,
    "market": {
-    "home": 59.9,
-    "draw": 21.3,
-    "away": 18.9
+    "home": 58.7,
+    "draw": 21.5,
+    "away": 19.8
    },
    "injury_effect": {
     "home": {
@@ -4742,21 +4742,20 @@
      "key_out": []
     },
     "away": {
-     "goals_lost_pct": 10.5,
-     "defence_hit_pct": 4.0,
+     "goals_lost_pct": 10.0,
+     "defence_hit_pct": 0.0,
      "key_out": [
-      "João Pedro",
-      "M. Lacroix"
+      "João Pedro"
      ]
     }
    },
-   "home_pct": 66.1,
-   "draw_pct": 19.4,
-   "away_pct": 14.6,
-   "xg_home": 2.37,
-   "xg_away": 1.05,
-   "over25": 66.5,
-   "btts": 59.6,
+   "home_pct": 64.2,
+   "draw_pct": 20.2,
+   "away_pct": 15.5,
+   "xg_home": 2.28,
+   "xg_away": 1.06,
+   "over25": 64.8,
+   "btts": 59.3,
    "cards5": 44.9,
    "cards": {
     "exp": 4.44,
@@ -5689,10 +5688,10 @@
        "as": 2,
        "ap": 11,
        "price": {
-        "odd": 3.0,
+        "odd": 3.1,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.0
+         "Bet365": 3.1
         }
        }
       }
@@ -5794,10 +5793,10 @@
        "as": 3,
        "ap": 14,
        "price": {
-        "odd": 3.25,
+        "odd": 3.2,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.25
+         "Bet365": 3.2
         }
        }
       }
@@ -5826,10 +5825,10 @@
        "rc": 0,
        "ap": 14,
        "price": {
-        "odd": 3.1,
+        "odd": 3.0,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.1
+         "Bet365": 3.0
         }
        }
       }
@@ -5908,12 +5907,6 @@
       "name": "Joao Pedro",
       "type": "Missing Fixture",
       "reason": "Thigh Injury"
-     },
-     {
-      "id": 20995,
-      "name": "M. Lacroix",
-      "type": "Missing Fixture",
-      "reason": "Muscle Injury"
      }
     ]
    },
@@ -6229,51 +6222,51 @@
    ],
    "odds": {
     "home": {
-     "odd": 1.62,
+     "odd": 1.65,
      "bookie": "Betfair",
      "books": {
-      "William Hill": 1.55,
-      "Bet365": 1.6,
-      "Betfair": 1.62,
-      "BetVictor": 1.53
+      "William Hill": 1.57,
+      "Bet365": 1.62,
+      "Betfair": 1.65,
+      "BetVictor": 1.57
      }
     },
     "draw": {
-     "odd": 4.72,
-     "bookie": "Pinnacle",
+     "odd": 4.62,
+     "bookie": "1xBet",
      "books": {
-      "William Hill": 4.4,
-      "Bet365": 4.33,
+      "William Hill": 4.2,
+      "Bet365": 4.5,
       "Betfair": 4.5,
-      "BetVictor": 4.5
+      "BetVictor": 4.33
      }
     },
     "away": {
-     "odd": 5.55,
+     "odd": 5.28,
      "bookie": "1xBet",
      "books": {
-      "William Hill": 5.0,
-      "Bet365": 5.0,
-      "Betfair": 5.0,
-      "BetVictor": 5.0
+      "William Hill": 4.75,
+      "Bet365": 4.75,
+      "Betfair": 4.75,
+      "BetVictor": 4.8
      }
     },
     "over25": {
-     "odd": 1.45,
+     "odd": 1.47,
      "bookie": "Betano",
      "books": {
       "Bet365": 1.44,
       "Betfair": 1.4,
-      "BetVictor": 1.41
+      "BetVictor": 1.43
      }
     },
     "under25": {
-     "odd": 2.85,
-     "bookie": "Betano",
+     "odd": 2.8,
+     "bookie": "Betfair",
      "books": {
       "Bet365": 2.75,
       "Betfair": 2.8,
-      "BetVictor": 2.61
+      "BetVictor": 2.56
      }
     },
     "btts_yes": {
@@ -6282,25 +6275,25 @@
      "books": {
       "William Hill": 1.44,
       "Bet365": 1.5,
-      "Betfair": 1.47,
+      "Betfair": 1.5,
       "BetVictor": 1.45
      }
     },
     "btts_no": {
-     "odd": 2.63,
-     "bookie": "Betfair",
+     "odd": 2.62,
+     "bookie": "William Hill",
      "books": {
       "William Hill": 2.62,
       "Bet365": 2.5,
-      "Betfair": 2.63,
+      "Betfair": 2.6,
       "BetVictor": 2.5
      }
     },
     "cards_over45": {
-     "odd": 2.41,
-     "bookie": "Pinnacle",
+     "odd": 2.25,
+     "bookie": "Betano",
      "books": {
-      "Bet365": 2.1
+      "Bet365": 2.2
      }
     },
     "cards": {
@@ -6323,24 +6316,24 @@
        "books": {}
       },
       "under": {
-       "odd": 2.3,
+       "odd": 2.44,
        "bookie": "Pinnacle",
        "books": {}
       }
      },
      "4.5": {
       "over": {
-       "odd": 2.41,
-       "bookie": "Pinnacle",
+       "odd": 2.25,
+       "bookie": "Betano",
        "books": {
-        "Bet365": 2.1
+        "Bet365": 2.2
        }
       },
       "under": {
-       "odd": 1.67,
-       "bookie": "Bet365",
+       "odd": 1.65,
+       "bookie": "Pinnacle",
        "books": {
-        "Bet365": 1.67
+        "Bet365": 1.62
        }
       }
      },
@@ -6377,16 +6370,16 @@
    "round": "Regular Season - 15",
    "home": "Arsenal",
    "away": "Bournemouth",
-   "referee": "",
-   "ref_cards": null,
-   "ref_games": null,
+   "referee": "A. Madley",
+   "ref_cards": 3.73,
+   "ref_games": 49,
    "pick": "Home",
    "model_pick": "Home",
    "call_reason": "",
    "low_data": false,
    "market": {
-    "home": 59.0,
-    "draw": 23.5,
+    "home": 58.5,
+    "draw": 24.0,
     "away": 17.5
    },
    "injury_effect": {
@@ -6410,17 +6403,17 @@
    "xg_away": 0.77,
    "over25": 42.1,
    "btts": 43.7,
-   "cards5": 39.6,
+   "cards5": 37.0,
    "cards": {
-    "exp": 4.14,
-    "home": 1.69,
-    "away": 2.45,
+    "exp": 4.0,
+    "home": 1.63,
+    "away": 2.36,
     "over": {
-     "2.5": 75.7,
-     "3.5": 57.6,
-     "4.5": 39.6,
-     "5.5": 24.8,
-     "6.5": 14.2
+     "2.5": 73.8,
+     "3.5": 55.1,
+     "4.5": 37.0,
+     "5.5": 22.6,
+     "6.5": 12.7
     }
    },
    "form": {
@@ -7443,10 +7436,10 @@
        "as": 0,
        "ap": 11,
        "price": {
-        "odd": 3.75,
+        "odd": 3.5,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.75
+         "Bet365": 3.5
         }
        }
       }
@@ -7455,7 +7448,7 @@
       {
        "id": 136723,
        "name": "N. Madueke",
-       "p": 18.8,
+       "p": 17.4,
        "yc": 3,
        "rc": 0,
        "ap": 11,
@@ -7470,7 +7463,7 @@
       {
        "id": 38746,
        "name": "J. Timber",
-       "p": 15.7,
+       "p": 14.5,
        "yc": 2,
        "rc": 0,
        "ap": 10,
@@ -7533,10 +7526,10 @@
        "as": 1,
        "ap": 14,
        "price": {
-        "odd": 5.0,
+        "odd": 5.5,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 5.0
+         "Bet365": 5.5
         }
        }
       },
@@ -7560,7 +7553,7 @@
       {
        "id": 331832,
        "name": "António Silva",
-       "p": 22.9,
+       "p": 21.2,
        "yc": 4,
        "rc": 0,
        "ap": 14,
@@ -7575,15 +7568,15 @@
       {
        "id": 304853,
        "name": "A. Scott",
-       "p": 22.9,
+       "p": 21.1,
        "yc": 3,
        "rc": 0,
        "ap": 9,
        "price": {
-        "odd": 2.5,
+        "odd": 2.6,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 2.5
+         "Bet365": 2.6
         }
        }
       }
@@ -7636,12 +7629,6 @@
       "name": "B. Saka",
       "type": "Missing Fixture",
       "reason": "Thigh Injury"
-     },
-     {
-      "id": 47315,
-      "name": "M. Zubimendi",
-      "type": "Missing Fixture",
-      "reason": "Muscle Injury"
      }
     ],
     "away": [
@@ -7989,82 +7976,82 @@
    ],
    "odds": {
     "home": {
-     "odd": 1.64,
+     "odd": 1.69,
      "bookie": "1xBet",
      "books": {
-      "William Hill": 1.6,
-      "Bet365": 1.6,
-      "Betfair": 1.57,
-      "BetVictor": 1.55
+      "William Hill": 1.62,
+      "Bet365": 1.62,
+      "Betfair": 1.62,
+      "BetVictor": 1.57
      }
     },
     "draw": {
-     "odd": 4.26,
+     "odd": 4.16,
      "bookie": "1xBet",
      "books": {
-      "William Hill": 3.9,
-      "Bet365": 4.0,
+      "William Hill": 3.8,
+      "Bet365": 3.9,
       "Betfair": 4.0,
       "BetVictor": 4.0
      }
     },
     "away": {
-     "odd": 5.8,
-     "bookie": "1xBet",
+     "odd": 5.75,
+     "bookie": "Bet365",
      "books": {
       "William Hill": 5.0,
       "Bet365": 5.75,
-      "Betfair": 5.0,
-      "BetVictor": 5.5
+      "Betfair": 5.5,
+      "BetVictor": 5.25
      }
     },
     "over25": {
-     "odd": 1.81,
+     "odd": 1.88,
      "bookie": "1xBet",
      "books": {
       "Bet365": 1.8,
-      "Betfair": 1.73,
-      "BetVictor": 1.71
+      "Betfair": 1.75,
+      "BetVictor": 1.73
      }
     },
     "under25": {
-     "odd": 2.15,
-     "bookie": "1xBet",
+     "odd": 2.08,
+     "bookie": "Pinnacle",
      "books": {
       "Bet365": 2.0,
-      "Betfair": 2.0,
-      "BetVictor": 1.98
-     }
-    },
-    "btts_yes": {
-     "odd": 1.82,
-     "bookie": "Betano",
-     "books": {
-      "William Hill": 1.73,
-      "Bet365": 1.8,
-      "Betfair": 1.8,
-      "BetVictor": 1.75
-     }
-    },
-    "btts_no": {
-     "odd": 2.0,
-     "bookie": "William Hill",
-     "books": {
-      "William Hill": 2.0,
-      "Bet365": 1.95,
       "Betfair": 2.0,
       "BetVictor": 1.95
      }
     },
+    "btts_yes": {
+     "odd": 1.8,
+     "bookie": "Bet365",
+     "books": {
+      "William Hill": 1.73,
+      "Bet365": 1.8,
+      "Betfair": 1.75,
+      "BetVictor": 1.75
+     }
+    },
+    "btts_no": {
+     "odd": 2.05,
+     "bookie": "Betfair",
+     "books": {
+      "William Hill": 2.0,
+      "Bet365": 1.95,
+      "Betfair": 2.05,
+      "BetVictor": 1.95
+     }
+    },
     "cards_over45": {
-     "odd": 2.77,
+     "odd": 2.79,
      "bookie": "Pinnacle",
      "books": {}
     },
     "cards": {
      "2.5": {
       "over": {
-       "odd": 1.34,
+       "odd": 1.33,
        "bookie": "Pinnacle",
        "books": {}
       },
@@ -8092,7 +8079,7 @@
      },
      "4.5": {
       "over": {
-       "odd": 2.77,
+       "odd": 2.79,
        "bookie": "Pinnacle",
        "books": {}
       },
@@ -8135,17 +8122,17 @@
    "round": "Regular Season - 15",
    "home": "Brighton",
    "away": "Everton",
-   "referee": "",
-   "ref_cards": null,
-   "ref_games": null,
+   "referee": "D. England",
+   "ref_cards": 4.43,
+   "ref_games": 51,
    "pick": "Home",
    "model_pick": "Home",
    "call_reason": "",
    "low_data": false,
    "market": {
-    "home": 57.4,
-    "draw": 23.7,
-    "away": 19.0
+    "home": 55.7,
+    "draw": 24.5,
+    "away": 19.9
    },
    "injury_effect": {
     "home": {
@@ -8168,17 +8155,17 @@
    "xg_away": 0.84,
    "over25": 43.2,
    "btts": 45.9,
-   "cards5": 36.1,
+   "cards5": 37.8,
    "cards": {
-    "exp": 3.95,
-    "home": 2.11,
-    "away": 1.83,
+    "exp": 4.04,
+    "home": 2.17,
+    "away": 1.88,
     "over": {
-     "2.5": 73.0,
-     "3.5": 54.1,
-     "4.5": 36.1,
-     "5.5": 21.8,
-     "6.5": 12.1
+     "2.5": 74.4,
+     "3.5": 55.9,
+     "4.5": 37.8,
+     "5.5": 23.3,
+     "6.5": 13.2
     }
    },
    "form": {
@@ -9149,10 +9136,10 @@
        "as": 0,
        "ap": 13,
        "price": {
-        "odd": 4.5,
+        "odd": 4.33,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 4.5
+         "Bet365": 4.33
         }
        }
       }
@@ -9161,7 +9148,7 @@
       {
        "id": 22160,
        "name": "O. Boscagli",
-       "p": 28.7,
+       "p": 30.1,
        "yc": 5,
        "rc": 0,
        "ap": 12,
@@ -9176,7 +9163,7 @@
       {
        "id": 64003,
        "name": "P. Struijk",
-       "p": 23.7,
+       "p": 24.9,
        "yc": 2,
        "rc": 1,
        "ap": 7,
@@ -9239,10 +9226,10 @@
        "as": 2,
        "ap": 14,
        "price": {
-        "odd": 3.1,
+        "odd": 2.88,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.1
+         "Bet365": 2.88
         }
        }
       },
@@ -9266,7 +9253,7 @@
       {
        "id": 2165,
        "name": "V. Mykolenko",
-       "p": 24.0,
+       "p": 25.2,
        "yc": 4,
        "rc": 0,
        "ap": 13,
@@ -9281,7 +9268,7 @@
       {
        "id": 895,
        "name": "J. Garner",
-       "p": 22.4,
+       "p": 23.6,
        "yc": 4,
        "rc": 0,
        "ap": 14,
@@ -9699,75 +9686,75 @@
    ],
    "odds": {
     "home": {
-     "odd": 1.68,
-     "bookie": "Pinnacle",
+     "odd": 1.75,
+     "bookie": "Betano",
      "books": {
       "William Hill": 1.67,
-      "Bet365": 1.65,
-      "Betfair": 1.62,
-      "BetVictor": 1.62
+      "Bet365": 1.73,
+      "Betfair": 1.7,
+      "BetVictor": 1.67
      }
     },
     "draw": {
-     "odd": 4.26,
+     "odd": 4.21,
      "bookie": "1xBet",
      "books": {
-      "William Hill": 3.9,
-      "Bet365": 4.0,
-      "Betfair": 4.0,
-      "BetVictor": 4.0
+      "William Hill": 3.8,
+      "Bet365": 3.8,
+      "Betfair": 3.9,
+      "BetVictor": 3.9
      }
     },
     "away": {
-     "odd": 5.34,
+     "odd": 5.03,
      "bookie": "1xBet",
      "books": {
-      "William Hill": 4.8,
-      "Bet365": 5.25,
+      "William Hill": 4.6,
+      "Bet365": 4.75,
       "Betfair": 5.0,
-      "BetVictor": 4.8
+      "BetVictor": 4.6
      }
     },
     "over25": {
-     "odd": 1.77,
+     "odd": 1.79,
      "bookie": "1xBet",
      "books": {
       "Bet365": 1.73,
-      "Betfair": 1.65,
+      "Betfair": 1.73,
       "BetVictor": 1.66
      }
     },
     "under25": {
-     "odd": 2.22,
-     "bookie": "1xBet",
+     "odd": 2.2,
+     "bookie": "Pinnacle",
      "books": {
       "Bet365": 2.1,
-      "Betfair": 2.1,
+      "Betfair": 2.05,
       "BetVictor": 2.05
      }
     },
     "btts_yes": {
-     "odd": 1.73,
-     "bookie": "Betfair",
+     "odd": 1.7,
+     "bookie": "William Hill",
      "books": {
       "William Hill": 1.7,
-      "Bet365": 1.7,
-      "Betfair": 1.73,
-      "BetVictor": 1.67
+      "Bet365": 1.67,
+      "Betfair": 1.67,
+      "BetVictor": 1.65
      }
     },
     "btts_no": {
-     "odd": 2.1,
+     "odd": 2.15,
      "bookie": "Betfair",
      "books": {
       "William Hill": 2.05,
-      "Bet365": 2.05,
-      "Betfair": 2.1,
-      "BetVictor": 2.05
+      "Bet365": 2.1,
+      "Betfair": 2.15,
+      "BetVictor": 2.1
      }
     },
     "cards_over45": {
-     "odd": 2.43,
+     "odd": 2.33,
      "bookie": "Pinnacle",
      "books": {
       "Bet365": 2.1
@@ -9795,8 +9782,8 @@
        }
       },
       "under": {
-       "odd": 2.27,
-       "bookie": "Betano",
+       "odd": 2.31,
+       "bookie": "Pinnacle",
        "books": {
         "Bet365": 2.1
        }
@@ -9804,7 +9791,7 @@
      },
      "4.5": {
       "over": {
-       "odd": 2.43,
+       "odd": 2.33,
        "bookie": "Pinnacle",
        "books": {
         "Bet365": 2.1
@@ -9851,52 +9838,53 @@
    "round": "Regular Season - 15",
    "home": "Sunderland",
    "away": "Nottingham Forest",
-   "referee": "",
-   "ref_cards": null,
-   "ref_games": null,
+   "referee": "R. Jones",
+   "ref_cards": 4.21,
+   "ref_games": 48,
    "pick": "Away",
    "model_pick": "Away",
    "call_reason": "",
    "low_data": false,
    "market": {
-    "home": 30.1,
-    "draw": 30.7,
-    "away": 39.2
+    "home": 25.4,
+    "draw": 30.3,
+    "away": 44.3
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 17.3,
+     "goals_lost_pct": 8.5,
      "defence_hit_pct": 4.0,
      "key_out": [
-      "B. Brobbey",
       "E. Le Fée",
       "T. Meunier"
      ]
     },
     "away": {
-     "goals_lost_pct": 2.5,
+     "goals_lost_pct": 5.0,
      "defence_hit_pct": 0.0,
-     "key_out": []
+     "key_out": [
+      "Igor Jesus"
+     ]
     }
    },
-   "home_pct": 25.6,
-   "draw_pct": 33.8,
-   "away_pct": 40.6,
-   "xg_home": 0.8,
-   "xg_away": 1.08,
-   "over25": 28.9,
-   "btts": 37.3,
-   "cards5": 38.2,
+   "home_pct": 28.8,
+   "draw_pct": 33.5,
+   "away_pct": 37.7,
+   "xg_home": 0.88,
+   "xg_away": 1.05,
+   "over25": 30.4,
+   "btts": 39.1,
+   "cards5": 38.5,
    "cards": {
-    "exp": 4.06,
-    "home": 2.26,
-    "away": 1.8,
+    "exp": 4.08,
+    "home": 2.27,
+    "away": 1.81,
     "over": {
-     "2.5": 74.6,
-     "3.5": 56.2,
-     "4.5": 38.2,
-     "5.5": 23.6,
-     "6.5": 13.3
+     "2.5": 74.9,
+     "3.5": 56.5,
+     "4.5": 38.5,
+     "5.5": 23.9,
+     "6.5": 13.6
     }
    },
    "form": {
@@ -10756,6 +10744,21 @@
     "home": {
      "scorers": [
       {
+       "id": 38750,
+       "name": "B. Brobbey",
+       "p": 26.4,
+       "gl": 3,
+       "as": 0,
+       "ap": 8,
+       "price": {
+        "odd": 4.0,
+        "bookie": "Bet365",
+        "books": {
+         "Bet365": 4.0
+        }
+       }
+      },
+      {
        "id": 84087,
        "name": "W. Isidor",
        "p": 13.9,
@@ -10763,25 +10766,10 @@
        "as": 0,
        "ap": 12,
        "price": {
-        "odd": 3.4,
+        "odd": 4.0,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.4
-        }
-       }
-      },
-      {
-       "id": 336659,
-       "name": "C. Talbi",
-       "p": 8.7,
-       "gl": 0,
-       "as": 0,
-       "ap": 8,
-       "price": {
-        "odd": 5.5,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 5.5
+         "Bet365": 4.0
         }
        }
       }
@@ -10790,7 +10778,7 @@
       {
        "id": 25287,
        "name": "K. Danso",
-       "p": 20.7,
+       "p": 21.0,
        "yc": 1,
        "rc": 1,
        "ap": 7,
@@ -10805,7 +10793,7 @@
       {
        "id": 22225,
        "name": "Reinildo",
-       "p": 19.4,
+       "p": 19.6,
        "yc": 3,
        "rc": 0,
        "ap": 13,
@@ -10818,6 +10806,14 @@
       "sot": 4
      },
      "cap": [
+      {
+       "id": 38750,
+       "name": "B. Brobbey",
+       "pos": "Attacker",
+       "g": 26.4,
+       "a": 4.4,
+       "inv": 29.6
+      },
       {
        "id": 84087,
        "name": "W. Isidor",
@@ -10841,14 +10837,6 @@
        "g": 7.4,
        "a": 7.1,
        "inv": 14.0
-      },
-      {
-       "id": 336659,
-       "name": "C. Talbi",
-       "pos": "Attacker",
-       "g": 8.7,
-       "a": 3.9,
-       "inv": 12.3
       }
      ]
     },
@@ -10862,10 +10850,10 @@
        "as": 4,
        "ap": 13,
        "price": {
-        "odd": 3.4,
+        "odd": 3.5,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.4
+         "Bet365": 3.5
         }
        }
       },
@@ -10877,10 +10865,10 @@
        "as": 0,
        "ap": 12,
        "price": {
-        "odd": 3.4,
+        "odd": 3.5,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.4
+         "Bet365": 3.5
         }
        }
       }
@@ -10889,7 +10877,7 @@
       {
        "id": 161948,
        "name": "L. Delap",
-       "p": 27.6,
+       "p": 27.9,
        "yc": 5,
        "rc": 0,
        "ap": 12,
@@ -10904,7 +10892,7 @@
       {
        "id": 2771,
        "name": "O. Aina",
-       "p": 25.2,
+       "p": 25.5,
        "yc": 3,
        "rc": 0,
        "ap": 7,
@@ -10967,18 +10955,6 @@
       "reason": "Muscle Injury"
      },
      {
-      "id": 38750,
-      "name": "B. Brobbey",
-      "type": "Missing Fixture",
-      "reason": "Muscle Injury"
-     },
-     {
-      "id": 327631,
-      "name": "H. Diarra",
-      "type": "Missing Fixture",
-      "reason": "Muscle Injury"
-     },
-     {
       "id": 20638,
       "name": "E. Le Fee",
       "type": "Missing Fixture",
@@ -11012,7 +10988,7 @@
       "id": 365331,
       "name": "N. Sadiki",
       "type": "Questionable",
-      "reason": "Injury"
+      "reason": "Calf Injury"
      }
     ],
     "away": [
@@ -11033,6 +11009,12 @@
       "name": "N. Savona",
       "type": "Missing Fixture",
       "reason": "Knee Injury"
+     },
+     {
+      "id": 9366,
+      "name": "Igor Jesus",
+      "type": "Questionable",
+      "reason": "Illness"
      }
     ]
    },
@@ -11232,71 +11214,71 @@
    ],
    "odds": {
     "home": {
-     "odd": 3.27,
+     "odd": 3.86,
      "bookie": "Pinnacle",
      "books": {
-      "William Hill": 3.1,
-      "Bet365": 3.25,
-      "Betfair": 3.1,
-      "BetVictor": 3.0
+      "William Hill": 3.6,
+      "Bet365": 3.8,
+      "Betfair": 3.8,
+      "BetVictor": 3.6
      }
     },
     "draw": {
-     "odd": 3.22,
+     "odd": 3.31,
      "bookie": "1xBet",
      "books": {
       "William Hill": 3.0,
       "Bet365": 3.1,
-      "Betfair": 3.0,
-      "BetVictor": 3.1
+      "Betfair": 3.2,
+      "BetVictor": 3.13
      }
     },
     "away": {
-     "odd": 2.51,
+     "odd": 2.2,
      "bookie": "1xBet",
      "books": {
-      "William Hill": 2.4,
-      "Bet365": 2.38,
-      "Betfair": 2.4,
-      "BetVictor": 2.38
+      "William Hill": 2.1,
+      "Bet365": 2.15,
+      "Betfair": 2.15,
+      "BetVictor": 2.1
      }
     },
     "over25": {
-     "odd": 2.46,
-     "bookie": "1xBet",
+     "odd": 2.48,
+     "bookie": "Pinnacle",
      "books": {
-      "Bet365": 2.3,
-      "Betfair": 2.25,
-      "BetVictor": 2.24
+      "Bet365": 2.38,
+      "Betfair": 2.3,
+      "BetVictor": 2.25
      }
     },
     "under25": {
-     "odd": 1.64,
+     "odd": 1.66,
      "bookie": "1xBet",
      "books": {
-      "Bet365": 1.62,
+      "Bet365": 1.57,
       "Betfair": 1.57,
       "BetVictor": 1.55
      }
     },
     "btts_yes": {
-     "odd": 1.95,
+     "odd": 2.0,
      "bookie": "Bet365",
      "books": {
-      "William Hill": 1.91,
-      "Bet365": 1.95,
+      "William Hill": 1.95,
+      "Bet365": 2.0,
       "Betfair": 1.9,
-      "BetVictor": 1.95
+      "BetVictor": 2.0
      }
     },
     "btts_no": {
-     "odd": 1.91,
-     "bookie": "William Hill",
+     "odd": 1.87,
+     "bookie": "Betfair",
      "books": {
-      "William Hill": 1.91,
-      "Bet365": 1.8,
+      "William Hill": 1.8,
+      "Bet365": 1.75,
       "Betfair": 1.87,
-      "BetVictor": 1.75
+      "BetVictor": 1.7
      }
     },
     "cards_over45": {
@@ -11326,7 +11308,7 @@
        "books": {}
       },
       "under": {
-       "odd": 2.61,
+       "odd": 2.47,
        "bookie": "Pinnacle",
        "books": {}
       }
@@ -11340,8 +11322,8 @@
        }
       },
       "under": {
-       "odd": 1.76,
-       "bookie": "Pinnacle",
+       "odd": 1.73,
+       "bookie": "Bet365",
        "books": {
         "Bet365": 1.73
        }
@@ -11388,13 +11370,13 @@
    "call_reason": "",
    "low_data": true,
    "market": {
-    "home": 26.4,
-    "draw": 26.1,
-    "away": 47.6
+    "home": 25.9,
+    "draw": 26.0,
+    "away": 48.1
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 5.2,
+     "goals_lost_pct": 4.8,
      "defence_hit_pct": 0.0,
      "key_out": [
       "T. Awoniyi"
@@ -11406,13 +11388,13 @@
      "key_out": []
     }
    },
-   "home_pct": 26.1,
+   "home_pct": 26.2,
    "draw_pct": 23.7,
-   "away_pct": 50.2,
+   "away_pct": 50.1,
    "xg_home": 1.36,
    "xg_away": 1.94,
-   "over25": 63.9,
-   "btts": 64.3,
+   "over25": 64.0,
+   "btts": 64.4,
    "cards5": 32.9,
    "cards": {
     "exp": 3.77,
@@ -12338,10 +12320,10 @@
        "rc": 0,
        "ap": 10,
        "price": {
-        "odd": 3.25,
+        "odd": 3.1,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.25
+         "Bet365": 3.1
         }
        }
       },
@@ -12353,10 +12335,10 @@
        "rc": 0,
        "ap": 12,
        "price": {
-        "odd": 4.75,
+        "odd": 4.5,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 4.75
+         "Bet365": 4.5
         }
        }
       }
@@ -12443,10 +12425,10 @@
        "rc": 0,
        "ap": 11,
        "price": {
-        "odd": 4.0,
+        "odd": 3.75,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 4.0
+         "Bet365": 3.75
         }
        }
       },
@@ -12458,10 +12440,10 @@
        "rc": 1,
        "ap": 10,
        "price": {
-        "odd": 3.6,
+        "odd": 3.5,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.6
+         "Bet365": 3.5
         }
        }
       }
@@ -12510,12 +12492,6 @@
    "injuries": {
     "home": [
      {
-      "id": 162414,
-      "name": "A. Amenda",
-      "type": "Missing Fixture",
-      "reason": "Calf Injury"
-     },
-     {
       "id": 8598,
       "name": "T. Awoniyi",
       "type": "Missing Fixture",
@@ -12528,22 +12504,10 @@
       "reason": "Ankle Injury"
      },
      {
-      "id": 17714,
-      "name": "L. Woolfenden",
-      "type": "Missing Fixture",
-      "reason": "Knee Injury"
-     },
-     {
       "id": 427,
       "name": "H. Wright",
       "type": "Missing Fixture",
       "reason": "Muscle Injury"
-     },
-     {
-      "id": 475575,
-      "name": "C. Yirenkyi",
-      "type": "Questionable",
-      "reason": "Ankle Injury"
      }
     ],
     "away": [
@@ -12552,12 +12516,6 @@
       "name": "A. Onana",
       "type": "Missing Fixture",
       "reason": "Knee Injury - ACL"
-     },
-     {
-      "id": 162012,
-      "name": "M. Ruggeri",
-      "type": "Missing Fixture",
-      "reason": "Muscle Injury"
      }
     ]
    },
@@ -12565,38 +12523,38 @@
    "previous": [],
    "odds": {
     "home": {
-     "odd": 3.94,
+     "odd": 4.02,
      "bookie": "Pinnacle",
      "books": {
-      "William Hill": 3.5,
-      "Bet365": 3.6,
-      "Betfair": 3.75,
-      "BetVictor": 3.4
+      "William Hill": 3.4,
+      "Bet365": 3.75,
+      "Betfair": 3.9,
+      "BetVictor": 3.5
      }
     },
     "draw": {
-     "odd": 3.82,
-     "bookie": "1xBet",
+     "odd": 3.7,
+     "bookie": "William Hill",
      "books": {
-      "William Hill": 3.5,
-      "Bet365": 3.8,
-      "Betfair": 3.4,
+      "William Hill": 3.7,
+      "Bet365": 3.6,
+      "Betfair": 3.5,
       "BetVictor": 3.7
      }
     },
     "away": {
-     "odd": 2.06,
-     "bookie": "Pinnacle",
+     "odd": 2.1,
+     "bookie": "1xBet",
      "books": {
-      "William Hill": 2.0,
+      "William Hill": 1.95,
       "Bet365": 1.95,
       "Betfair": 2.0,
-      "BetVictor": 1.95
+      "BetVictor": 1.93
      }
     },
     "over25": {
-     "odd": 1.68,
-     "bookie": "Pinnacle",
+     "odd": 1.69,
+     "bookie": "1xBet",
      "books": {
       "Bet365": 1.62,
       "Betfair": 1.57,
@@ -12604,20 +12562,20 @@
      }
     },
     "under25": {
-     "odd": 2.4,
-     "bookie": "1xBet",
+     "odd": 2.37,
+     "bookie": "Pinnacle",
      "books": {
       "Bet365": 2.3,
-      "Betfair": 2.25,
-      "BetVictor": 2.18
+      "Betfair": 2.3,
+      "BetVictor": 2.19
      }
     },
     "btts_yes": {
-     "odd": 1.57,
-     "bookie": "Bet365",
+     "odd": 1.53,
+     "bookie": "William Hill",
      "books": {
       "William Hill": 1.53,
-      "Bet365": 1.57,
+      "Bet365": 1.53,
       "Betfair": 1.47,
       "BetVictor": 1.5
      }
@@ -12627,25 +12585,25 @@
      "bookie": "Betfair",
      "books": {
       "William Hill": 2.38,
-      "Bet365": 2.25,
+      "Bet365": 2.38,
       "Betfair": 2.63,
       "BetVictor": 2.4
      }
     },
     "cards_over45": {
-     "odd": 2.42,
+     "odd": 2.39,
      "bookie": "Pinnacle",
      "books": {}
     },
     "cards": {
      "2.5": {
       "over": {
-       "odd": 1.25,
+       "odd": 1.29,
        "bookie": "Betano",
        "books": {}
       },
       "under": {
-       "odd": 3.7,
+       "odd": 3.4,
        "bookie": "Betano",
        "books": {}
       }
@@ -12659,8 +12617,8 @@
        }
       },
       "under": {
-       "odd": 2.35,
-       "bookie": "Betano",
+       "odd": 2.26,
+       "bookie": "Pinnacle",
        "books": {
         "Bet365": 2.0
        }
@@ -12668,36 +12626,36 @@
      },
      "4.5": {
       "over": {
-       "odd": 2.42,
+       "odd": 2.39,
        "bookie": "Pinnacle",
        "books": {}
       },
       "under": {
-       "odd": 1.7,
+       "odd": 1.6,
        "bookie": "Betano",
        "books": {}
       }
      },
      "5.5": {
       "over": {
-       "odd": 2.95,
+       "odd": 3.25,
        "bookie": "Betano",
        "books": {}
       },
       "under": {
-       "odd": 1.36,
+       "odd": 1.31,
        "bookie": "Betano",
        "books": {}
       }
      },
      "6.5": {
       "over": {
-       "odd": 4.35,
+       "odd": 4.8,
        "bookie": "Betano",
        "books": {}
       },
       "under": {
-       "odd": 1.19,
+       "odd": 1.16,
        "bookie": "Betano",
        "books": {}
       }
@@ -12719,9 +12677,9 @@
    "call_reason": "",
    "low_data": false,
    "market": {
-    "home": 28.7,
-    "draw": 25.0,
-    "away": 46.3
+    "home": 30.8,
+    "draw": 25.2,
+    "away": 44.0
    },
    "injury_effect": {
     "home": {
@@ -13708,10 +13666,10 @@
        "as": 0,
        "ap": 6,
        "price": {
-        "odd": 2.3,
+        "odd": 2.25,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 2.3
+         "Bet365": 2.25
         }
        }
       },
@@ -13740,10 +13698,10 @@
        "rc": 0,
        "ap": 13,
        "price": {
-        "odd": 4.0,
+        "odd": 3.75,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 4.0
+         "Bet365": 3.75
         }
        }
       },
@@ -13755,10 +13713,10 @@
        "rc": 0,
        "ap": 14,
        "price": {
-        "odd": 4.5,
+        "odd": 4.33,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 4.5
+         "Bet365": 4.33
         }
        }
       }
@@ -13845,10 +13803,10 @@
        "rc": 0,
        "ap": 13,
        "price": {
-        "odd": 3.4,
+        "odd": 3.25,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.4
+         "Bet365": 3.25
         }
        }
       },
@@ -13860,10 +13818,10 @@
        "rc": 0,
        "ap": 9,
        "price": {
-        "odd": 3.2,
+        "odd": 3.1,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.2
+         "Bet365": 3.1
         }
        }
       }
@@ -13927,7 +13885,7 @@
       "id": 2032,
       "name": "J. Larsen",
       "type": "Questionable",
-      "reason": "Injury"
+      "reason": "Ankle Injury"
      },
      {
       "id": 182201,
@@ -14321,13 +14279,13 @@
    ],
    "odds": {
     "home": {
-     "odd": 3.4,
-     "bookie": "Bet365",
+     "odd": 3.22,
+     "bookie": "1xBet",
      "books": {
-      "William Hill": 3.2,
-      "Bet365": 3.4,
-      "Betfair": 3.2,
-      "BetVictor": 3.25
+      "William Hill": 3.0,
+      "Bet365": 3.1,
+      "Betfair": 3.1,
+      "BetVictor": 3.0
      }
     },
     "draw": {
@@ -14335,61 +14293,61 @@
      "bookie": "Pinnacle",
      "books": {
       "William Hill": 3.6,
-      "Bet365": 3.9,
+      "Bet365": 3.8,
       "Betfair": 3.75,
       "BetVictor": 3.75
      }
     },
     "away": {
-     "odd": 2.17,
+     "odd": 2.22,
      "bookie": "1xBet",
      "books": {
-      "William Hill": 2.05,
-      "Bet365": 2.0,
-      "Betfair": 2.05,
-      "BetVictor": 2.0
+      "William Hill": 2.1,
+      "Bet365": 2.15,
+      "Betfair": 2.2,
+      "BetVictor": 2.1
      }
     },
     "over25": {
-     "odd": 1.65,
-     "bookie": "1xBet",
+     "odd": 1.55,
+     "bookie": "Betano",
      "books": {
       "Bet365": 1.53,
       "Betfair": 1.5,
-      "BetVictor": 1.53
+      "BetVictor": 1.5
      }
     },
     "under25": {
-     "odd": 2.53,
+     "odd": 2.59,
      "bookie": "Pinnacle",
      "books": {
       "Bet365": 2.5,
-      "Betfair": 2.4,
-      "BetVictor": 2.29
+      "Betfair": 2.5,
+      "BetVictor": 2.36
      }
     },
     "btts_yes": {
-     "odd": 1.5,
-     "bookie": "William Hill",
+     "odd": 1.47,
+     "bookie": "Betano",
      "books": {
-      "William Hill": 1.5,
-      "Bet365": 1.5,
-      "Betfair": 1.47,
-      "BetVictor": 1.45
+      "William Hill": 1.44,
+      "Bet365": 1.44,
+      "Betfair": 1.4,
+      "BetVictor": 1.44
      }
     },
     "btts_no": {
-     "odd": 2.63,
+     "odd": 2.88,
      "bookie": "Betfair",
      "books": {
-      "William Hill": 2.5,
-      "Bet365": 2.5,
-      "Betfair": 2.63,
-      "BetVictor": 2.5
+      "William Hill": 2.62,
+      "Bet365": 2.62,
+      "Betfair": 2.88,
+      "BetVictor": 2.6
      }
     },
     "cards_over45": {
-     "odd": 2.08,
+     "odd": 2.14,
      "bookie": "Pinnacle",
      "books": {
       "Bet365": 2.0
@@ -14398,38 +14356,38 @@
     "cards": {
      "2.5": {
       "over": {
-       "odd": 1.2,
+       "odd": 1.23,
        "bookie": "Betano",
        "books": {}
       },
       "under": {
-       "odd": 4.2,
+       "odd": 3.95,
        "bookie": "Betano",
        "books": {}
       }
      },
      "3.5": {
       "over": {
-       "odd": 1.47,
+       "odd": 1.5,
        "bookie": "Pinnacle",
        "books": {}
       },
       "under": {
-       "odd": 2.61,
+       "odd": 2.58,
        "bookie": "Pinnacle",
        "books": {}
       }
      },
      "4.5": {
       "over": {
-       "odd": 2.08,
+       "odd": 2.14,
        "bookie": "Pinnacle",
        "books": {
         "Bet365": 2.0
        }
       },
       "under": {
-       "odd": 1.85,
+       "odd": 1.78,
        "bookie": "Betano",
        "books": {
         "Bet365": 1.73
@@ -14443,19 +14401,19 @@
        "books": {}
       },
       "under": {
-       "odd": 1.45,
+       "odd": 1.4,
        "bookie": "Betano",
        "books": {}
       }
      },
      "6.5": {
       "over": {
-       "odd": 3.8,
+       "odd": 4.05,
        "bookie": "Betano",
        "books": {}
       },
       "under": {
-       "odd": 1.24,
+       "odd": 1.21,
        "bookie": "Betano",
        "books": {}
       }
@@ -14477,9 +14435,9 @@
    "call_reason": "",
    "low_data": true,
    "market": {
-    "home": 20.7,
-    "draw": 25.2,
-    "away": 54.1
+    "home": 20.8,
+    "draw": 25.5,
+    "away": 53.7
    },
    "injury_effect": {
     "home": {
@@ -15411,10 +15369,10 @@
        "as": 3,
        "ap": 13,
        "price": {
-        "odd": 3.6,
+        "odd": 3.75,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.6
+         "Bet365": 3.75
         }
        }
       },
@@ -15426,10 +15384,10 @@
        "as": 3,
        "ap": 13,
        "price": {
-        "odd": 4.5,
+        "odd": 5.0,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 4.5
+         "Bet365": 5.0
         }
        }
       }
@@ -15516,10 +15474,10 @@
        "as": 1,
        "ap": 13,
        "price": {
-        "odd": 2.5,
+        "odd": 2.6,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 2.5
+         "Bet365": 2.6
         }
        }
       },
@@ -15627,75 +15585,75 @@
    "previous": [],
    "odds": {
     "home": {
-     "odd": 4.78,
+     "odd": 4.88,
      "bookie": "1xBet",
      "books": {
-      "William Hill": 4.4,
+      "William Hill": 4.33,
       "Bet365": 4.75,
-      "Betfair": 4.5,
+      "Betfair": 4.6,
       "BetVictor": 4.5
      }
     },
     "draw": {
-     "odd": 3.96,
+     "odd": 3.92,
      "bookie": "1xBet",
      "books": {
-      "William Hill": 3.7,
+      "William Hill": 3.6,
       "Bet365": 3.7,
-      "Betfair": 3.75,
-      "BetVictor": 3.75
+      "Betfair": 3.8,
+      "BetVictor": 3.7
      }
     },
     "away": {
      "odd": 1.81,
-     "bookie": "1xBet",
+     "bookie": "Pinnacle",
      "books": {
       "William Hill": 1.75,
-      "Bet365": 1.75,
-      "Betfair": 1.73,
-      "BetVictor": 1.7
+      "Bet365": 1.8,
+      "Betfair": 1.75,
+      "BetVictor": 1.73
      }
     },
     "over25": {
-     "odd": 1.88,
-     "bookie": "Pinnacle",
+     "odd": 1.97,
+     "bookie": "SBO",
      "books": {
-      "Bet365": 1.8,
-      "Betfair": 1.75,
-      "BetVictor": 1.76
+      "Bet365": 1.91,
+      "Betfair": 1.87,
+      "BetVictor": 1.84
      }
     },
     "under25": {
-     "odd": 2.11,
+     "odd": 2.01,
      "bookie": "1xBet",
      "books": {
-      "Bet365": 2.0,
-      "Betfair": 1.95,
-      "BetVictor": 1.91
+      "Bet365": 1.91,
+      "Betfair": 1.87,
+      "BetVictor": 1.83
      }
     },
     "btts_yes": {
-     "odd": 1.75,
-     "bookie": "Bet365",
+     "odd": 1.87,
+     "bookie": "Betfair",
      "books": {
-      "William Hill": 1.7,
-      "Bet365": 1.75,
-      "Betfair": 1.75,
-      "BetVictor": 1.7
+      "William Hill": 1.73,
+      "Bet365": 1.8,
+      "Betfair": 1.87,
+      "BetVictor": 1.78
      }
     },
     "btts_no": {
-     "odd": 2.05,
+     "odd": 2.0,
      "bookie": "William Hill",
      "books": {
-      "William Hill": 2.05,
-      "Bet365": 2.0,
-      "Betfair": 2.05,
-      "BetVictor": 2.0
+      "William Hill": 2.0,
+      "Bet365": 1.95,
+      "Betfair": 1.9,
+      "BetVictor": 1.91
      }
     },
     "cards_over45": {
-     "odd": 2.32,
+     "odd": 2.27,
      "bookie": "Pinnacle",
      "books": {
       "Bet365": 2.2
@@ -15717,18 +15675,18 @@
      "3.5": {
       "over": {
        "odd": 1.6,
-       "bookie": "Pinnacle",
+       "bookie": "Betano",
        "books": {}
       },
       "under": {
-       "odd": 2.32,
+       "odd": 2.36,
        "bookie": "Pinnacle",
        "books": {}
       }
      },
      "4.5": {
       "over": {
-       "odd": 2.32,
+       "odd": 2.27,
        "bookie": "Pinnacle",
        "books": {
         "Bet365": 2.2
