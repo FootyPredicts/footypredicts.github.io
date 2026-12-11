@@ -3,7 +3,7 @@
  "name": "Ligue 1",
  "country": "France",
  "season": 2026,
- "updated": "2026-12-10T20:56:24.395600+00:00",
+ "updated": "2026-12-11T02:33:48.715687+00:00",
  "matches_used": 732,
  "fixtures": [
   {
@@ -4153,7 +4153,7 @@
      {
       "id": 570586,
       "name": "M. Gernigon",
-      "type": "Questionable",
+      "type": "Missing Fixture",
       "reason": "Muscle Injury"
      }
     ],
@@ -6333,11 +6333,9 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.1,
-     "defence_hit_pct": 2.0,
-     "key_out": [
-      "B. Locko"
-     ]
+     "goals_lost_pct": 0.0,
+     "defence_hit_pct": 0.0,
+     "key_out": []
     },
     "away": {
      "goals_lost_pct": 6.8,
@@ -6348,13 +6346,13 @@
      ]
     }
    },
-   "home_pct": 62.6,
+   "home_pct": 63.1,
    "draw_pct": 22.1,
-   "away_pct": 15.2,
+   "away_pct": 14.8,
    "xg_home": 2.03,
-   "xg_away": 0.91,
-   "over25": 56.3,
-   "btts": 52.7,
+   "xg_away": 0.89,
+   "over25": 56.0,
+   "btts": 52.0,
    "cards5": 34.0,
    "cards": {
     "exp": 3.84,
@@ -7437,18 +7435,6 @@
       "name": "M. Diambou",
       "type": "Missing Fixture",
       "reason": "Muscle Injury"
-     },
-     {
-      "id": 498791,
-      "name": "R. Le Guen",
-      "type": "Missing Fixture",
-      "reason": "Broken Leg"
-     },
-     {
-      "id": 274267,
-      "name": "B. Locko",
-      "type": "Questionable",
-      "reason": "Injury"
      }
     ],
     "away": [
@@ -12185,23 +12171,26 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 9.1,
      "defence_hit_pct": 0.0,
      "key_out": []
     },
     "away": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 4.7,
+     "defence_hit_pct": 4.0,
+     "key_out": [
+      "Emerson",
+      "P. Højbjerg"
+     ]
     }
    },
-   "home_pct": 41.7,
-   "draw_pct": 25.7,
+   "home_pct": 40.9,
+   "draw_pct": 26.6,
    "away_pct": 32.5,
-   "xg_home": 1.62,
-   "xg_away": 1.41,
-   "over25": 58.5,
-   "btts": 61.6,
+   "xg_home": 1.54,
+   "xg_away": 1.35,
+   "over25": 55.0,
+   "btts": 59.0,
    "cards5": 39.0,
    "cards": {
     "exp": 4.1,
@@ -13190,20 +13179,20 @@
        "inv": 32.3
       },
       {
-       "id": 66387,
-       "name": "P. Šulc",
-       "pos": "Midfielder",
-       "g": 10.9,
-       "a": 22.7,
-       "inv": 31.2
-      },
-      {
        "id": 396380,
        "name": "Z. Athekame",
        "pos": "Defender",
        "g": 10.1,
        "a": 16.6,
        "inv": 25.1
+      },
+      {
+       "id": 33321,
+       "name": "Keito Nakamura",
+       "pos": "Attacker",
+       "g": 11.9,
+       "a": 9.0,
+       "inv": 19.8
       }
      ]
     },
@@ -13257,13 +13246,19 @@
        }
       },
       {
-       "id": 2735,
-       "name": "P. Højbjerg",
-       "p": 17.4,
+       "id": 354298,
+       "name": "T. Nnadi",
+       "p": 16.0,
        "yc": 2,
        "rc": 0,
        "ap": 10,
-       "price": null
+       "price": {
+        "odd": 3.0,
+        "bookie": "Bet365",
+        "books": {
+         "Bet365": 3.0
+        }
+       }
       }
      ],
      "defender": {
@@ -13297,19 +13292,93 @@
        "inv": 18.3
       },
       {
-       "id": 2284,
-       "name": "Emerson",
+       "id": 1138,
+       "name": "T. Weah",
        "pos": "Defender",
-       "g": 1.5,
-       "a": 14.5,
-       "inv": 15.8
+       "g": 5.0,
+       "a": 8.7,
+       "inv": 13.2
       }
      ]
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 162189,
+      "name": "M. Bidstrup",
+      "type": "Missing Fixture",
+      "reason": "Foot Injury"
+     },
+     {
+      "id": 392671,
+      "name": "L. Diarra",
+      "type": "Missing Fixture",
+      "reason": "Injury"
+     },
+     {
+      "id": 368230,
+      "name": "J. Duranville",
+      "type": "Missing Fixture",
+      "reason": "Inactive"
+     },
+     {
+      "id": 409794,
+      "name": "A. Gomes Rodriguez",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 68,
+      "name": "C. Mata",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 162590,
+      "name": "T. Morton",
+      "type": "Missing Fixture",
+      "reason": "Groin Injury"
+     },
+     {
+      "id": 86,
+      "name": "L. Openda",
+      "type": "Missing Fixture",
+      "reason": "Leg Injury"
+     },
+     {
+      "id": 412049,
+      "name": "M. Ouedraogo",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 66387,
+      "name": "P. Sulc",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 51295,
+      "name": "D. Cornelius",
+      "type": "Missing Fixture",
+      "reason": "Hip Injury"
+     },
+     {
+      "id": 2284,
+      "name": "Emerson",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 2735,
+      "name": "P. Hojbjerg",
+      "type": "Missing Fixture",
+      "reason": "Rest"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [

@@ -3,7 +3,7 @@
  "name": "La Liga",
  "country": "Spain",
  "season": 2026,
- "updated": "2026-12-10T20:55:42.678005+00:00",
+ "updated": "2026-12-11T02:33:38.380794+00:00",
  "matches_used": 912,
  "fixtures": [
   {
@@ -10802,9 +10802,11 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 5.4,
+     "defence_hit_pct": 4.0,
+     "key_out": [
+      "Zubeldia"
+     ]
     },
     "away": {
      "goals_lost_pct": 1.9,
@@ -10814,12 +10816,12 @@
      ]
     }
    },
-   "home_pct": 52.7,
-   "draw_pct": 27.9,
-   "away_pct": 19.4,
-   "xg_home": 1.52,
-   "xg_away": 0.83,
-   "over25": 41.6,
+   "home_pct": 49.6,
+   "draw_pct": 28.9,
+   "away_pct": 21.5,
+   "xg_home": 1.44,
+   "xg_away": 0.86,
+   "over25": 40.3,
    "btts": 44.9,
    "cards5": 55.7,
    "cards": {
@@ -11798,21 +11800,21 @@
      ],
      "bookings": [
       {
-       "id": 47314,
-       "name": "Zubeldia",
-       "p": 29.4,
-       "yc": 5,
-       "rc": 0,
-       "ap": 11,
-       "price": null
-      },
-      {
        "id": 199044,
        "name": "J. Aramburu",
        "p": 27.0,
        "yc": 5,
        "rc": 0,
        "ap": 13,
+       "price": null
+      },
+      {
+       "id": 405073,
+       "name": "Jon Martín",
+       "p": 22.5,
+       "yc": 3,
+       "rc": 1,
+       "ap": 14,
        "price": null
       }
      ],
@@ -11831,14 +11833,6 @@
        "inv": 46.0
       },
       {
-       "id": 47317,
-       "name": "Barrenetxea",
-       "pos": "Attacker",
-       "g": 17.1,
-       "a": 15.4,
-       "inv": 29.9
-      },
-      {
        "id": 7332,
        "name": "L. Sučić",
        "pos": "Midfielder",
@@ -11853,6 +11847,14 @@
        "g": 9.9,
        "a": 19.0,
        "inv": 27.0
+      },
+      {
+       "id": 925,
+       "name": "Gonçalo Guedes",
+       "pos": "Attacker",
+       "g": 20.3,
+       "a": 7.9,
+       "inv": 26.6
       }
      ]
     },
@@ -11951,7 +11953,32 @@
     }
    },
    "injuries": {
-    "home": [],
+    "home": [
+     {
+      "id": 47317,
+      "name": "A. Barrenetxea",
+      "type": "Missing Fixture",
+      "reason": "Hamstring Injury"
+     },
+     {
+      "id": 2449,
+      "name": "Y. Herrera",
+      "type": "Missing Fixture",
+      "reason": "Foot Injury"
+     },
+     {
+      "id": 737,
+      "name": "A. Odriozola",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 47314,
+      "name": "I. Zubeldia",
+      "type": "Missing Fixture",
+      "reason": "Yellow Cards"
+     }
+    ],
     "away": [
      {
       "id": 46813,
@@ -12477,23 +12504,25 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 1.7,
      "defence_hit_pct": 0.0,
      "key_out": []
     },
     "away": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 2.9,
+     "defence_hit_pct": 4.0,
+     "key_out": [
+      "Abel Bretones"
+     ]
     }
    },
-   "home_pct": 76.4,
-   "draw_pct": 16.2,
-   "away_pct": 7.4,
-   "xg_home": 2.46,
-   "xg_away": 0.66,
-   "over25": 60.3,
-   "btts": 44.7,
+   "home_pct": 77.7,
+   "draw_pct": 15.5,
+   "away_pct": 6.8,
+   "xg_home": 2.51,
+   "xg_away": 0.64,
+   "over25": 61.0,
+   "btts": 43.9,
    "cards5": 51.0,
    "cards": {
     "exp": 4.81,
@@ -13498,12 +13527,12 @@
        "price": null
       },
       {
-       "id": 1271,
-       "name": "A. Tchouaméni",
-       "p": 25.4,
-       "yc": 3,
-       "rc": 1,
-       "ap": 11,
+       "id": 129718,
+       "name": "J. Bellingham",
+       "p": 21.4,
+       "yc": 4,
+       "rc": 0,
+       "ap": 15,
        "price": null
       }
      ],
@@ -13615,14 +13644,6 @@
        "inv": 27.5
       },
       {
-       "id": 47574,
-       "name": "Moi Gómez",
-       "pos": "Attacker",
-       "g": 5.7,
-       "a": 9.9,
-       "inv": 15.0
-      },
-      {
        "id": 264470,
        "name": "Raul Moro",
        "pos": "Attacker",
@@ -13637,13 +13658,71 @@
        "g": 6.6,
        "a": 3.9,
        "inv": 10.3
+      },
+      {
+       "id": 46658,
+       "name": "Rubén García",
+       "pos": "Midfielder",
+       "g": 5.6,
+       "a": 4.6,
+       "inv": 9.9
       }
      ]
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 341640,
+      "name": "R. Asencio",
+      "type": "Missing Fixture",
+      "reason": "Broken Leg"
+     },
+     {
+      "id": 10009,
+      "name": "Rodrygo",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 1271,
+      "name": "A. Tchouameni",
+      "type": "Missing Fixture",
+      "reason": "Red Card"
+     },
+     {
+      "id": 756,
+      "name": "F. Valverde",
+      "type": "Questionable",
+      "reason": "Achilles Tendon Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 181259,
+      "name": "A. Bretones",
+      "type": "Missing Fixture",
+      "reason": "Calf Injury"
+     },
+     {
+      "id": 47448,
+      "name": "A. Fernandez",
+      "type": "Missing Fixture",
+      "reason": "Calf Injury"
+     },
+     {
+      "id": 47574,
+      "name": "M. Gomez",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 428586,
+      "name": "R. Yeboah",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [

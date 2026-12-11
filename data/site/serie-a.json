@@ -3,7 +3,7 @@
  "name": "Serie A",
  "country": "Italy",
  "season": 2026,
- "updated": "2026-12-10T20:56:10.944654+00:00",
+ "updated": "2026-12-11T02:33:45.276485+00:00",
  "matches_used": 900,
  "fixtures": [
   {
@@ -4211,7 +4211,7 @@
      "key_out": []
     },
     "away": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 0.1,
      "defence_hit_pct": 0.0,
      "key_out": []
     }
@@ -4221,8 +4221,8 @@
    "away_pct": 19.3,
    "xg_home": 1.5,
    "xg_away": 0.81,
-   "over25": 40.6,
-   "btts": 44.1,
+   "over25": 40.5,
+   "btts": 44.0,
    "cards5": 34.6,
    "cards": {
     "exp": 3.86,
@@ -5281,6 +5281,12 @@
       "name": "E. Holm",
       "type": "Missing Fixture",
       "reason": "Thigh Injury"
+     },
+     {
+      "id": 287564,
+      "name": "M. Vitik",
+      "type": "Questionable",
+      "reason": "Knee Injury"
      }
     ]
    },
@@ -10681,23 +10687,28 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 5.2,
+     "defence_hit_pct": 7.0,
+     "key_out": [
+      "A. Meret"
+     ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 9.0,
+     "defence_hit_pct": 4.0,
+     "key_out": [
+      "A. Rabiot",
+      "Mario Gila"
+     ]
     }
    },
-   "home_pct": 37.2,
-   "draw_pct": 30.7,
-   "away_pct": 32.1,
-   "xg_home": 1.18,
-   "xg_away": 1.08,
-   "over25": 39.4,
-   "btts": 46.9,
+   "home_pct": 37.3,
+   "draw_pct": 31.1,
+   "away_pct": 31.6,
+   "xg_home": 1.17,
+   "xg_away": 1.05,
+   "over25": 38.2,
+   "btts": 45.9,
    "cards5": 29.0,
    "cards": {
     "exp": 3.57,
@@ -11701,14 +11712,6 @@
      },
      "cap": [
       {
-       "id": 272,
-       "name": "A. Rabiot",
-       "pos": "Midfielder",
-       "g": 16.7,
-       "a": 22.4,
-       "inv": 35.3
-      },
-      {
        "id": 335056,
        "name": "Diego Moreira",
        "pos": "Attacker",
@@ -11731,13 +11734,101 @@
        "g": 15.7,
        "a": 6.0,
        "inv": 20.8
+      },
+      {
+       "id": 359100,
+       "name": "A. Cissè",
+       "pos": "Attacker",
+       "g": 17.6,
+       "a": 1.9,
+       "inv": 19.2
       }
      ]
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 310943,
+      "name": "Alisson Santos",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 31226,
+      "name": "A. Buongiorno",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 552,
+      "name": "David Neres",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 47439,
+      "name": "S. Lobotka",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 312,
+      "name": "A. Meret",
+      "type": "Missing Fixture",
+      "reason": "Back Injury"
+     },
+     {
+      "id": 347395,
+      "name": "A. Vergara",
+      "type": "Missing Fixture",
+      "reason": "Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 1696,
+      "name": "S. Chukwueze",
+      "type": "Missing Fixture",
+      "reason": "Hip Injury"
+     },
+     {
+      "id": 56473,
+      "name": "M. Gabbia",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 162952,
+      "name": "M. Gila",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 2292,
+      "name": "R. Loftus-Cheek",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 272,
+      "name": "A. Rabiot",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 1417,
+      "name": "A. Saelemaekers",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 30394,
+      "name": "P. Terracciano",
+      "type": "Missing Fixture",
+      "reason": "Shoulder Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
