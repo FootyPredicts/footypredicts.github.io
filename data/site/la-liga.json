@@ -3,7 +3,7 @@
  "name": "La Liga",
  "country": "Spain",
  "season": 2026,
- "updated": "2026-12-11T22:00:00.641769+00:00",
+ "updated": "2026-12-12T02:24:32.995793+00:00",
  "matches_used": 913,
  "fixtures": [
   {
@@ -12661,9 +12661,9 @@
    "referee": "",
    "ref_cards": null,
    "ref_games": null,
-   "pick": "Home",
-   "model_pick": "Home",
-   "call_reason": "",
+   "pick": "Draw",
+   "model_pick": "Away",
+   "call_reason": "too close to call, bookmakers disagree",
    "low_data": false,
    "market": {
     "home": 37.0,
@@ -12672,23 +12672,27 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 10.2,
+     "defence_hit_pct": 6.0,
+     "key_out": [
+      "O. El Hilali",
+      "Roberto Fernández",
+      "Roger Hinojo"
+     ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 3.7,
      "defence_hit_pct": 0.0,
      "key_out": []
     }
    },
-   "home_pct": 36.0,
-   "draw_pct": 32.4,
-   "away_pct": 31.5,
-   "xg_home": 1.07,
-   "xg_away": 0.99,
-   "over25": 33.9,
-   "btts": 42.3,
+   "home_pct": 32.2,
+   "draw_pct": 33.3,
+   "away_pct": 34.5,
+   "xg_home": 0.96,
+   "xg_away": 1.01,
+   "over25": 31.5,
+   "btts": 40.3,
    "cards5": 50.1,
    "cards": {
     "exp": 4.76,
@@ -13819,8 +13823,70 @@
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 286038,
+      "name": "A. Calatrava",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 286601,
+      "name": "O. El Hilali",
+      "type": "Missing Fixture",
+      "reason": "Red Card"
+     },
+     {
+      "id": 47396,
+      "name": "K. Garcia",
+      "type": "Missing Fixture",
+      "reason": "Hamstring Injury"
+     },
+     {
+      "id": 183699,
+      "name": "U. Gonzalez",
+      "type": "Missing Fixture",
+      "reason": "Injury"
+     },
+     {
+      "id": 415089,
+      "name": "G. Moscardo",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 312990,
+      "name": "R. Fernandez",
+      "type": "Questionable",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 450716,
+      "name": "R. Hinojo",
+      "type": "Questionable",
+      "reason": "Groin Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 47445,
+      "name": "I. Aspas",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 182661,
+      "name": "A. Nunez",
+      "type": "Missing Fixture",
+      "reason": "Surgery"
+     },
+     {
+      "id": 51535,
+      "name": "S. Caceres",
+      "type": "Questionable",
+      "reason": "Hamstring Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [

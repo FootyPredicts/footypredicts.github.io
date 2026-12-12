@@ -3,7 +3,7 @@
  "name": "Serie A",
  "country": "Italy",
  "season": 2026,
- "updated": "2026-12-11T22:00:36.041627+00:00",
+ "updated": "2026-12-12T02:24:39.451475+00:00",
  "matches_used": 901,
  "fixtures": [
   {
@@ -12717,23 +12717,28 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 5.5,
      "defence_hit_pct": 0.0,
-     "key_out": []
+     "key_out": [
+      "R. Kolo Muani"
+     ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 8.0,
+     "defence_hit_pct": 2.0,
+     "key_out": [
+      "Gustavo Varela",
+      "L. Lucchesi"
+     ]
     }
    },
-   "home_pct": 69.0,
-   "draw_pct": 18.5,
-   "away_pct": 12.4,
-   "xg_home": 2.42,
-   "xg_away": 0.95,
-   "over25": 65.5,
-   "btts": 56.6,
+   "home_pct": 69.2,
+   "draw_pct": 18.9,
+   "away_pct": 11.8,
+   "xg_home": 2.33,
+   "xg_away": 0.88,
+   "over25": 62.2,
+   "btts": 53.4,
    "cards5": 27.7,
    "cards": {
     "exp": 3.49,
@@ -13671,14 +13676,6 @@
        "inv": 40.4
       },
       {
-       "id": 21104,
-       "name": "R. Kolo Muani",
-       "pos": "Attacker",
-       "g": 23.0,
-       "a": 19.0,
-       "inv": 37.6
-      },
-      {
        "id": 161585,
        "name": "Francisco Conceição",
        "pos": "Midfielder",
@@ -13693,6 +13690,14 @@
        "g": 25.0,
        "a": 11.1,
        "inv": 33.3
+      },
+      {
+       "id": 47522,
+       "name": "Douglas Luiz",
+       "pos": "Midfielder",
+       "g": 15.2,
+       "a": 19.8,
+       "inv": 32.0
       }
      ]
     },
@@ -13803,8 +13808,88 @@
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 125674,
+      "name": "J. Cabal",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 15573,
+      "name": "K. Grabara",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 21104,
+      "name": "R. Kolo Muani",
+      "type": "Missing Fixture",
+      "reason": "Red Card"
+     },
+     {
+      "id": 30533,
+      "name": "M. Locatelli",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 333,
+      "name": "A. Milik",
+      "type": "Missing Fixture",
+      "reason": "Inactive"
+     },
+     {
+      "id": 116,
+      "name": "K. Thuram",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 339883,
+      "name": "K. Yildiz",
+      "type": "Missing Fixture",
+      "reason": "Foot Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 408635,
+      "name": "E. Akinsanmiro",
+      "type": "Missing Fixture",
+      "reason": "Injury"
+     },
+     {
+      "id": 30708,
+      "name": "S. Birindelli",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 31532,
+      "name": "P. Ciurria",
+      "type": "Missing Fixture",
+      "reason": "Injury"
+     },
+     {
+      "id": 85,
+      "name": "C. Ngonge",
+      "type": "Missing Fixture",
+      "reason": "Injury"
+     },
+     {
+      "id": 342018,
+      "name": "L. Lucchesi",
+      "type": "Questionable",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 340547,
+      "name": "G. Varela",
+      "type": "Questionable",
+      "reason": "Thigh Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
