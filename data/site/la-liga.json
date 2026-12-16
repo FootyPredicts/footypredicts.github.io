@@ -3,7 +3,7 @@
  "name": "La Liga",
  "country": "Spain",
  "season": 2026,
- "updated": "2026-12-16T16:00:33.221404+00:00",
+ "updated": "2026-12-16T19:25:44.601431+00:00",
  "matches_used": 922,
  "fixtures": [
   {
@@ -26,23 +26,29 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 7.8,
      "defence_hit_pct": 0.0,
-     "key_out": []
+     "key_out": [
+      "Isaac"
+     ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 5.3,
+     "defence_hit_pct": 8.0,
+     "key_out": [
+      "Pablo García",
+      "Pablo Ramón",
+      "Álvaro Mantilla"
+     ]
     }
    },
-   "home_pct": 58.8,
+   "home_pct": 60.1,
    "draw_pct": 20.1,
-   "away_pct": 21.1,
-   "xg_home": 2.41,
-   "xg_away": 1.42,
-   "over25": 73.7,
-   "btts": 69.7,
+   "away_pct": 19.8,
+   "xg_home": 2.4,
+   "xg_away": 1.35,
+   "over25": 72.3,
+   "btts": 67.9,
    "cards5": 51.3,
    "cards": {
     "exp": 4.83,
@@ -1014,12 +1020,12 @@
        "price": null
       },
       {
-       "id": 174927,
-       "name": "A. Sangante",
-       "p": 23.2,
-       "yc": 2,
+       "id": 297311,
+       "name": "Kike Salas",
+       "p": 22.9,
+       "yc": 3,
        "rc": 1,
-       "ap": 7,
+       "ap": 14,
        "price": null
       }
      ],
@@ -1101,12 +1107,12 @@
        "price": null
       },
       {
-       "id": 46734,
-       "name": "Pablo Ramón",
-       "p": 23.2,
+       "id": 47293,
+       "name": "Iñigo Vicente",
+       "p": 20.5,
        "yc": 4,
        "rc": 0,
-       "ap": 13,
+       "ap": 16,
        "price": null
       }
      ],
@@ -1152,8 +1158,76 @@
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 195923,
+      "name": "J. Carmona",
+      "type": "Missing Fixture",
+      "reason": "Broken Leg"
+     },
+     {
+      "id": 162126,
+      "name": "P. Fernandez",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 119213,
+      "name": "A. Gonzalez",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 174927,
+      "name": "A. Sangante",
+      "type": "Missing Fixture",
+      "reason": "Leg Injury"
+     },
+     {
+      "id": 438263,
+      "name": "M. Sierra",
+      "type": "Missing Fixture",
+      "reason": "Shoulder Injury"
+     },
+     {
+      "id": 185398,
+      "name": "I. Romero",
+      "type": "Questionable",
+      "reason": "Muscle Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 443163,
+      "name": "P. Garcia",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 334014,
+      "name": "M. Gueye",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 181685,
+      "name": "A. Mantilla",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 47209,
+      "name": "A. Martin",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 46734,
+      "name": "P. Ramon",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [],
@@ -1307,23 +1381,23 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 3.0,
      "defence_hit_pct": 0.0,
      "key_out": []
     },
     "away": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 2.8,
      "defence_hit_pct": 0.0,
      "key_out": []
     }
    },
-   "home_pct": 41.2,
-   "draw_pct": 31.6,
-   "away_pct": 27.2,
-   "xg_home": 1.19,
-   "xg_away": 0.92,
-   "over25": 35.4,
-   "btts": 43.0,
+   "home_pct": 40.8,
+   "draw_pct": 32.1,
+   "away_pct": 27.1,
+   "xg_home": 1.16,
+   "xg_away": 0.89,
+   "over25": 33.8,
+   "btts": 41.6,
    "cards5": 52.7,
    "cards": {
     "exp": 4.92,
@@ -2538,8 +2612,52 @@
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 19352,
+      "name": "S. Canos",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 4458,
+      "name": "A. Dieng",
+      "type": "Missing Fixture",
+      "reason": "Hamstring Injury"
+     },
+     {
+      "id": 47264,
+      "name": "H. Duro",
+      "type": "Missing Fixture",
+      "reason": "Red Card"
+     },
+     {
+      "id": 162127,
+      "name": "D. Lopez",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 286038,
+      "name": "A. Calatrava",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 47396,
+      "name": "K. Garcia",
+      "type": "Missing Fixture",
+      "reason": "Hamstring Injury"
+     },
+     {
+      "id": 415089,
+      "name": "G. Moscardo",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
@@ -7403,11 +7521,11 @@
     },
     "away": {
      "fh": 40.081176841232704,
-     "sh": 43.45833057359896,
+     "sh": 43.45833057359897,
      "any": 66.12089708537997
     },
     "match_fh": 74.97403775697755,
-    "match_sh": 75.45857530372753
+    "match_sh": 75.45857530372754
    },
    "players": {
     "home": {
@@ -8649,7 +8767,7 @@
      "any": 71.87246096200066
     },
     "away": {
-     "fh": 49.01731957886317,
+     "fh": 49.01731957886318,
      "sh": 60.190023193421936,
      "any": 79.70380674897362
     },
@@ -10276,7 +10394,7 @@
    },
    "goals": {
     "home": {
-     "fh": 47.210949662894194,
+     "fh": 47.21094966289421,
      "sh": 58.76282206694842,
      "any": 78.23128538331952
     },
@@ -10285,7 +10403,7 @@
      "sh": 58.225099525497484,
      "any": 75.55567075834794
     },
-    "match_fh": 69.11080787416945,
+    "match_fh": 69.11080787416947,
     "match_sh": 82.7732099599742
    },
    "players": {
@@ -11753,16 +11871,16 @@
    },
    "goals": {
     "home": {
-     "fh": 35.618951696789416,
+     "fh": 35.61895169678942,
      "sh": 46.85354377686314,
-     "any": 65.7837543475376
+     "any": 65.78375434753761
     },
     "away": {
      "fh": 38.231791318722784,
      "sh": 55.86044051600314,
      "any": 72.73578478692832
     },
-    "match_fh": 60.232979732879,
+    "match_fh": 60.23297973287901,
     "match_sh": 76.54138834175215
    },
    "players": {

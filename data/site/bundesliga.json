@@ -3,7 +3,7 @@
  "name": "Bundesliga",
  "country": "Germany",
  "season": 2026,
- "updated": "2026-12-16T16:00:49.605337+00:00",
+ "updated": "2026-12-16T19:25:47.899247+00:00",
  "matches_used": 733,
  "fixtures": [
   {
@@ -1662,23 +1662,28 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 0.8,
+     "defence_hit_pct": 4.0,
+     "key_out": [
+      "K. Potulski"
+     ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 1.2,
+     "defence_hit_pct": 9.0,
+     "key_out": [
+      "B. Sosa",
+      "M. Schwäbe"
+     ]
     }
    },
-   "home_pct": 46.3,
-   "draw_pct": 24.9,
-   "away_pct": 28.8,
-   "xg_home": 1.77,
-   "xg_away": 1.36,
-   "over25": 60.5,
-   "btts": 62.5,
+   "home_pct": 48.8,
+   "draw_pct": 23.8,
+   "away_pct": 27.4,
+   "xg_home": 1.91,
+   "xg_away": 1.4,
+   "over25": 64.3,
+   "btts": 65.0,
    "cards5": 39.2,
    "cards": {
     "exp": 4.12,
@@ -2767,8 +2772,82 @@
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 442546,
+      "name": "K. Potulski",
+      "type": "Missing Fixture",
+      "reason": "Hamstring Injury"
+     },
+     {
+      "id": 20617,
+      "name": "Silas",
+      "type": "Missing Fixture",
+      "reason": "Broken Shinbone"
+     },
+     {
+      "id": 33889,
+      "name": "K. Sano",
+      "type": "Questionable",
+      "reason": "Eye Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 8641,
+      "name": "A. Castro-Montes",
+      "type": "Missing Fixture",
+      "reason": "Calf Injury"
+     },
+     {
+      "id": 93016,
+      "name": "T. Dallinga",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 90641,
+      "name": "T. Hubers",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 80497,
+      "name": "I. Rondic",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 48765,
+      "name": "J. Schmied",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 15871,
+      "name": "M. Schwabe",
+      "type": "Missing Fixture",
+      "reason": "Back Injury"
+     },
+     {
+      "id": 21587,
+      "name": "E. Skhiri",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 287916,
+      "name": "R. van den Berg",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 26303,
+      "name": "B. Sosa",
+      "type": "Questionable",
+      "reason": "Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
@@ -3066,18 +3145,20 @@
      "key_out": []
     },
     "away": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 1.2,
+     "defence_hit_pct": 4.0,
+     "key_out": [
+      "R. Koch"
+     ]
     }
    },
-   "home_pct": 66.4,
-   "draw_pct": 17.8,
-   "away_pct": 15.8,
-   "xg_home": 2.68,
-   "xg_away": 1.29,
-   "over25": 75.8,
-   "btts": 68.1,
+   "home_pct": 68.5,
+   "draw_pct": 16.9,
+   "away_pct": 14.6,
+   "xg_home": 2.79,
+   "xg_away": 1.28,
+   "over25": 77.2,
+   "btts": 68.2,
    "cards5": 39.8,
    "cards": {
     "exp": 4.16,
@@ -4183,9 +4264,9 @@
       }
      ],
      "defender": {
-      "id": 26238,
-      "name": "R. Koch",
-      "sot": 5
+      "id": 126757,
+      "name": "L. Brassier",
+      "sot": 3
      },
      "cap": [
       {
@@ -4224,8 +4305,34 @@
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 24903,
+      "name": "R. Andrich",
+      "type": "Missing Fixture",
+      "reason": "Calf Injury"
+     },
+     {
+      "id": 503467,
+      "name": "K. Eichhorn",
+      "type": "Missing Fixture",
+      "reason": "Illness"
+     },
+     {
+      "id": 663,
+      "name": "M. Terrier",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 26238,
+      "name": "R. Koch",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
@@ -4725,18 +4832,18 @@
      "key_out": []
     },
     "away": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 1.4,
      "defence_hit_pct": 0.0,
      "key_out": []
     }
    },
-   "home_pct": 48.7,
+   "home_pct": 49.1,
    "draw_pct": 25.3,
-   "away_pct": 26.1,
+   "away_pct": 25.6,
    "xg_home": 1.75,
-   "xg_away": 1.23,
-   "over25": 57.2,
-   "btts": 59.3,
+   "xg_away": 1.21,
+   "over25": 56.8,
+   "btts": 58.9,
    "cards5": 32.9,
    "cards": {
     "exp": 3.76,
@@ -5565,7 +5672,7 @@
     },
     "away": {
      "fh": 50.31136441997474,
-     "sh": 53.40310899142684,
+     "sh": 53.40310899142685,
      "any": 76.84664063512852
     },
     "match_fh": 74.73518768069285,
@@ -5760,8 +5867,40 @@
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 348888,
+      "name": "M. Komur",
+      "type": "Missing Fixture",
+      "reason": "Illness"
+     },
+     {
+      "id": 3395,
+      "name": "S. Mounie",
+      "type": "Missing Fixture",
+      "reason": "Injury"
+     },
+     {
+      "id": 197985,
+      "name": "Seol Young-Woo",
+      "type": "Questionable",
+      "reason": "Illness"
+     }
+    ],
+    "away": [
+     {
+      "id": 163078,
+      "name": "L. Curda",
+      "type": "Missing Fixture",
+      "reason": "Hip Injury"
+     },
+     {
+      "id": 108640,
+      "name": "T. Gayret",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [],
@@ -5879,23 +6018,27 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 3.2,
      "defence_hit_pct": 0.0,
      "key_out": []
     },
     "away": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 8.0,
+     "defence_hit_pct": 4.0,
+     "key_out": [
+      "M. Muheim",
+      "W. Omari",
+      "Y. Poulsen"
+     ]
     }
    },
-   "home_pct": 65.7,
-   "draw_pct": 18.3,
-   "away_pct": 16.0,
-   "xg_home": 2.6,
-   "xg_away": 1.26,
-   "over25": 74.0,
-   "btts": 66.8,
+   "home_pct": 68.1,
+   "draw_pct": 17.8,
+   "away_pct": 14.1,
+   "xg_home": 2.62,
+   "xg_away": 1.16,
+   "over25": 72.7,
+   "btts": 64.1,
    "cards5": 38.0,
    "cards": {
     "exp": 4.06,
@@ -6960,32 +7103,26 @@
     "away": {
      "scorers": [
       {
-       "id": 48489,
-       "name": "M. Muheim",
-       "p": 18.7,
-       "gl": 3,
-       "as": 1,
-       "ap": 6,
-       "price": {
-        "odd": 11.0,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 11.0
-        }
-       }
+       "id": 263177,
+       "name": "A. Grønbæk",
+       "p": 16.1,
+       "gl": 1,
+       "as": 5,
+       "ap": 12,
+       "price": null
       },
       {
-       "id": 1167,
-       "name": "Y. Poulsen",
-       "p": 17.0,
-       "gl": 2,
-       "as": 0,
-       "ap": 7,
+       "id": 41725,
+       "name": "Fábio Vieira",
+       "p": 14.5,
+       "gl": 1,
+       "as": 1,
+       "ap": 10,
        "price": {
-        "odd": 4.0,
+        "odd": 4.5,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 4.0
+         "Bet365": 4.5
         }
        }
       }
@@ -7001,12 +7138,12 @@
        "price": null
       },
       {
-       "id": 162265,
-       "name": "W. Omari",
-       "p": 27.8,
-       "yc": 4,
+       "id": 283252,
+       "name": "Z. El Ouahdi",
+       "p": 20.7,
+       "yc": 3,
        "rc": 0,
-       "ap": 10,
+       "ap": 11,
        "price": null
       }
      ],
@@ -7025,14 +7162,6 @@
        "inv": 41.8
       },
       {
-       "id": 48489,
-       "name": "M. Muheim",
-       "pos": "Defender",
-       "g": 18.7,
-       "a": 11.4,
-       "inv": 28.0
-      },
-      {
        "id": 41725,
        "name": "Fábio Vieira",
        "pos": "Midfielder",
@@ -7041,19 +7170,65 @@
        "inv": 22.8
       },
       {
-       "id": 1167,
-       "name": "Y. Poulsen",
+       "id": 283252,
+       "name": "Z. El Ouahdi",
+       "pos": "Midfielder",
+       "g": 8.2,
+       "a": 10.0,
+       "inv": 17.4
+      },
+      {
+       "id": 1098,
+       "name": "P. Daka",
        "pos": "Attacker",
-       "g": 17.0,
+       "g": 12.0,
        "a": 3.7,
-       "inv": 20.1
+       "inv": 15.3
       }
      ]
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 328617,
+      "name": "C. Campbell",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 48489,
+      "name": "M. Muheim",
+      "type": "Missing Fixture",
+      "reason": "Calf Injury"
+     },
+     {
+      "id": 162265,
+      "name": "W. Omari",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 161923,
+      "name": "I. Pherai",
+      "type": "Missing Fixture",
+      "reason": "Illness"
+     },
+     {
+      "id": 1167,
+      "name": "Y. Poulsen",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 260898,
+      "name": "N. Remberg",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [],
@@ -9622,7 +9797,7 @@
    "goals": {
     "home": {
      "fh": 48.25402472918877,
-     "sh": 62.113988634657225,
+     "sh": 62.11398863465721,
      "any": 80.39551392779299
     },
     "away": {
@@ -11114,7 +11289,7 @@
    },
    "goals": {
     "home": {
-     "fh": 40.97875530225752,
+     "fh": 40.97875530225753,
      "sh": 55.33860062327538,
      "any": 73.64028618842732
     },

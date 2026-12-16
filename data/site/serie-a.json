@@ -3,7 +3,7 @@
  "name": "Serie A",
  "country": "Italy",
  "season": 2026,
- "updated": "2026-12-16T16:01:08.589619+00:00",
+ "updated": "2026-12-16T19:25:51.262939+00:00",
  "matches_used": 910,
  "fixtures": [
   {
@@ -33,20 +33,21 @@
      ]
     },
     "away": {
-     "goals_lost_pct": 0.4,
+     "goals_lost_pct": 3.3,
      "defence_hit_pct": 4.0,
      "key_out": [
-      "J. Šutalo"
+      "J. Šutalo",
+      "M. Zaccagni"
      ]
     }
    },
-   "home_pct": 39.5,
-   "draw_pct": 21.3,
-   "away_pct": 39.2,
+   "home_pct": 40.6,
+   "draw_pct": 21.5,
+   "away_pct": 37.9,
    "xg_home": 2.09,
-   "xg_away": 2.08,
-   "over25": 78.7,
-   "btts": 77.3,
+   "xg_away": 2.02,
+   "over25": 77.8,
+   "btts": 76.6,
    "cards5": 43.0,
    "cards": {
     "exp": 4.32,
@@ -1152,6 +1153,12 @@
       "name": "J. Sutalo",
       "type": "Missing Fixture",
       "reason": "Muscle Injury"
+     },
+     {
+      "id": 30937,
+      "name": "M. Zaccagni",
+      "type": "Questionable",
+      "reason": "Knee Injury"
      }
     ]
    },
@@ -2804,23 +2811,25 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 4.8,
      "defence_hit_pct": 0.0,
-     "key_out": []
+     "key_out": [
+      "Vasilije Adžić"
+     ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 1.2,
      "defence_hit_pct": 0.0,
      "key_out": []
     }
    },
-   "home_pct": 43.8,
-   "draw_pct": 30.0,
-   "away_pct": 26.2,
-   "xg_home": 1.32,
-   "xg_away": 0.96,
-   "over25": 39.9,
-   "btts": 46.3,
+   "home_pct": 42.3,
+   "draw_pct": 30.7,
+   "away_pct": 27.0,
+   "xg_home": 1.26,
+   "xg_away": 0.95,
+   "over25": 37.9,
+   "btts": 44.9,
    "cards5": 33.0,
    "cards": {
     "exp": 3.78,
@@ -3688,14 +3697,6 @@
        "inv": 29.1
       },
       {
-       "id": 339872,
-       "name": "Vasilije Adžić",
-       "pos": "Midfielder",
-       "g": 18.5,
-       "a": 10.8,
-       "inv": 27.3
-      },
-      {
        "id": 30537,
        "name": "D. Berardi",
        "pos": "Attacker",
@@ -3710,6 +3711,14 @@
        "g": 17.3,
        "a": 9.8,
        "inv": 25.4
+      },
+      {
+       "id": 455245,
+       "name": "D. Bakola",
+       "pos": "Midfielder",
+       "g": 6.7,
+       "a": 17.0,
+       "inv": 22.5
       }
      ]
     },
@@ -3810,31 +3819,50 @@
    "injuries": {
     "home": [
      {
-      "id": 342055,
-      "name": "E. Pieragnolo",
+      "id": 339872,
+      "name": "V. Adzic",
       "type": "Missing Fixture",
-      "reason": "Jumpers Knee"
-     },
-     {
-      "id": 41371,
-      "name": "Fali Candé",
-      "type": "Missing Fixture",
-      "reason": "Jumpers Knee"
+      "reason": "Knee Injury"
      },
      {
       "id": 291780,
       "name": "D. Boloca",
       "type": "Missing Fixture",
-      "reason": "Muscle Bruise"
+      "reason": "Muscle Injury"
      },
      {
-      "id": 59513,
-      "name": "Y. Paz",
+      "id": 328046,
+      "name": "I. Kone",
       "type": "Missing Fixture",
-      "reason": "Jumpers Knee"
+      "reason": "Broken Leg"
+     },
+     {
+      "id": 290546,
+      "name": "F. Leysen",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 30519,
+      "name": "S. Turati",
+      "type": "Missing Fixture",
+      "reason": "Head Injury"
      }
     ],
-    "away": []
+    "away": [
+     {
+      "id": 21090,
+      "name": "Diego Carlos",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 6221,
+      "name": "L. Valenti",
+      "type": "Missing Fixture",
+      "reason": "Coach's Decision"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
@@ -4087,9 +4115,9 @@
    "referee": "",
    "ref_cards": null,
    "ref_games": null,
-   "pick": "Home",
-   "model_pick": "Home",
-   "call_reason": "",
+   "pick": "Draw",
+   "model_pick": "Away",
+   "call_reason": "bookmakers disagree",
    "low_data": false,
    "market": {
     "home": 36.8,
@@ -4098,9 +4126,11 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 8.2,
      "defence_hit_pct": 0.0,
-     "key_out": []
+     "key_out": [
+      "A. Rabiot"
+     ]
     },
     "away": {
      "goals_lost_pct": 0.0,
@@ -4108,13 +4138,13 @@
      "key_out": []
     }
    },
-   "home_pct": 35.7,
-   "draw_pct": 30.3,
-   "away_pct": 34.1,
-   "xg_home": 1.18,
+   "home_pct": 32.9,
+   "draw_pct": 31.0,
+   "away_pct": 36.1,
+   "xg_home": 1.08,
    "xg_away": 1.15,
-   "over25": 41.2,
-   "btts": 48.4,
+   "over25": 38.6,
+   "btts": 46.3,
    "cards5": 33.6,
    "cards": {
     "exp": 3.81,
@@ -5019,14 +5049,6 @@
      },
      "cap": [
       {
-       "id": 272,
-       "name": "A. Rabiot",
-       "pos": "Midfielder",
-       "g": 19.1,
-       "a": 25.5,
-       "inv": 39.7
-      },
-      {
        "id": 335056,
        "name": "Diego Moreira",
        "pos": "Attacker",
@@ -5049,6 +5071,14 @@
        "g": 16.5,
        "a": 9.6,
        "inv": 24.6
+      },
+      {
+       "id": 359100,
+       "name": "A. Cissè",
+       "pos": "Attacker",
+       "g": 19.0,
+       "a": 2.1,
+       "inv": 20.7
       }
      ]
     },
@@ -5141,7 +5171,50 @@
     }
    },
    "injuries": {
-    "home": [],
+    "home": [
+     {
+      "id": 1696,
+      "name": "S. Chukwueze",
+      "type": "Missing Fixture",
+      "reason": "Hip Injury"
+     },
+     {
+      "id": 46731,
+      "name": "P. Estupinan",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 56473,
+      "name": "M. Gabbia",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 2292,
+      "name": "R. Loftus-Cheek",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 272,
+      "name": "A. Rabiot",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 1417,
+      "name": "A. Saelemaekers",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 30394,
+      "name": "P. Terracciano",
+      "type": "Questionable",
+      "reason": "Shoulder Injury"
+     }
+    ],
     "away": []
    },
    "lineup_confirmed": false,
@@ -9452,11 +9525,11 @@
      "any": 74.00766297076231
     },
     "away": {
-     "fh": 40.61049338742069,
+     "fh": 40.610493387420696,
      "sh": 50.341469620859044,
      "any": 70.50804381677038
     },
-    "match_fh": 64.91401493159962,
+    "match_fh": 64.91401493159964,
     "match_sh": 78.15182149591664
    },
    "players": {
