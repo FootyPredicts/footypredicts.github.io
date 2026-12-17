@@ -3,7 +3,7 @@
  "name": "La Liga",
  "country": "Spain",
  "season": 2026,
- "updated": "2026-12-17T11:42:59.534902+00:00",
+ "updated": "2026-12-17T15:47:16.290583+00:00",
  "matches_used": 922,
  "fixtures": [
   {
@@ -3052,23 +3052,28 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 3.0,
+     "defence_hit_pct": 4.0,
+     "key_out": [
+      "Abel Bretones"
+     ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 4.3,
+     "defence_hit_pct": 4.0,
+     "key_out": [
+      "Renato Veiga",
+      "T. Buchanan"
+     ]
     }
    },
-   "home_pct": 23.3,
+   "home_pct": 23.7,
    "draw_pct": 25.6,
-   "away_pct": 51.1,
-   "xg_home": 1.1,
-   "xg_away": 1.73,
-   "over25": 53.7,
-   "btts": 55.8,
+   "away_pct": 50.7,
+   "xg_home": 1.11,
+   "xg_away": 1.72,
+   "over25": 53.8,
+   "btts": 56.0,
    "cards5": 49.6,
    "cards": {
     "exp": 4.73,
@@ -4127,14 +4132,6 @@
        "inv": 33.9
       },
       {
-       "id": 47574,
-       "name": "Moi Gómez",
-       "pos": "Attacker",
-       "g": 7.6,
-       "a": 13.2,
-       "inv": 19.8
-      },
-      {
        "id": 264470,
        "name": "Raul Moro",
        "pos": "Attacker",
@@ -4149,6 +4146,14 @@
        "g": 7.5,
        "a": 6.1,
        "inv": 13.2
+      },
+      {
+       "id": 146751,
+       "name": "Raúl García",
+       "pos": "Attacker",
+       "g": 8.5,
+       "a": 5.0,
+       "inv": 13.1
       }
      ]
     },
@@ -4247,8 +4252,52 @@
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 181259,
+      "name": "A. Bretones",
+      "type": "Missing Fixture",
+      "reason": "Calf Injury"
+     },
+     {
+      "id": 47448,
+      "name": "A. Fernandez",
+      "type": "Missing Fixture",
+      "reason": "Calf Injury"
+     },
+     {
+      "id": 47574,
+      "name": "M. Gomez",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 51016,
+      "name": "T. Buchanan",
+      "type": "Missing Fixture",
+      "reason": "Hamstring Injury"
+     },
+     {
+      "id": 463280,
+      "name": "A. Diatta",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 294824,
+      "name": "N. Saliba",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 336671,
+      "name": "R. Veiga",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
@@ -4777,23 +4826,25 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 8.2,
      "defence_hit_pct": 0.0,
-     "key_out": []
+     "key_out": [
+      "Lamine Yamal"
+     ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 6.0,
      "defence_hit_pct": 0.0,
      "key_out": []
     }
    },
-   "home_pct": 89.2,
-   "draw_pct": 7.0,
-   "away_pct": 3.9,
-   "xg_home": 4.29,
-   "xg_away": 1.02,
-   "over25": 89.9,
-   "btts": 63.4,
+   "home_pct": 87.4,
+   "draw_pct": 8.2,
+   "away_pct": 4.4,
+   "xg_home": 3.94,
+   "xg_away": 0.96,
+   "over25": 86.6,
+   "btts": 60.8,
    "cards5": 46.9,
    "cards": {
     "exp": 4.57,
@@ -5847,12 +5898,12 @@
        }
       },
       {
-       "id": 386828,
-       "name": "Lamine Yamal",
-       "p": 55.7,
-       "gl": 12,
-       "as": 11,
-       "ap": 15,
+       "id": 340626,
+       "name": "Fermín",
+       "p": 46.0,
+       "gl": 10,
+       "as": 6,
+       "ap": 14,
        "price": null
       }
      ],
@@ -5867,12 +5918,12 @@
        "price": null
       },
       {
-       "id": 386828,
-       "name": "Lamine Yamal",
-       "p": 20.3,
-       "yc": 4,
+       "id": 855,
+       "name": "João Cancelo",
+       "p": 15.9,
+       "yc": 3,
        "rc": 0,
-       "ap": 15,
+       "ap": 14,
        "price": null
       }
      ],
@@ -5882,14 +5933,6 @@
       "sot": 3
      },
      "cap": [
-      {
-       "id": 386828,
-       "name": "Lamine Yamal",
-       "pos": "Attacker",
-       "g": 55.7,
-       "a": 56.9,
-       "inv": 80.9
-      },
       {
        "id": 1496,
        "name": "Raphinha",
@@ -5913,6 +5956,14 @@
        "g": 30.6,
        "a": 30.3,
        "inv": 51.6
+      },
+      {
+       "id": 7334,
+       "name": "K. Adeyemi",
+       "pos": "Attacker",
+       "g": 21.7,
+       "a": 22.3,
+       "inv": 39.2
       }
      ]
     },
@@ -5984,35 +6035,91 @@
        "inv": 30.2
       },
       {
-       "id": 47317,
-       "name": "Barrenetxea",
-       "pos": "Attacker",
-       "g": 10.3,
-       "a": 9.2,
-       "inv": 18.5
-      },
-      {
-       "id": 930,
-       "name": "Carlos Soler",
-       "pos": "Midfielder",
-       "g": 8.4,
-       "a": 10.9,
-       "inv": 18.5
-      },
-      {
        "id": 61774,
        "name": "O. Óskarsson",
        "pos": "Attacker",
        "g": 13.9,
        "a": 4.9,
        "inv": 18.2
+      },
+      {
+       "id": 7332,
+       "name": "L. Sučić",
+       "pos": "Midfielder",
+       "g": 15.7,
+       "a": 1.6,
+       "inv": 17.1
+      },
+      {
+       "id": 925,
+       "name": "Gonçalo Guedes",
+       "pos": "Attacker",
+       "g": 12.2,
+       "a": 4.7,
+       "inv": 16.3
       }
      ]
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 338958,
+      "name": "R. Bardghji",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 2282,
+      "name": "A. Christensen",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 538,
+      "name": "F. de Jong",
+      "type": "Missing Fixture",
+      "reason": "Calf Injury"
+     },
+     {
+      "id": 568001,
+      "name": "X. Espart",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 386828,
+      "name": "Lamine Yamal",
+      "type": "Missing Fixture",
+      "reason": "Hamstring Injury"
+     },
+     {
+      "id": 133609,
+      "name": "Pedri",
+      "type": "Missing Fixture",
+      "reason": "Groin Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 47317,
+      "name": "A. Barrenetxea",
+      "type": "Missing Fixture",
+      "reason": "Hamstring Injury"
+     },
+     {
+      "id": 737,
+      "name": "A. Odriozola",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 930,
+      "name": "C. Soler",
+      "type": "Missing Fixture",
+      "reason": "Hamstring Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
@@ -7341,11 +7448,11 @@
     },
     "away": {
      "fh": 40.081176841232704,
-     "sh": 43.45833057359896,
+     "sh": 43.45833057359897,
      "any": 66.12089708537997
     },
     "match_fh": 74.97403775697755,
-    "match_sh": 75.45857530372753
+    "match_sh": 75.45857530372754
    },
    "players": {
     "home": {
@@ -8544,7 +8651,7 @@
      "any": 71.87246096200066
     },
     "away": {
-     "fh": 49.01731957886317,
+     "fh": 49.01731957886318,
      "sh": 60.190023193421936,
      "any": 79.70380674897362
     },
@@ -10120,7 +10227,7 @@
    },
    "goals": {
     "home": {
-     "fh": 47.210949662894194,
+     "fh": 47.21094966289421,
      "sh": 58.76282206694842,
      "any": 78.23128538331952
     },
@@ -10129,7 +10236,7 @@
      "sh": 58.225099525497484,
      "any": 75.55567075834794
     },
-    "match_fh": 69.11080787416945,
+    "match_fh": 69.11080787416947,
     "match_sh": 82.7732099599742
    },
    "players": {
@@ -11554,16 +11661,16 @@
    },
    "goals": {
     "home": {
-     "fh": 35.618951696789416,
+     "fh": 35.61895169678942,
      "sh": 46.85354377686314,
-     "any": 65.7837543475376
+     "any": 65.78375434753761
     },
     "away": {
      "fh": 38.231791318722784,
      "sh": 55.86044051600314,
      "any": 72.73578478692832
     },
-    "match_fh": 60.232979732879,
+    "match_fh": 60.23297973287901,
     "match_sh": 76.54138834175215
    },
    "players": {

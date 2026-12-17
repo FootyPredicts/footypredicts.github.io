@@ -3,7 +3,7 @@
  "name": "Serie A",
  "country": "Italy",
  "season": 2026,
- "updated": "2026-12-17T11:43:27.732748+00:00",
+ "updated": "2026-12-17T15:47:22.900532+00:00",
  "matches_used": 910,
  "fixtures": [
   {
@@ -4126,18 +4126,18 @@
      ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 0.7,
      "defence_hit_pct": 0.0,
      "key_out": []
     }
    },
-   "home_pct": 32.9,
-   "draw_pct": 31.0,
-   "away_pct": 36.1,
+   "home_pct": 33.0,
+   "draw_pct": 31.1,
+   "away_pct": 35.9,
    "xg_home": 1.08,
-   "xg_away": 1.15,
-   "over25": 38.6,
-   "btts": 46.3,
+   "xg_away": 1.14,
+   "over25": 38.4,
+   "btts": 46.1,
    "cards5": 33.6,
    "cards": {
     "exp": 3.81,
@@ -5208,7 +5208,32 @@
       "reason": "Shoulder Injury"
      }
     ],
-    "away": []
+    "away": [
+     {
+      "id": 877,
+      "name": "M. Kean",
+      "type": "Missing Fixture",
+      "reason": "Leg Injury"
+     },
+     {
+      "id": 47085,
+      "name": "L. Milla",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 443162,
+      "name": "J. Rodriguez",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 354533,
+      "name": "J. Addai",
+      "type": "Questionable",
+      "reason": "Muscle Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
@@ -5676,23 +5701,26 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 1.8,
+     "defence_hit_pct": 8.0,
+     "key_out": [
+      "G. Mancini",
+      "N. Molina"
+     ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 1.7,
      "defence_hit_pct": 0.0,
      "key_out": []
     }
    },
-   "home_pct": 52.5,
-   "draw_pct": 25.9,
-   "away_pct": 21.6,
-   "xg_home": 1.69,
-   "xg_away": 1.01,
-   "over25": 50.7,
-   "btts": 52.8,
+   "home_pct": 50.3,
+   "draw_pct": 26.2,
+   "away_pct": 23.5,
+   "xg_home": 1.66,
+   "xg_away": 1.07,
+   "over25": 51.5,
+   "btts": 54.2,
    "cards5": 30.7,
    "cards": {
     "exp": 3.65,
@@ -6611,12 +6639,12 @@
        "inv": 31.6
       },
       {
-       "id": 349001,
-       "name": "Wesley",
-       "pos": "Midfielder",
-       "g": 2.7,
-       "a": 21.2,
-       "inv": 23.3
+       "id": 404097,
+       "name": "Rodrigo Mora",
+       "pos": "Attacker",
+       "g": 18.2,
+       "a": 5.9,
+       "inv": 23.0
       }
      ]
     },
@@ -6715,8 +6743,70 @@
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 30425,
+      "name": "G. Mancini",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 6503,
+      "name": "N. Molina",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 782,
+      "name": "L. Pellegrini",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 162452,
+      "name": "D. Rensch",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 349001,
+      "name": "Wesley Franca",
+      "type": "Missing Fixture",
+      "reason": "Groin Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 125674,
+      "name": "J. Cabal",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 15573,
+      "name": "K. Grabara",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 30533,
+      "name": "M. Locatelli",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 333,
+      "name": "A. Milik",
+      "type": "Missing Fixture",
+      "reason": "Inactive"
+     },
+     {
+      "id": 116,
+      "name": "K. Thuram",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
@@ -9497,11 +9587,11 @@
      "any": 74.00766297076231
     },
     "away": {
-     "fh": 40.61049338742069,
+     "fh": 40.610493387420696,
      "sh": 50.341469620859044,
      "any": 70.50804381677038
     },
-    "match_fh": 64.91401493159962,
+    "match_fh": 64.91401493159964,
     "match_sh": 78.15182149591664
    },
    "players": {
