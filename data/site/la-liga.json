@@ -3,7 +3,7 @@
  "name": "La Liga",
  "country": "Spain",
  "season": 2026,
- "updated": "2026-12-17T20:32:43.475749+00:00",
+ "updated": "2026-12-17T23:52:43.390649+00:00",
  "matches_used": 922,
  "fixtures": [
   {
@@ -26,7 +26,7 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 6.0,
+     "goals_lost_pct": 5.9,
      "defence_hit_pct": 0.0,
      "key_out": []
     },
@@ -40,12 +40,12 @@
      ]
     }
    },
-   "home_pct": 61.0,
+   "home_pct": 61.1,
    "draw_pct": 19.7,
-   "away_pct": 19.3,
+   "away_pct": 19.2,
    "xg_home": 2.45,
    "xg_away": 1.35,
-   "over25": 73.0,
+   "over25": 73.1,
    "btts": 68.2,
    "cards5": 51.3,
    "cards": {
@@ -1018,12 +1018,12 @@
        "price": null
       },
       {
-       "id": 297311,
-       "name": "Kike Salas",
-       "p": 22.9,
-       "yc": 3,
+       "id": 174927,
+       "name": "A. Sangante",
+       "p": 23.2,
+       "yc": 2,
        "rc": 1,
-       "ap": 14,
+       "ap": 7,
        "price": null
       }
      ],
@@ -1176,16 +1176,16 @@
       "reason": "Knee Injury - ACL"
      },
      {
-      "id": 174927,
-      "name": "A. Sangante",
-      "type": "Missing Fixture",
-      "reason": "Leg Injury"
-     },
-     {
       "id": 438263,
       "name": "M. Sierra",
       "type": "Missing Fixture",
       "reason": "Shoulder Injury"
+     },
+     {
+      "id": 174927,
+      "name": "A. Sangante",
+      "type": "Questionable",
+      "reason": "Leg Injury"
      }
     ],
     "away": [
@@ -7454,11 +7454,11 @@
     },
     "away": {
      "fh": 40.081176841232704,
-     "sh": 43.45833057359896,
+     "sh": 43.45833057359897,
      "any": 66.12089708537997
     },
     "match_fh": 74.97403775697755,
-    "match_sh": 75.45857530372753
+    "match_sh": 75.45857530372754
    },
    "players": {
     "home": {
@@ -8734,7 +8734,7 @@
      "any": 71.87246096200066
     },
     "away": {
-     "fh": 49.01731957886317,
+     "fh": 49.01731957886318,
      "sh": 60.190023193421936,
      "any": 79.70380674897362
     },
@@ -10378,7 +10378,7 @@
    },
    "goals": {
     "home": {
-     "fh": 47.210949662894194,
+     "fh": 47.21094966289421,
      "sh": 58.76282206694842,
      "any": 78.23128538331952
     },
@@ -10387,7 +10387,7 @@
      "sh": 58.225099525497484,
      "any": 75.55567075834794
     },
-    "match_fh": 69.11080787416945,
+    "match_fh": 69.11080787416947,
     "match_sh": 82.7732099599742
    },
    "players": {
@@ -11903,16 +11903,16 @@
    },
    "goals": {
     "home": {
-     "fh": 35.618951696789416,
+     "fh": 35.61895169678942,
      "sh": 46.85354377686314,
-     "any": 65.7837543475376
+     "any": 65.78375434753761
     },
     "away": {
      "fh": 38.231791318722784,
      "sh": 55.86044051600314,
      "any": 72.73578478692832
     },
-    "match_fh": 60.232979732879,
+    "match_fh": 60.23297973287901,
     "match_sh": 76.54138834175215
    },
    "players": {
@@ -12478,23 +12478,27 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 2.0,
+     "defence_hit_pct": 4.0,
+     "key_out": [
+      "J. Giménez"
+     ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 1.1,
+     "defence_hit_pct": 4.0,
+     "key_out": [
+      "D. Huijsen"
+     ]
     }
    },
-   "home_pct": 13.5,
-   "draw_pct": 21.6,
-   "away_pct": 64.9,
-   "xg_home": 0.84,
-   "xg_away": 2.06,
-   "over25": 55.3,
-   "btts": 50.2,
+   "home_pct": 13.3,
+   "draw_pct": 21.0,
+   "away_pct": 65.7,
+   "xg_home": 0.85,
+   "xg_away": 2.12,
+   "over25": 57.0,
+   "btts": 51.2,
    "cards5": 49.0,
    "cards": {
     "exp": 4.69,
@@ -13482,12 +13486,12 @@
        "price": null
       },
       {
-       "id": 31,
-       "name": "J. Giménez",
-       "p": 23.7,
+       "id": 127025,
+       "name": "G. Quagliata",
+       "p": 20.4,
        "yc": 4,
        "rc": 0,
-       "ap": 13,
+       "ap": 16,
        "price": null
       }
      ],
@@ -13585,8 +13589,8 @@
       }
      ],
      "defender": {
-      "id": 361497,
-      "name": "D. Huijsen",
+      "id": 2285,
+      "name": "A. Rüdiger",
       "sot": 4
      },
      "cap": [
@@ -13626,8 +13630,58 @@
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 628615,
+      "name": "N. Carrillo",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 497393,
+      "name": "B. Ede",
+      "type": "Missing Fixture",
+      "reason": "Hamstring Injury"
+     },
+     {
+      "id": 31,
+      "name": "J. Gimenez",
+      "type": "Missing Fixture",
+      "reason": "Yellow Cards"
+     },
+     {
+      "id": 37616,
+      "name": "Z. Eddahchouri",
+      "type": "Questionable",
+      "reason": "Hamstring Injury"
+     },
+     {
+      "id": 295880,
+      "name": "Y. Hernandez",
+      "type": "Questionable",
+      "reason": "Knock"
+     }
+    ],
+    "away": [
+     {
+      "id": 341640,
+      "name": "R. Asencio",
+      "type": "Missing Fixture",
+      "reason": "Broken Leg"
+     },
+     {
+      "id": 361497,
+      "name": "D. Huijsen",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 10009,
+      "name": "Rodrygo",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [],

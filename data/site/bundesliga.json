@@ -3,7 +3,7 @@
  "name": "Bundesliga",
  "country": "Germany",
  "season": 2026,
- "updated": "2026-12-17T20:32:46.851596+00:00",
+ "updated": "2026-12-17T23:52:47.003607+00:00",
  "matches_used": 733,
  "fixtures": [
   {
@@ -5721,7 +5721,7 @@
     },
     "away": {
      "fh": 50.31136441997474,
-     "sh": 53.40310899142684,
+     "sh": 53.40310899142685,
      "any": 76.84664063512852
     },
     "match_fh": 74.73518768069285,
@@ -5960,12 +5960,6 @@
       "name": "M. Hansen",
       "type": "Missing Fixture",
       "reason": "Concussion"
-     },
-     {
-      "id": 108640,
-      "name": "T. Gayret",
-      "type": "Missing Fixture",
-      "reason": "Knee Injury - ACL"
      }
     ]
    },
@@ -9962,7 +9956,7 @@
    "goals": {
     "home": {
      "fh": 48.25402472918877,
-     "sh": 62.113988634657225,
+     "sh": 62.11398863465721,
      "any": 80.39551392779299
     },
     "away": {
@@ -10632,9 +10626,11 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 3.4,
+     "defence_hit_pct": 4.0,
+     "key_out": [
+      "D. Köhn"
+     ]
     },
     "away": {
      "goals_lost_pct": 3.4,
@@ -10644,12 +10640,12 @@
      ]
     }
    },
-   "home_pct": 32.2,
-   "draw_pct": 25.9,
-   "away_pct": 41.9,
-   "xg_home": 1.39,
-   "xg_away": 1.61,
-   "over25": 57.8,
+   "home_pct": 29.9,
+   "draw_pct": 25.6,
+   "away_pct": 44.5,
+   "xg_home": 1.34,
+   "xg_away": 1.68,
+   "over25": 58.2,
    "btts": 61.0,
    "cards5": 37.7,
    "cards": {
@@ -11511,7 +11507,7 @@
    },
    "goals": {
     "home": {
-     "fh": 40.97875530225752,
+     "fh": 40.97875530225753,
      "sh": 55.33860062327538,
      "any": 73.64028618842732
     },
@@ -11559,15 +11555,6 @@
      ],
      "bookings": [
       {
-       "id": 25406,
-       "name": "F. Uduokhai",
-       "p": 35.7,
-       "yc": 3,
-       "rc": 1,
-       "ap": 6,
-       "price": null
-      },
-      {
        "id": 303679,
        "name": "Z. Van Den Bosch",
        "p": 30.7,
@@ -11579,6 +11566,21 @@
         "bookie": "Bet365",
         "books": {
          "Bet365": 3.25
+        }
+       }
+      },
+      {
+       "id": 26249,
+       "name": "J. Haberer",
+       "p": 22.7,
+       "yc": 4,
+       "rc": 0,
+       "ap": 13,
+       "price": {
+        "odd": 2.88,
+        "bookie": "Bet365",
+        "books": {
+         "Bet365": 2.88
         }
        }
       }
@@ -11730,7 +11732,50 @@
     }
    },
    "injuries": {
-    "home": [],
+    "home": [
+     {
+      "id": 14330,
+      "name": "J. Juranovic",
+      "type": "Missing Fixture",
+      "reason": "Illness"
+     },
+     {
+      "id": 25300,
+      "name": "R. Khedira",
+      "type": "Missing Fixture",
+      "reason": "Injury"
+     },
+     {
+      "id": 128853,
+      "name": "D. Kohn",
+      "type": "Missing Fixture",
+      "reason": "Red Card"
+     },
+     {
+      "id": 413294,
+      "name": "A. Markgraf",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 270,
+      "name": "S. Nsoki",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 1298,
+      "name": "R. Skov",
+      "type": "Missing Fixture",
+      "reason": "Injury"
+     },
+     {
+      "id": 25406,
+      "name": "F. Uduokhai",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     }
+    ],
     "away": [
      {
       "id": 18964,
