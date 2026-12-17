@@ -3,7 +3,7 @@
  "name": "Premier League",
  "country": "England",
  "season": 2026,
- "updated": "2026-12-16T19:25:41.279248+00:00",
+ "updated": "2026-12-17T01:02:58.722777+00:00",
  "matches_used": 910,
  "fixtures": [
   {
@@ -2989,18 +2989,20 @@
      "key_out": []
     },
     "away": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 8.3,
      "defence_hit_pct": 0.0,
-     "key_out": []
+     "key_out": [
+      "O. McBurnie"
+     ]
     }
    },
-   "home_pct": 46.5,
-   "draw_pct": 28.3,
-   "away_pct": 25.1,
+   "home_pct": 48.6,
+   "draw_pct": 28.5,
+   "away_pct": 22.9,
    "xg_home": 1.46,
-   "xg_away": 1.01,
-   "over25": 45.0,
-   "btts": 49.9,
+   "xg_away": 0.93,
+   "over25": 42.8,
+   "btts": 47.5,
    "cards5": 40.0,
    "cards": {
     "exp": 4.16,
@@ -4087,13 +4089,56 @@
     }
    },
    "injuries": {
-    "home": [],
+    "home": [
+     {
+      "id": 2291,
+      "name": "M. Kovacic",
+      "type": "Missing Fixture",
+      "reason": "Inactive"
+     }
+    ],
     "away": [
      {
-      "id": 331551,
-      "name": "C. Hughes",
+      "id": 284500,
+      "name": "T. Iroegbunam",
       "type": "Missing Fixture",
-      "reason": "Groin Injury"
+      "reason": "Hamstring Injury"
+     },
+     {
+      "id": 162991,
+      "name": "E. Matazo",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 32960,
+      "name": "H. Morita",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 226765,
+      "name": "E. Stroud",
+      "type": "Missing Fixture",
+      "reason": "Calf Injury"
+     },
+     {
+      "id": 18941,
+      "name": "M. Targett",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 435482,
+      "name": "R. Vaz",
+      "type": "Missing Fixture",
+      "reason": "Inactive"
+     },
+     {
+      "id": 19337,
+      "name": "O. McBurnie",
+      "type": "Questionable",
+      "reason": "Leg Injury"
      }
     ]
    },
