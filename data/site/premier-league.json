@@ -3,7 +3,7 @@
  "name": "Premier League",
  "country": "England",
  "season": 2026,
- "updated": "2026-12-17T15:47:12.708104+00:00",
+ "updated": "2026-12-17T20:32:40.041208+00:00",
  "matches_used": 910,
  "fixtures": [
   {
@@ -26,25 +26,23 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 2.3,
-     "defence_hit_pct": 2.0,
-     "key_out": [
-      "K. Ajer"
-     ]
+     "goals_lost_pct": 1.2,
+     "defence_hit_pct": 0.0,
+     "key_out": []
     },
     "away": {
-     "goals_lost_pct": 3.4,
+     "goals_lost_pct": 0.2,
      "defence_hit_pct": 0.0,
      "key_out": []
     }
    },
-   "home_pct": 53.5,
-   "draw_pct": 24.8,
+   "home_pct": 53.6,
+   "draw_pct": 24.6,
    "away_pct": 21.8,
-   "xg_home": 1.81,
-   "xg_away": 1.09,
-   "over25": 55.3,
-   "btts": 56.3,
+   "xg_home": 1.83,
+   "xg_away": 1.1,
+   "over25": 56.1,
+   "btts": 56.9,
    "cards5": 42.4,
    "cards": {
     "exp": 4.3,
@@ -1153,12 +1151,6 @@
       "reason": "Foot Injury"
      },
      {
-      "id": 1119,
-      "name": "K. Ajer",
-      "type": "Questionable",
-      "reason": "Illness"
-     },
-     {
       "id": 393193,
       "name": "K. Furo",
       "type": "Questionable",
@@ -1183,18 +1175,6 @@
       "name": "V. Livramento",
       "type": "Missing Fixture",
       "reason": "Hamstring Injury"
-     },
-     {
-      "id": 153430,
-      "name": "A. Elanga",
-      "type": "Questionable",
-      "reason": "Illness"
-     },
-     {
-      "id": 1463,
-      "name": "J. Willock",
-      "type": "Questionable",
-      "reason": "Illness"
      }
     ]
    },
@@ -2937,20 +2917,21 @@
      "key_out": []
     },
     "away": {
-     "goals_lost_pct": 8.3,
-     "defence_hit_pct": 0.0,
+     "goals_lost_pct": 13.3,
+     "defence_hit_pct": 4.0,
      "key_out": [
-      "O. McBurnie"
+      "O. McBurnie",
+      "R. Giles"
      ]
     }
    },
-   "home_pct": 48.6,
-   "draw_pct": 28.5,
-   "away_pct": 22.9,
-   "xg_home": 1.46,
-   "xg_away": 0.93,
-   "over25": 42.8,
-   "btts": 47.5,
+   "home_pct": 51.4,
+   "draw_pct": 27.8,
+   "away_pct": 20.7,
+   "xg_home": 1.52,
+   "xg_away": 0.88,
+   "over25": 43.0,
+   "btts": 46.6,
    "cards5": 40.0,
    "cards": {
     "exp": 4.16,
@@ -3933,21 +3914,6 @@
     "away": {
      "scorers": [
       {
-       "id": 19337,
-       "name": "O. McBurnie",
-       "p": 26.4,
-       "gl": 7,
-       "as": 3,
-       "ap": 14,
-       "price": {
-        "odd": 4.0,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 4.0
-        }
-       }
-      },
-      {
        "id": 299923,
        "name": "M. Belloumi",
        "p": 17.5,
@@ -3959,6 +3925,21 @@
         "bookie": "Bet365",
         "books": {
          "Bet365": 6.0
+        }
+       }
+      },
+      {
+       "id": 18599,
+       "name": "S. Thomas",
+       "p": 13.3,
+       "gl": 1,
+       "as": 1,
+       "ap": 10,
+       "price": {
+        "odd": 5.5,
+        "bookie": "Bet365",
+        "books": {
+         "Bet365": 5.5
         }
        }
       }
@@ -3980,17 +3961,17 @@
        }
       },
       {
-       "id": 19337,
-       "name": "O. McBurnie",
-       "p": 29.7,
-       "yc": 6,
+       "id": 179843,
+       "name": "L. Gourna-Douath",
+       "p": 26.6,
+       "yc": 4,
        "rc": 0,
-       "ap": 14,
+       "ap": 9,
        "price": {
-        "odd": 2.4,
+        "odd": 2.2,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 2.4
+         "Bet365": 2.2
         }
        }
       }
@@ -4001,14 +3982,6 @@
       "sot": 4
      },
      "cap": [
-      {
-       "id": 19337,
-       "name": "O. McBurnie",
-       "pos": "Attacker",
-       "g": 26.4,
-       "a": 16.0,
-       "inv": 38.2
-      },
       {
        "id": 299923,
        "name": "M. Belloumi",
@@ -4032,6 +4005,14 @@
        "g": 7.1,
        "a": 11.0,
        "inv": 17.3
+      },
+      {
+       "id": 179843,
+       "name": "L. Gourna-Douath",
+       "pos": "Midfielder",
+       "g": 6.4,
+       "a": 8.5,
+       "inv": 14.4
       }
      ]
     }
@@ -4047,6 +4028,12 @@
     ],
     "away": [
      {
+      "id": 18747,
+      "name": "R. Giles",
+      "type": "Missing Fixture",
+      "reason": "Calf Injury"
+     },
+     {
       "id": 284500,
       "name": "T. Iroegbunam",
       "type": "Missing Fixture",
@@ -4057,6 +4044,12 @@
       "name": "E. Matazo",
       "type": "Missing Fixture",
       "reason": "Knee Injury"
+     },
+     {
+      "id": 19337,
+      "name": "O. McBurnie",
+      "type": "Missing Fixture",
+      "reason": "Leg Injury"
      },
      {
       "id": 32960,
@@ -4081,12 +4074,6 @@
       "name": "R. Vaz",
       "type": "Missing Fixture",
       "reason": "Inactive"
-     },
-     {
-      "id": 19337,
-      "name": "O. McBurnie",
-      "type": "Questionable",
-      "reason": "Leg Injury"
      }
     ]
    },
@@ -4229,9 +4216,10 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 9.0,
-     "defence_hit_pct": 0.0,
+     "goals_lost_pct": 8.3,
+     "defence_hit_pct": 2.0,
      "key_out": [
+      "G. Gudmundsson",
       "N. Okafor"
      ]
     },
@@ -4243,13 +4231,13 @@
      ]
     }
    },
-   "home_pct": 46.0,
-   "draw_pct": 32.5,
-   "away_pct": 21.5,
-   "xg_home": 1.19,
-   "xg_away": 0.73,
-   "over25": 30.2,
-   "btts": 37.0,
+   "home_pct": 45.9,
+   "draw_pct": 32.3,
+   "away_pct": 21.8,
+   "xg_home": 1.2,
+   "xg_away": 0.74,
+   "over25": 30.8,
+   "btts": 37.7,
    "cards5": 35.5,
    "cards": {
     "exp": 3.91,
@@ -5302,10 +5290,10 @@
       "reason": "Groin Injury"
      },
      {
-      "id": 177665,
-      "name": "A. Stach",
+      "id": 47969,
+      "name": "G. Gudmundsson",
       "type": "Questionable",
-      "reason": "Hip Injury"
+      "reason": "Knock"
      }
     ],
     "away": [
@@ -5642,20 +5630,18 @@
      ]
     },
     "away": {
-     "goals_lost_pct": 2.1,
-     "defence_hit_pct": 2.0,
-     "key_out": [
-      "J. van Hecke"
-     ]
+     "goals_lost_pct": 0.0,
+     "defence_hit_pct": 0.0,
+     "key_out": []
     }
    },
-   "home_pct": 55.4,
-   "draw_pct": 25.1,
-   "away_pct": 19.5,
-   "xg_home": 1.77,
-   "xg_away": 0.97,
-   "over25": 51.5,
-   "btts": 52.3,
+   "home_pct": 54.0,
+   "draw_pct": 25.5,
+   "away_pct": 20.5,
+   "xg_home": 1.73,
+   "xg_away": 0.99,
+   "over25": 51.2,
+   "btts": 52.6,
    "cards5": 42.2,
    "cards": {
     "exp": 4.29,
@@ -6533,11 +6519,11 @@
      "any": 77.505332208137
     },
     "away": {
-     "fh": 33.32935303433327,
+     "fh": 33.32935303433329,
      "sh": 50.4755006605135,
      "any": 66.981695883857
     },
-    "match_fh": 66.80273532286341,
+    "match_fh": 66.80273532286343,
     "match_sh": 77.62659696915115
    },
    "players": {
@@ -6827,18 +6813,6 @@
       "name": "T. Adarabioyo",
       "type": "Questionable",
       "reason": "Calf Injury"
-     },
-     {
-      "id": 31146,
-      "name": "S. Tonali",
-      "type": "Questionable",
-      "reason": "Knock"
-     },
-     {
-      "id": 38695,
-      "name": "J. P. van Hecke",
-      "type": "Questionable",
-      "reason": "Illness"
      }
     ]
    },
@@ -7352,23 +7326,25 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 3.7,
+     "defence_hit_pct": 4.0,
+     "key_out": [
+      "L. Dunk"
+     ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 0.9,
      "defence_hit_pct": 0.0,
      "key_out": []
     }
    },
-   "home_pct": 76.6,
-   "draw_pct": 15.5,
-   "away_pct": 8.0,
-   "xg_home": 2.63,
-   "xg_away": 0.76,
-   "over25": 65.9,
-   "btts": 50.1,
+   "home_pct": 74.6,
+   "draw_pct": 16.5,
+   "away_pct": 8.9,
+   "xg_home": 2.53,
+   "xg_away": 0.79,
+   "over25": 64.4,
+   "btts": 50.8,
    "cards5": 41.4,
    "cards": {
     "exp": 4.24,
@@ -8301,7 +8277,7 @@
    },
    "goals": {
     "home": {
-     "fh": 60.704259375953775,
+     "fh": 60.70425937595376,
      "sh": 54.365423695517656,
      "any": 82.06755526050816
     },
@@ -8504,31 +8480,56 @@
    "injuries": {
     "home": [
      {
+      "id": 18963,
+      "name": "L. Dunk",
+      "type": "Missing Fixture",
+      "reason": "Hip Injury"
+     },
+     {
+      "id": 129643,
+      "name": "E. Ferguson",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
       "id": 106835,
       "name": "K. Mitoma",
       "type": "Missing Fixture",
       "reason": "Hamstring Injury"
      },
      {
-      "id": 282637,
-      "name": "O. Azeez",
-      "type": "Missing Fixture",
-      "reason": "Abdominal Strain"
-     },
-     {
-      "id": 129643,
-      "name": "E. Ferguson",
-      "type": "Missing Fixture",
-      "reason": "Sprained Ankle"
-     },
-     {
       "id": 343311,
       "name": "S. Tzimas",
       "type": "Missing Fixture",
-      "reason": "Jumpers Knee"
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 410125,
+      "name": "M. Yalcouye",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 524411,
+      "name": "Z. Yohanna",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
      }
     ],
-    "away": []
+    "away": [
+     {
+      "id": 19577,
+      "name": "D. Furlong",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 6002,
+      "name": "E. Palacios",
+      "type": "Missing Fixture",
+      "reason": "Hamstring Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
@@ -8815,9 +8816,11 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 3.8,
+     "defence_hit_pct": 4.0,
+     "key_out": [
+      "Murillo"
+     ]
     },
     "away": {
      "goals_lost_pct": 0.0,
@@ -8825,13 +8828,13 @@
      "key_out": []
     }
    },
-   "home_pct": 43.3,
-   "draw_pct": 29.9,
-   "away_pct": 26.7,
-   "xg_home": 1.32,
-   "xg_away": 0.98,
-   "over25": 40.4,
-   "btts": 46.9,
+   "home_pct": 41.0,
+   "draw_pct": 30.3,
+   "away_pct": 28.7,
+   "xg_home": 1.27,
+   "xg_away": 1.02,
+   "over25": 40.1,
+   "btts": 47.0,
    "cards5": 33.6,
    "cards": {
     "exp": 3.81,
@@ -9771,19 +9774,25 @@
        }
       },
       {
-       "id": 363695,
-       "name": "Murillo",
-       "p": 25.8,
-       "yc": 5,
+       "id": 2771,
+       "name": "O. Aina",
+       "p": 25.2,
+       "yc": 3,
        "rc": 0,
-       "ap": 15,
-       "price": null
+       "ap": 7,
+       "price": {
+        "odd": 4.5,
+        "bookie": "Bet365",
+        "books": {
+         "Bet365": 4.5
+        }
+       }
       }
      ],
      "defender": {
-      "id": 363695,
-      "name": "Murillo",
-      "sot": 6
+      "id": 362711,
+      "name": "Jair",
+      "sot": 3
      },
      "cap": [
       {
@@ -9929,13 +9938,38 @@
    "injuries": {
     "home": [
      {
+      "id": 6056,
+      "name": "N. Dominguez",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 158697,
+      "name": "J. McAtee",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 363695,
+      "name": "Murillo",
+      "type": "Missing Fixture",
+      "reason": "Yellow Cards"
+     },
+     {
       "id": 181806,
       "name": "N. Savona",
       "type": "Missing Fixture",
-      "reason": "Jumpers Knee"
+      "reason": "Knee Injury"
      }
     ],
-    "away": []
+    "away": [
+     {
+      "id": 30407,
+      "name": "C. Norgaard",
+      "type": "Missing Fixture",
+      "reason": "Achilles Tendon Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
@@ -10366,23 +10400,26 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 14.7,
      "defence_hit_pct": 0.0,
-     "key_out": []
+     "key_out": [
+      "E. Le Fée",
+      "W. Isidor"
+     ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 2.8,
      "defence_hit_pct": 0.0,
      "key_out": []
     }
    },
-   "home_pct": 42.8,
-   "draw_pct": 28.7,
-   "away_pct": 28.5,
-   "xg_home": 1.4,
-   "xg_away": 1.1,
-   "over25": 45.5,
-   "btts": 51.2,
+   "home_pct": 37.7,
+   "draw_pct": 30.7,
+   "away_pct": 31.5,
+   "xg_home": 1.19,
+   "xg_away": 1.07,
+   "over25": 39.3,
+   "btts": 46.8,
    "cards5": 40.4,
    "cards": {
     "exp": 4.18,
@@ -11310,17 +11347,17 @@
        }
       },
       {
-       "id": 20638,
-       "name": "E. Le Fée",
-       "p": 23.6,
-       "gl": 3,
-       "as": 1,
-       "ap": 12,
+       "id": 662488,
+       "name": "Jules Ahoka",
+       "p": 11.5,
+       "gl": 0,
+       "as": 0,
+       "ap": 7,
        "price": {
-        "odd": 4.5,
+        "odd": 9.0,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 4.5
+         "Bet365": 9.0
         }
        }
       }
@@ -11372,28 +11409,28 @@
        "inv": 38.1
       },
       {
-       "id": 20638,
-       "name": "E. Le Fée",
-       "pos": "Midfielder",
-       "g": 23.6,
-       "a": 13.2,
-       "inv": 33.7
-      },
-      {
-       "id": 84087,
-       "name": "W. Isidor",
-       "pos": "Attacker",
-       "g": 23.0,
-       "a": 4.1,
-       "inv": 26.1
-      },
-      {
        "id": 119121,
        "name": "T. Hume",
        "pos": "Midfielder",
        "g": 8.8,
        "a": 18.5,
        "inv": 25.7
+      },
+      {
+       "id": 311543,
+       "name": "N. Angulo",
+       "pos": "Midfielder",
+       "g": 10.6,
+       "a": 10.2,
+       "inv": 19.7
+      },
+      {
+       "id": 264,
+       "name": "T. Meunier",
+       "pos": "Defender",
+       "g": 7.1,
+       "a": 11.3,
+       "inv": 17.6
       }
      ]
     },
@@ -11506,18 +11543,84 @@
    "injuries": {
     "home": [
      {
+      "id": 6168,
+      "name": "O. Alderete",
+      "type": "Missing Fixture",
+      "reason": "Personal Reasons"
+     },
+     {
+      "id": 55904,
+      "name": "D. Ballard",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 19446,
+      "name": "A. Browne",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 84087,
+      "name": "W. Isidor",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 20638,
+      "name": "E. Le Fee",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
       "id": 284414,
       "name": "R. Mundle",
       "type": "Missing Fixture",
-      "reason": "Jumpers Knee"
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 336659,
+      "name": "C. Talbi",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 1464,
+      "name": "G. Xhaka",
+      "type": "Missing Fixture",
+      "reason": "Calf Injury"
+     },
+     {
+      "id": 339201,
+      "name": "C. Rigg",
+      "type": "Questionable",
+      "reason": "Injury"
+     },
+     {
+      "id": 365331,
+      "name": "N. Sadiki",
+      "type": "Questionable",
+      "reason": "Calf Injury"
      }
     ],
     "away": [
      {
+      "id": 182201,
+      "name": "T. Mitchell",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
       "id": 278898,
       "name": "C. Riad",
       "type": "Missing Fixture",
-      "reason": "Jumpers Knee"
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 2218,
+      "name": "I. Sarr",
+      "type": "Missing Fixture",
+      "reason": "Groin Injury"
      }
     ]
    },
@@ -11799,23 +11902,28 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 6.5,
      "defence_hit_pct": 0.0,
-     "key_out": []
+     "key_out": [
+      "B. Saka"
+     ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 3.4,
+     "defence_hit_pct": 4.0,
+     "key_out": [
+      "Lisandro Martínez",
+      "Matheus Cunha"
+     ]
     }
    },
-   "home_pct": 70.5,
-   "draw_pct": 19.0,
+   "home_pct": 70.0,
+   "draw_pct": 19.4,
    "away_pct": 10.6,
-   "xg_home": 2.27,
-   "xg_away": 0.78,
-   "over25": 58.9,
-   "btts": 49.2,
+   "xg_home": 2.21,
+   "xg_away": 0.75,
+   "over25": 56.9,
+   "btts": 47.8,
    "cards5": 38.2,
    "cards": {
     "exp": 4.06,
@@ -12760,15 +12868,6 @@
     "home": {
      "scorers": [
       {
-       "id": 1460,
-       "name": "B. Saka",
-       "p": 37.5,
-       "gl": 3,
-       "as": 0,
-       "ap": 7,
-       "price": null
-      },
-      {
        "id": 978,
        "name": "K. Havertz",
        "p": 32.8,
@@ -12782,6 +12881,15 @@
          "Bet365": 2.05
         }
        }
+      },
+      {
+       "id": 37127,
+       "name": "M. Ødegaard",
+       "p": 29.4,
+       "gl": 5,
+       "as": 1,
+       "ap": 15,
+       "price": null
       }
      ],
      "bookings": [
@@ -12831,14 +12939,6 @@
        "inv": 45.6
       },
       {
-       "id": 1460,
-       "name": "B. Saka",
-       "pos": "Midfielder",
-       "g": 37.5,
-       "a": 6.8,
-       "inv": 41.7
-      },
-      {
        "id": 978,
        "name": "K. Havertz",
        "pos": "Attacker",
@@ -12853,6 +12953,14 @@
        "g": 29.4,
        "a": 11.2,
        "inv": 37.3
+      },
+      {
+       "id": 19959,
+       "name": "B. White",
+       "pos": "Defender",
+       "g": 1.7,
+       "a": 30.0,
+       "inv": 31.2
       }
      ]
     },
@@ -12906,17 +13014,17 @@
        }
       },
       {
-       "id": 2467,
-       "name": "Lisandro Martínez",
-       "p": 25.4,
-       "yc": 4,
+       "id": 305834,
+       "name": "Andrey Santos",
+       "p": 19.5,
+       "yc": 3,
        "rc": 0,
-       "ap": 11,
+       "ap": 10,
        "price": {
-        "odd": 2.88,
+        "odd": 2.62,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 2.88
+         "Bet365": 2.62
         }
        }
       }
@@ -12963,8 +13071,64 @@
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 1460,
+      "name": "B. Saka",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 47315,
+      "name": "M. Zubimendi",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 356041,
+      "name": "C. Baleba",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 2467,
+      "name": "L. Martinez",
+      "type": "Missing Fixture",
+      "reason": "Injury"
+     },
+     {
+      "id": 115589,
+      "name": "B. Sesko",
+      "type": "Missing Fixture",
+      "reason": "Leg Injury"
+     },
+     {
+      "id": 51494,
+      "name": "M. Ugarte",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 342970,
+      "name": "L. Yoro",
+      "type": "Missing Fixture",
+      "reason": "Hamstring Injury"
+     },
+     {
+      "id": 1165,
+      "name": "M. Cunha",
+      "type": "Questionable",
+      "reason": "Injury"
+     },
+     {
+      "id": 532,
+      "name": "M. de Ligt",
+      "type": "Questionable",
+      "reason": "Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
