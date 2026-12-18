@@ -3,7 +3,7 @@
  "name": "La Liga",
  "country": "Spain",
  "season": 2026,
- "updated": "2026-12-18T15:44:15.363929+00:00",
+ "updated": "2026-12-18T20:29:56.318574+00:00",
  "matches_used": 922,
  "fixtures": [
   {
@@ -26,7 +26,7 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 5.9,
+     "goals_lost_pct": 5.8,
      "defence_hit_pct": 0.0,
      "key_out": []
     },
@@ -1188,16 +1188,16 @@
       "reason": "Knee Injury - ACL"
      },
      {
+      "id": 433,
+      "name": "Marcao",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
       "id": 438263,
       "name": "M. Sierra",
       "type": "Missing Fixture",
       "reason": "Shoulder Injury"
-     },
-     {
-      "id": 174927,
-      "name": "A. Sangante",
-      "type": "Questionable",
-      "reason": "Leg Injury"
      }
     ],
     "away": [
@@ -3080,11 +3080,9 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 3.0,
-     "defence_hit_pct": 4.0,
-     "key_out": [
-      "Abel Bretones"
-     ]
+     "goals_lost_pct": 0.0,
+     "defence_hit_pct": 0.0,
+     "key_out": []
     },
     "away": {
      "goals_lost_pct": 4.3,
@@ -3095,13 +3093,13 @@
      ]
     }
    },
-   "home_pct": 23.7,
-   "draw_pct": 25.6,
-   "away_pct": 50.7,
-   "xg_home": 1.11,
-   "xg_away": 1.72,
-   "over25": 53.8,
-   "btts": 56.0,
+   "home_pct": 25.5,
+   "draw_pct": 26.2,
+   "away_pct": 48.3,
+   "xg_home": 1.15,
+   "xg_away": 1.65,
+   "over25": 53.0,
+   "btts": 56.1,
    "cards5": 49.6,
    "cards": {
     "exp": 4.73,
@@ -4166,6 +4164,14 @@
        "inv": 33.9
       },
       {
+       "id": 47574,
+       "name": "Moi Gómez",
+       "pos": "Attacker",
+       "g": 7.6,
+       "a": 13.2,
+       "inv": 19.8
+      },
+      {
        "id": 264470,
        "name": "Raul Moro",
        "pos": "Attacker",
@@ -4180,14 +4186,6 @@
        "g": 7.5,
        "a": 6.1,
        "inv": 13.2
-      },
-      {
-       "id": 146751,
-       "name": "Raúl García",
-       "pos": "Attacker",
-       "g": 8.5,
-       "a": 5.0,
-       "inv": 13.1
       }
      ]
     },
@@ -4300,22 +4298,10 @@
    "injuries": {
     "home": [
      {
-      "id": 181259,
-      "name": "A. Bretones",
-      "type": "Missing Fixture",
-      "reason": "Calf Injury"
-     },
-     {
       "id": 47448,
       "name": "A. Fernandez",
       "type": "Missing Fixture",
       "reason": "Calf Injury"
-     },
-     {
-      "id": 47574,
-      "name": "M. Gomez",
-      "type": "Missing Fixture",
-      "reason": "Muscle Injury"
      }
     ],
     "away": [
@@ -4872,27 +4858,25 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 7.8,
+     "goals_lost_pct": 6.7,
      "defence_hit_pct": 0.0,
      "key_out": [
       "Lamine Yamal"
      ]
     },
     "away": {
-     "goals_lost_pct": 8.0,
+     "goals_lost_pct": 4.8,
      "defence_hit_pct": 0.0,
-     "key_out": [
-      "Gonçalo Guedes"
-     ]
+     "key_out": []
     }
    },
-   "home_pct": 87.8,
-   "draw_pct": 8.0,
-   "away_pct": 4.2,
-   "xg_home": 3.96,
-   "xg_away": 0.94,
-   "over25": 86.6,
-   "btts": 60.1,
+   "home_pct": 87.7,
+   "draw_pct": 7.9,
+   "away_pct": 4.3,
+   "xg_home": 4.0,
+   "xg_away": 0.98,
+   "over25": 87.3,
+   "btts": 61.4,
    "cards5": 46.9,
    "cards": {
     "exp": 4.57,
@@ -6095,6 +6079,14 @@
        "inv": 30.2
       },
       {
+       "id": 930,
+       "name": "Carlos Soler",
+       "pos": "Midfielder",
+       "g": 8.4,
+       "a": 10.9,
+       "inv": 18.5
+      },
+      {
        "id": 61774,
        "name": "O. Óskarsson",
        "pos": "Attacker",
@@ -6109,14 +6101,6 @@
        "g": 15.7,
        "a": 1.6,
        "inv": 17.1
-      },
-      {
-       "id": 925,
-       "name": "Gonçalo Guedes",
-       "pos": "Attacker",
-       "g": 12.2,
-       "a": 4.7,
-       "inv": 16.3
       }
      ]
     }
@@ -6146,18 +6130,6 @@
       "name": "Lamine Yamal",
       "type": "Missing Fixture",
       "reason": "Hamstring Injury"
-     },
-     {
-      "id": 133609,
-      "name": "Pedri",
-      "type": "Missing Fixture",
-      "reason": "Groin Injury"
-     },
-     {
-      "id": 568001,
-      "name": "X. Espart",
-      "type": "Questionable",
-      "reason": "Ankle Injury"
      }
     ],
     "away": [
@@ -6168,22 +6140,16 @@
       "reason": "Hamstring Injury"
      },
      {
+      "id": 387139,
+      "name": "J. Ochieng",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
       "id": 737,
       "name": "A. Odriozola",
       "type": "Missing Fixture",
       "reason": "Knee Injury - ACL"
-     },
-     {
-      "id": 930,
-      "name": "C. Soler",
-      "type": "Missing Fixture",
-      "reason": "Hamstring Injury"
-     },
-     {
-      "id": 925,
-      "name": "G. Guedes",
-      "type": "Questionable",
-      "reason": "Ankle Injury"
      }
     ]
    },
@@ -6624,11 +6590,9 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 2.5,
-     "defence_hit_pct": 2.0,
-     "key_out": [
-      "F. Lejeune"
-     ]
+     "goals_lost_pct": 1.7,
+     "defence_hit_pct": 0.0,
+     "key_out": []
     },
     "away": {
      "goals_lost_pct": 6.3,
@@ -6640,13 +6604,13 @@
      ]
     }
    },
-   "home_pct": 70.0,
-   "draw_pct": 19.5,
-   "away_pct": 10.5,
-   "xg_home": 2.2,
-   "xg_away": 0.74,
-   "over25": 56.2,
-   "btts": 47.1,
+   "home_pct": 70.7,
+   "draw_pct": 19.2,
+   "away_pct": 10.1,
+   "xg_home": 2.22,
+   "xg_away": 0.72,
+   "over25": 56.3,
+   "btts": 46.6,
    "cards5": 51.9,
    "cards": {
     "exp": 4.87,
@@ -7520,11 +7484,11 @@
     },
     "away": {
      "fh": 40.081176841232704,
-     "sh": 43.45833057359897,
+     "sh": 43.45833057359896,
      "any": 66.12089708537997
     },
     "match_fh": 74.97403775697755,
-    "match_sh": 75.45857530372754
+    "match_sh": 75.45857530372753
    },
    "players": {
     "home": {
@@ -7741,10 +7705,10 @@
       "reason": "Knee Injury"
      },
      {
-      "id": 18895,
-      "name": "F. Lejeune",
+      "id": 91745,
+      "name": "Alemao",
       "type": "Questionable",
-      "reason": "Muscle Injury"
+      "reason": "Injury"
      },
      {
       "id": 314006,
@@ -8818,7 +8782,7 @@
      "any": 71.87246096200066
     },
     "away": {
-     "fh": 49.01731957886318,
+     "fh": 49.01731957886317,
      "sh": 60.190023193421936,
      "any": 79.70380674897362
     },
@@ -9062,12 +9026,6 @@
       "name": "A. Nunez",
       "type": "Missing Fixture",
       "reason": "Surgery"
-     },
-     {
-      "id": 47348,
-      "name": "B. Iglesias",
-      "type": "Questionable",
-      "reason": "Injury"
      }
     ],
     "away": [
@@ -9548,21 +9506,20 @@
      ]
     },
     "away": {
-     "goals_lost_pct": 8.5,
-     "defence_hit_pct": 6.0,
+     "goals_lost_pct": 6.0,
+     "defence_hit_pct": 4.0,
      "key_out": [
-      "Buba Sangaré",
       "F. Redondo"
      ]
     }
    },
-   "home_pct": 48.5,
-   "draw_pct": 26.9,
-   "away_pct": 24.6,
-   "xg_home": 1.6,
-   "xg_away": 1.07,
-   "over25": 49.9,
-   "btts": 53.4,
+   "home_pct": 47.1,
+   "draw_pct": 27.1,
+   "away_pct": 25.8,
+   "xg_home": 1.57,
+   "xg_away": 1.1,
+   "over25": 49.8,
+   "btts": 53.8,
    "cards5": 51.2,
    "cards": {
     "exp": 4.83,
@@ -10486,7 +10443,7 @@
    },
    "goals": {
     "home": {
-     "fh": 47.21094966289421,
+     "fh": 47.210949662894194,
      "sh": 58.76282206694842,
      "any": 78.23128538331952
     },
@@ -10495,7 +10452,7 @@
      "sh": 58.225099525497484,
      "any": 75.55567075834794
     },
-    "match_fh": 69.11080787416947,
+    "match_fh": 69.11080787416945,
     "match_sh": 82.7732099599742
    },
    "players": {
@@ -10763,34 +10720,10 @@
       "reason": "Yellow Cards"
      },
      {
-      "id": 199824,
-      "name": "R. Sanchez",
-      "type": "Missing Fixture",
-      "reason": "Groin Injury"
-     },
-     {
       "id": 284415,
       "name": "Y. Santiago",
       "type": "Missing Fixture",
       "reason": "Knee Injury"
-     },
-     {
-      "id": 47378,
-      "name": "P. Bigas",
-      "type": "Questionable",
-      "reason": "Injury"
-     },
-     {
-      "id": 446067,
-      "name": "A. Sangare",
-      "type": "Questionable",
-      "reason": "Muscle Injury"
-     },
-     {
-      "id": 46982,
-      "name": "G. Villar",
-      "type": "Questionable",
-      "reason": "Muscle Injury"
      }
     ]
    },
@@ -11096,8 +11029,8 @@
    "ref_cards": null,
    "ref_games": null,
    "pick": "Draw",
-   "model_pick": "Away",
-   "call_reason": "too close to call, bookmakers disagree",
+   "model_pick": "Draw",
+   "call_reason": "",
    "low_data": false,
    "market": {
     "home": 39.9,
@@ -11114,20 +11047,21 @@
      ]
     },
     "away": {
-     "goals_lost_pct": 4.7,
+     "goals_lost_pct": 8.0,
      "defence_hit_pct": 4.0,
      "key_out": [
+      "Iván Romero",
       "Manu Sánchez"
      ]
     }
    },
-   "home_pct": 31.6,
-   "draw_pct": 33.5,
-   "away_pct": 34.8,
+   "home_pct": 32.4,
+   "draw_pct": 33.9,
+   "away_pct": 33.7,
    "xg_home": 0.94,
-   "xg_away": 1.0,
-   "over25": 30.8,
-   "btts": 39.7,
+   "xg_away": 0.97,
+   "over25": 29.9,
+   "btts": 38.9,
    "cards5": 55.3,
    "cards": {
     "exp": 5.09,
@@ -12035,16 +11969,16 @@
    },
    "goals": {
     "home": {
-     "fh": 35.61895169678942,
+     "fh": 35.618951696789416,
      "sh": 46.85354377686314,
-     "any": 65.78375434753761
+     "any": 65.7837543475376
     },
     "away": {
      "fh": 38.231791318722784,
      "sh": 55.86044051600314,
      "any": 72.73578478692832
     },
-    "match_fh": 60.23297973287901,
+    "match_fh": 60.232979732879,
     "match_sh": 76.54138834175215
    },
    "players": {
@@ -12316,6 +12250,12 @@
       "name": "J. Toljan",
       "type": "Missing Fixture",
       "reason": "Hamstring Injury"
+     },
+     {
+      "id": 192032,
+      "name": "I. Romero",
+      "type": "Questionable",
+      "reason": "Injury"
      }
     ]
    },
