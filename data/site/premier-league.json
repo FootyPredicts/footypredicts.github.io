@@ -3,7 +3,7 @@
  "name": "Premier League",
  "country": "England",
  "season": 2026,
- "updated": "2026-12-18T20:29:52.876104+00:00",
+ "updated": "2026-12-18T23:53:37.681632+00:00",
  "matches_used": 910,
  "fixtures": [
   {
@@ -7327,7 +7327,7 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 3.7,
+     "goals_lost_pct": 3.8,
      "defence_hit_pct": 4.0,
      "key_out": [
       "L. Dunk"
@@ -7339,7 +7339,7 @@
      "key_out": []
     }
    },
-   "home_pct": 74.6,
+   "home_pct": 74.5,
    "draw_pct": 16.5,
    "away_pct": 8.9,
    "xg_home": 2.53,
@@ -8515,6 +8515,12 @@
       "name": "Z. Yohanna",
       "type": "Missing Fixture",
       "reason": "Thigh Injury"
+     },
+     {
+      "id": 64003,
+      "name": "P. Struijk",
+      "type": "Questionable",
+      "reason": "Injury"
      }
     ],
     "away": [
@@ -13638,23 +13644,27 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 5.5,
      "defence_hit_pct": 0.0,
-     "key_out": []
+     "key_out": [
+      "E. Emegha"
+     ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 2.0,
+     "defence_hit_pct": 4.0,
+     "key_out": [
+      "V. Lindelöf"
+     ]
     }
    },
-   "home_pct": 44.9,
-   "draw_pct": 23.1,
-   "away_pct": 32.0,
-   "xg_home": 1.96,
-   "xg_away": 1.64,
-   "over25": 69.6,
-   "btts": 69.9,
+   "home_pct": 44.7,
+   "draw_pct": 23.4,
+   "away_pct": 31.9,
+   "xg_home": 1.92,
+   "xg_away": 1.61,
+   "over25": 68.4,
+   "btts": 68.9,
    "cards5": 49.0,
    "cards": {
     "exp": 4.68,
@@ -14897,13 +14907,62 @@
     }
    },
    "injuries": {
-    "home": [],
+    "home": [
+     {
+      "id": 422780,
+      "name": "A. Anselmino",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 203762,
+      "name": "E. Emegha",
+      "type": "Missing Fixture",
+      "reason": "Hamstring Injury"
+     },
+     {
+      "id": 341642,
+      "name": "J. Hato",
+      "type": "Missing Fixture",
+      "reason": "Back Injury"
+     },
+     {
+      "id": 19545,
+      "name": "R. James",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 506618,
+      "name": "M. Nicoll-Jazuli",
+      "type": "Questionable",
+      "reason": "Injury"
+     }
+    ],
     "away": [
+     {
+      "id": 284324,
+      "name": "A. Garnacho",
+      "type": "Missing Fixture",
+      "reason": "Loan Agreement"
+     },
+     {
+      "id": 511,
+      "name": "L. Goretzka",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 889,
+      "name": "V. Lindelof",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
      {
       "id": 162714,
       "name": "A. Onana",
       "type": "Missing Fixture",
-      "reason": "Jumpers Knee"
+      "reason": "Knee Injury - ACL"
      }
     ]
    },

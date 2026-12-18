@@ -3,7 +3,7 @@
  "name": "La Liga",
  "country": "Spain",
  "season": 2026,
- "updated": "2026-12-18T20:29:56.318574+00:00",
+ "updated": "2026-12-18T23:53:41.140923+00:00",
  "matches_used": 922,
  "fixtures": [
   {
@@ -13906,23 +13906,23 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 0.2,
      "defence_hit_pct": 0.0,
      "key_out": []
     },
     "away": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 5.6,
      "defence_hit_pct": 0.0,
      "key_out": []
     }
    },
-   "home_pct": 41.8,
-   "draw_pct": 27.0,
-   "away_pct": 31.2,
+   "home_pct": 43.2,
+   "draw_pct": 27.3,
+   "away_pct": 29.5,
    "xg_home": 1.51,
-   "xg_away": 1.28,
-   "over25": 52.8,
-   "btts": 57.2,
+   "xg_away": 1.21,
+   "over25": 51.0,
+   "btts": 55.6,
    "cards5": 45.1,
    "cards": {
     "exp": 4.46,
@@ -15041,19 +15041,69 @@
        "inv": 20.3
       },
       {
-       "id": 1697,
-       "name": "Pablo Fornals",
-       "pos": "Midfielder",
-       "g": 5.3,
-       "a": 11.4,
-       "inv": 16.1
+       "id": 149551,
+       "name": "T. Parrott",
+       "pos": "Attacker",
+       "g": 7.9,
+       "a": 4.3,
+       "inv": 11.9
       }
      ]
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 47271,
+      "name": "Y. Alvarez",
+      "type": "Missing Fixture",
+      "reason": "Calf Injury"
+     },
+     {
+      "id": 332305,
+      "name": "U. Egiluz",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 47291,
+      "name": "G. Guruzeta",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     }
+    ],
+    "away": [
+     {
+      "id": 9971,
+      "name": "Antony",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 748,
+      "name": "D. Ceballos",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 1697,
+      "name": "P. Fornals",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 355004,
+      "name": "V. Gomez",
+      "type": "Missing Fixture",
+      "reason": "Back Injury"
+     },
+     {
+      "id": 1578,
+      "name": "G. Lo Celso",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
