@@ -3,1373 +3,9 @@
  "name": "Serie A",
  "country": "Italy",
  "season": 2026,
- "updated": "2026-12-19T14:58:47.900039+00:00",
+ "updated": "2026-12-19T19:05:24.109523+00:00",
  "matches_used": 912,
  "fixtures": [
-  {
-   "id": 1550244,
-   "kickoff": "2026-12-19T14:00:00",
-   "round": "Regular Season - 16",
-   "home": "Sassuolo",
-   "away": "Parma",
-   "referee": "R. Abisso",
-   "ref_cards": 4.08,
-   "ref_games": 26,
-   "pick": "Home",
-   "model_pick": "Home",
-   "call_reason": "",
-   "low_data": false,
-   "market": {
-    "home": 51.5,
-    "draw": 26.2,
-    "away": 22.3
-   },
-   "injury_effect": {
-    "home": {
-     "goals_lost_pct": 4.8,
-     "defence_hit_pct": 0.0,
-     "key_out": [
-      "Vasilije Adžić"
-     ]
-    },
-    "away": {
-     "goals_lost_pct": 3.9,
-     "defence_hit_pct": 0.0,
-     "key_out": []
-    }
-   },
-   "home_pct": 42.3,
-   "draw_pct": 31.1,
-   "away_pct": 26.6,
-   "xg_home": 1.24,
-   "xg_away": 0.93,
-   "over25": 36.7,
-   "btts": 43.9,
-   "cards5": 34.1,
-   "cards": {
-    "exp": 3.84,
-    "home": 2.04,
-    "away": 1.8,
-    "over": {
-     "2.5": 72.4,
-     "3.5": 52.7,
-     "4.5": 34.1,
-     "5.5": 19.8,
-     "6.5": 10.4
-    }
-   },
-   "form": {
-    "home": {
-     "played": 7,
-     "win": 28.57142857142857,
-     "over25": 57.14285714285714,
-     "btts": 71.42857142857143
-    },
-    "away": {
-     "played": 7,
-     "win": 14.285714285714285,
-     "over25": 71.42857142857143,
-     "btts": 28.57142857142857
-    }
-   },
-   "venue": {
-    "home": {
-     "games": [
-      {
-       "date": "11/10/2026",
-       "home": "Sassuolo",
-       "away": "AC Milan",
-       "hg": 1,
-       "ag": 1,
-       "ht": [
-        0,
-        0
-       ],
-       "ref": "F. Fourneau",
-       "sx": {
-        "h": {
-         "pos": 41.0,
-         "xg": 1.19,
-         "sh": 10.0,
-         "sot": 4.0,
-         "co": 3.0,
-         "fo": 13.0,
-         "of": 1.0,
-         "sv": 5.0,
-         "yc": 2.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 59.0,
-         "xg": 1.18,
-         "sh": 11.0,
-         "sot": 6.0,
-         "co": 5.0,
-         "fo": 11.0,
-         "of": 0.0,
-         "sv": 3.0,
-         "yc": 4.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Adrien Rabiot",
-         "t": "a",
-         "m": 63
-        },
-        {
-         "n": "Cas Odenthal",
-         "t": "h",
-         "m": 68
-        }
-       ],
-       "cards": [
-        {
-         "n": "Pervis Estupinan",
-         "t": "a",
-         "m": 41,
-         "r": false
-        },
-        {
-         "n": "Koni De Winter",
-         "t": "a",
-         "m": 45,
-         "r": false
-        },
-        {
-         "n": "Domenico Berardi",
-         "t": "h",
-         "m": 64,
-         "r": false
-        },
-        {
-         "n": "Gonçalo Ramos",
-         "t": "a",
-         "m": 87,
-         "r": false
-        },
-        {
-         "n": "Strahinja Pavlovic",
-         "t": "a",
-         "m": 90,
-         "r": false
-        },
-        {
-         "n": "Kristian Thorstvedt",
-         "t": "h",
-         "m": 90,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "27/10/2026",
-       "home": "Sassuolo",
-       "away": "Lazio",
-       "hg": 2,
-       "ag": 6,
-       "ht": [
-        2,
-        4
-       ],
-       "ref": "L. Zufferli",
-       "sx": {
-        "h": {
-         "pos": 42.0,
-         "xg": 0.8,
-         "sh": 9.0,
-         "sot": 1.0,
-         "co": 2.0,
-         "fo": 7.0,
-         "of": 3.0,
-         "sv": 2.0,
-         "yc": 1.0,
-         "rc": 1.0
-        },
-        "a": {
-         "pos": 58.0,
-         "xg": 3.59,
-         "sh": 16.0,
-         "sot": 8.0,
-         "co": 1.0,
-         "fo": 13.0,
-         "of": 1.0,
-         "sv": 0.0,
-         "yc": 1.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Kenneth Taylor",
-         "t": "a",
-         "m": 2
-        },
-        {
-         "n": "Gustav Isaksen",
-         "t": "a",
-         "m": 13
-        },
-        {
-         "n": "Romano Floriani Mussolini",
-         "t": "a",
-         "m": 16
-        },
-        {
-         "n": "Sebastiano Esposito",
-         "t": "h",
-         "m": 43
-        },
-        {
-         "n": "Mattia Zaccagni",
-         "t": "a",
-         "m": 45
-        },
-        {
-         "n": "Tijjani Noslin",
-         "t": "a",
-         "m": 55
-        },
-        {
-         "n": "Tijjani Noslin",
-         "t": "a",
-         "m": 65
-        }
-       ],
-       "cards": [
-        {
-         "n": "Kenneth Taylor",
-         "t": "a",
-         "m": 28,
-         "r": false
-        },
-        {
-         "n": "Kristian Thorstvedt",
-         "t": "h",
-         "m": 31,
-         "r": true
-        },
-        {
-         "n": "Domenico Berardi",
-         "t": "h",
-         "m": 54,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "02/11/2026",
-       "home": "Sassuolo",
-       "away": "Fiorentina",
-       "hg": 2,
-       "ag": 4,
-       "ht": [
-        1,
-        1
-       ],
-       "ref": "M. Marcenaro",
-       "sx": {
-        "h": {
-         "pos": 58.0,
-         "xg": 1.02,
-         "sh": 7.0,
-         "sot": 2.0,
-         "co": 5.0,
-         "fo": 12.0,
-         "of": 4.0,
-         "sv": 2.0,
-         "yc": 2.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 42.0,
-         "xg": 2.41,
-         "sh": 15.0,
-         "sot": 6.0,
-         "co": 3.0,
-         "fo": 15.0,
-         "of": 0.0,
-         "sv": 0.0,
-         "yc": 3.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Armand Lauriente",
-         "t": "h",
-         "m": 25
-        },
-        {
-         "n": "Mateo Pellegrino",
-         "t": "a",
-         "m": 45
-        },
-        {
-         "n": "Alieu Njie",
-         "t": "a",
-         "m": 50
-        },
-        {
-         "n": "Armand Lauriente",
-         "t": "h",
-         "m": 65
-        },
-        {
-         "n": "Franco Mastantuono",
-         "t": "a",
-         "m": 79
-        },
-        {
-         "n": "Víctor Valdepeñas Talavera",
-         "t": "a",
-         "m": 90
-        }
-       ],
-       "cards": [
-        {
-         "n": "Ibrahim Sulemana",
-         "t": "h",
-         "m": 40,
-         "r": false
-        },
-        {
-         "n": "Radu Drăguşin",
-         "t": "a",
-         "m": 42,
-         "r": false
-        },
-        {
-         "n": "Alieu Njie",
-         "t": "a",
-         "m": 44,
-         "r": false
-        },
-        {
-         "n": "Wilfried Gnonto",
-         "t": "a",
-         "m": 90,
-         "r": false
-        },
-        {
-         "n": "Gabriel Kulla",
-         "t": "h",
-         "m": 90,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "22/11/2026",
-       "home": "Sassuolo",
-       "away": "Genoa",
-       "hg": 0,
-       "ag": 2,
-       "ht": [
-        0,
-        2
-       ],
-       "ref": "M. Sole Ferrieri Caputi",
-       "sx": {
-        "h": {
-         "pos": 65.0,
-         "xg": 1.74,
-         "sh": 25.0,
-         "sot": 7.0,
-         "co": 5.0,
-         "fo": 11.0,
-         "of": 2.0,
-         "sv": 2.0,
-         "yc": 1.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 35.0,
-         "xg": 2.16,
-         "sh": 11.0,
-         "sot": 5.0,
-         "co": 3.0,
-         "fo": 9.0,
-         "of": 0.0,
-         "sv": 7.0,
-         "yc": 0.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Milutin Osmajić",
-         "t": "a",
-         "m": 26
-        },
-        {
-         "n": "Milutin Osmajić",
-         "t": "a",
-         "m": 38
-        }
-       ],
-       "cards": [
-        {
-         "n": "Kristian Thorstvedt",
-         "t": "h",
-         "m": 63,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "29/11/2026",
-       "home": "Sassuolo",
-       "away": "Napoli",
-       "hg": 0,
-       "ag": 0,
-       "ht": [
-        0,
-        0
-       ],
-       "ref": "M. Guida",
-       "sx": {
-        "h": {
-         "pos": 39.0,
-         "xg": 0.92,
-         "sh": 11.0,
-         "sot": 1.0,
-         "co": 1.0,
-         "fo": 9.0,
-         "of": 4.0,
-         "sv": 7.0,
-         "yc": 2.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 61.0,
-         "xg": 1.7,
-         "sh": 21.0,
-         "sot": 8.0,
-         "co": 10.0,
-         "fo": 8.0,
-         "of": 1.0,
-         "sv": 1.0,
-         "yc": 1.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [],
-       "cards": [
-        {
-         "n": "Jay Idzes",
-         "t": "h",
-         "m": 35,
-         "r": false
-        },
-        {
-         "n": "Nemanja Matić",
-         "t": "h",
-         "m": 57,
-         "r": false
-        },
-        {
-         "n": "David Neres",
-         "t": "a",
-         "m": 80,
-         "r": false
-        }
-       ]
-      }
-     ],
-     "played": 7,
-     "w": 2,
-     "d": 2,
-     "l": 3,
-     "last5": "DLLLD",
-     "gf": 1.43,
-     "ga": 2.29,
-     "cs": 14,
-     "fts": 29,
-     "sh": 13.0,
-     "sot": 4.0,
-     "co": 3.3,
-     "yc": 1.9
-    },
-    "away": {
-     "games": [
-      {
-       "date": "10/10/2026",
-       "home": "Inter",
-       "away": "Parma",
-       "hg": 3,
-       "ag": 0,
-       "ht": [
-        3,
-        0
-       ],
-       "ref": "K. Bonacina",
-       "sx": {
-        "h": {
-         "pos": 59.0,
-         "xg": 2.42,
-         "sh": 19.0,
-         "sot": 6.0,
-         "co": 3.0,
-         "fo": 13.0,
-         "of": 6.0,
-         "sv": 2.0,
-         "pp": 91.0,
-         "yc": 0.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 41.0,
-         "xg": 0.46,
-         "sh": 9.0,
-         "sot": 2.0,
-         "co": 1.0,
-         "fo": 9.0,
-         "of": 2.0,
-         "sv": 4.0,
-         "pp": 85.0,
-         "yc": 0.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "P. Sucic",
-         "t": "h",
-         "m": 13
-        },
-        {
-         "n": "H. Calhanoglu",
-         "t": "h",
-         "m": 18
-        },
-        {
-         "n": "M. Thuram",
-         "t": "h",
-         "m": 31
-        }
-       ],
-       "cards": []
-      },
-      {
-       "date": "24/10/2026",
-       "home": "Lazio",
-       "away": "Parma",
-       "hg": 2,
-       "ag": 1,
-       "ht": [
-        0,
-        0
-       ],
-       "ref": "A. Ruben Arena",
-       "sx": {
-        "h": {
-         "pos": 68.0,
-         "xg": 1.82,
-         "sh": 21.0,
-         "sot": 5.0,
-         "co": 8.0,
-         "fo": 5.0,
-         "of": 2.0,
-         "sv": 3.0,
-         "yc": 1.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 32.0,
-         "xg": 0.87,
-         "sh": 10.0,
-         "sot": 4.0,
-         "co": 3.0,
-         "fo": 12.0,
-         "of": 3.0,
-         "sv": 4.0,
-         "yc": 1.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Kenneth Taylor",
-         "t": "h",
-         "m": 50
-        },
-        {
-         "n": "Simone Lontani",
-         "t": "a",
-         "m": 90
-        }
-       ],
-       "cards": [
-        {
-         "n": "Oliver Provstgaard",
-         "t": "h",
-         "m": 30,
-         "r": false
-        },
-        {
-         "n": "Vincent Sierro",
-         "t": "a",
-         "m": 38,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "02/11/2026",
-       "home": "Atalanta",
-       "away": "Parma",
-       "hg": 0,
-       "ag": 3,
-       "ht": [
-        0,
-        1
-       ],
-       "ref": "V. Crezzini",
-       "sx": {
-        "h": {
-         "pos": 70.0,
-         "xg": 3.02,
-         "sh": 20.0,
-         "sot": 6.0,
-         "co": 8.0,
-         "fo": 8.0,
-         "of": 4.0,
-         "sv": 1.0,
-         "yc": 0.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 30.0,
-         "xg": 0.52,
-         "sh": 6.0,
-         "sot": 3.0,
-         "co": 5.0,
-         "fo": 10.0,
-         "of": 0.0,
-         "sv": 6.0,
-         "yc": 0.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Giovanni Fabbian",
-         "t": "a",
-         "m": 41
-        },
-        {
-         "n": "Simone Lontani",
-         "t": "a",
-         "m": 58
-        }
-       ],
-       "cards": []
-      },
-      {
-       "date": "28/11/2026",
-       "home": "Frosinone",
-       "away": "Parma",
-       "hg": 3,
-       "ag": 0,
-       "ht": [
-        0,
-        0
-       ],
-       "ref": "K. Bonacina",
-       "sx": {
-        "h": {
-         "pos": 55.0,
-         "xg": 2.05,
-         "sh": 22.0,
-         "sot": 10.0,
-         "co": 10.0,
-         "fo": 19.0,
-         "of": 3.0,
-         "sv": 3.0,
-         "yc": 1.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 45.0,
-         "xg": 0.68,
-         "sh": 14.0,
-         "sot": 4.0,
-         "co": 5.0,
-         "fo": 7.0,
-         "of": 2.0,
-         "sv": 7.0,
-         "yc": 3.0,
-         "rc": 0.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Tomas Bobcek",
-         "t": "h",
-         "m": 55
-        },
-        {
-         "n": "Tomas Bobcek",
-         "t": "h",
-         "m": 61
-        },
-        {
-         "n": "Tomas Bobcek",
-         "t": "h",
-         "m": 79
-        }
-       ],
-       "cards": [
-        {
-         "n": "Enrico Delprato",
-         "t": "a",
-         "m": 28,
-         "r": false
-        },
-        {
-         "n": "Ilario Monterisi",
-         "t": "h",
-         "m": 33,
-         "r": false
-        },
-        {
-         "n": "Hans Nicolussi Caviglia",
-         "t": "a",
-         "m": 41,
-         "r": false
-        },
-        {
-         "n": "Nesta Elphege",
-         "t": "a",
-         "m": 71,
-         "r": false
-        }
-       ]
-      },
-      {
-       "date": "06/12/2026",
-       "home": "AC Milan",
-       "away": "Parma",
-       "hg": 1,
-       "ag": 0,
-       "ht": [
-        0,
-        0
-       ],
-       "ref": "D. Chiffi",
-       "sx": {
-        "h": {
-         "pos": 65.0,
-         "xg": 1.53,
-         "sh": 19.0,
-         "sot": 4.0,
-         "co": 11.0,
-         "fo": 9.0,
-         "of": 1.0,
-         "sv": 0.0,
-         "yc": 0.0,
-         "rc": 0.0
-        },
-        "a": {
-         "pos": 35.0,
-         "xg": 0.63,
-         "sh": 4.0,
-         "sot": 0.0,
-         "co": 0.0,
-         "fo": 11.0,
-         "of": 1.0,
-         "sv": 2.0,
-         "yc": 2.0,
-         "rc": 1.0
-        }
-       },
-       "goals": [
-        {
-         "n": "Ardon Jashari",
-         "t": "h",
-         "m": 83
-        }
-       ],
-       "cards": [
-        {
-         "n": "Abdoulaye Niakhate Ndiaye",
-         "t": "a",
-         "m": 49,
-         "r": false
-        },
-        {
-         "n": "Giovanni Fabbian",
-         "t": "a",
-         "m": 70,
-         "r": false
-        },
-        {
-         "n": "Giovanni Fabbian",
-         "t": "a",
-         "m": 90,
-         "r": true
-        }
-       ]
-      }
-     ],
-     "played": 7,
-     "w": 1,
-     "d": 0,
-     "l": 6,
-     "last5": "LLWLL",
-     "gf": 0.71,
-     "ga": 1.86,
-     "cs": 14,
-     "fts": 57,
-     "sh": 8.4,
-     "sot": 2.9,
-     "co": 2.9,
-     "yc": 1.3
-    }
-   },
-   "goals": {
-    "home": {
-     "fh": 41.23236732574669,
-     "sh": 51.119394009349996,
-     "any": 71.27402502246575
-    },
-    "away": {
-     "fh": 34.364444452915976,
-     "sh": 50.86144945601424,
-     "any": 67.74763936267027
-    },
-    "match_fh": 61.42753781238417,
-    "match_sh": 75.98077871907792
-   },
-   "players": {
-    "home": {
-     "scorers": [
-      {
-       "id": 30537,
-       "name": "D. Berardi",
-       "p": 24.0,
-       "gl": 2,
-       "as": 0,
-       "ap": 13,
-       "price": {
-        "odd": 2.5,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 2.5
-        }
-       }
-      },
-      {
-       "id": 2215,
-       "name": "A. Laurienté",
-       "p": 21.5,
-       "gl": 2,
-       "as": 1,
-       "ap": 15,
-       "price": {
-        "odd": 2.88,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 2.88
-        }
-       }
-      }
-     ],
-     "bookings": [
-      {
-       "id": 129119,
-       "name": "I. Van der Brempt",
-       "p": 20.9,
-       "yc": 2,
-       "rc": 0,
-       "ap": 7,
-       "price": {
-        "odd": 4.75,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 4.75
-        }
-       }
-      },
-      {
-       "id": 37651,
-       "name": "J. Idzes",
-       "p": 19.2,
-       "yc": 2,
-       "rc": 0,
-       "ap": 9,
-       "price": {
-        "odd": 4.33,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 4.33
-        }
-       }
-      }
-     ],
-     "defender": {
-      "id": 382448,
-      "name": "S. Cinquegrano",
-      "sot": 2
-     },
-     "cap": [
-      {
-       "id": 2215,
-       "name": "A. Laurienté",
-       "pos": "Attacker",
-       "g": 21.5,
-       "a": 9.2,
-       "inv": 28.7
-      },
-      {
-       "id": 30537,
-       "name": "D. Berardi",
-       "pos": "Attacker",
-       "g": 24.0,
-       "a": 3.7,
-       "inv": 26.8
-      },
-      {
-       "id": 215,
-       "name": "S. Esposito",
-       "pos": "Attacker",
-       "g": 17.1,
-       "a": 9.7,
-       "inv": 25.1
-      },
-      {
-       "id": 455245,
-       "name": "D. Bakola",
-       "pos": "Midfielder",
-       "g": 6.6,
-       "a": 16.8,
-       "inv": 22.2
-      }
-     ]
-    },
-    "away": {
-     "scorers": [
-      {
-       "id": 194905,
-       "name": "D. Romero",
-       "p": 24.5,
-       "gl": 2,
-       "as": 0,
-       "ap": 10,
-       "price": {
-        "odd": 3.75,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 3.75
-        }
-       }
-      },
-      {
-       "id": 483670,
-       "name": "S. Lontani",
-       "p": 19.4,
-       "gl": 3,
-       "as": 0,
-       "ap": 13,
-       "price": {
-        "odd": 3.75,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 3.75
-        }
-       }
-      }
-     ],
-     "bookings": [
-      {
-       "id": 203483,
-       "name": "A. N&apos;Diaye",
-       "p": 28.9,
-       "yc": 2,
-       "rc": 1,
-       "ap": 6,
-       "price": null
-      },
-      {
-       "id": 30420,
-       "name": "E. Del Prato",
-       "p": 22.6,
-       "yc": 4,
-       "rc": 0,
-       "ap": 15,
-       "price": {
-        "odd": 2.2,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 2.2
-        }
-       }
-      }
-     ],
-     "defender": {
-      "id": 91358,
-      "name": "E. Valeri",
-      "sot": 3
-     },
-     "cap": [
-      {
-       "id": 194905,
-       "name": "D. Romero",
-       "pos": "Attacker",
-       "g": 24.5,
-       "a": 4.1,
-       "inv": 27.5
-      },
-      {
-       "id": 301924,
-       "name": "N. Elphege",
-       "pos": "Attacker",
-       "g": 18.2,
-       "a": 10.9,
-       "inv": 27.1
-      },
-      {
-       "id": 194750,
-       "name": "E. Touré",
-       "pos": "Attacker",
-       "g": 14.8,
-       "a": 10.1,
-       "inv": 23.4
-      },
-      {
-       "id": 483670,
-       "name": "S. Lontani",
-       "pos": "Attacker",
-       "g": 19.4,
-       "a": 3.5,
-       "inv": 22.2
-      }
-     ]
-    }
-   },
-   "injuries": {
-    "home": [
-     {
-      "id": 339872,
-      "name": "V. Adzic",
-      "type": "Missing Fixture",
-      "reason": "Knee Injury"
-     },
-     {
-      "id": 291780,
-      "name": "D. Boloca",
-      "type": "Missing Fixture",
-      "reason": "Muscle Injury"
-     },
-     {
-      "id": 328046,
-      "name": "I. Kone",
-      "type": "Missing Fixture",
-      "reason": "Broken Leg"
-     },
-     {
-      "id": 290546,
-      "name": "F. Leysen",
-      "type": "Missing Fixture",
-      "reason": "Knee Injury - ACL"
-     }
-    ],
-    "away": [
-     {
-      "id": 499380,
-      "name": "S. Britschgi",
-      "type": "Missing Fixture",
-      "reason": "Inactive"
-     },
-     {
-      "id": 21090,
-      "name": "Diego Carlos",
-      "type": "Missing Fixture",
-      "reason": "Muscle Injury"
-     },
-     {
-      "id": 322630,
-      "name": "G. Fabbian",
-      "type": "Missing Fixture",
-      "reason": "Red Card"
-     },
-     {
-      "id": 6221,
-      "name": "L. Valenti",
-      "type": "Missing Fixture",
-      "reason": "Coach's Decision"
-     }
-    ]
-   },
-   "lineup_confirmed": false,
-   "previous": [
-    {
-     "date": "24/05/2026",
-     "home": "Parma",
-     "away": "Sassuolo",
-     "hg": 1,
-     "ag": 0,
-     "ht": [
-      0,
-      0
-     ],
-     "ref": "N. Turrini",
-     "sx": {
-      "h": {
-       "pos": 52.0,
-       "xg": 1.12,
-       "sh": 16.0,
-       "sot": 3.0,
-       "co": 1.0,
-       "fo": 10.0,
-       "of": 1.0,
-       "sv": 1.0,
-       "pp": 83.0,
-       "yc": 2.0,
-       "rc": 0.0
-      },
-      "a": {
-       "pos": 48.0,
-       "xg": 0.91,
-       "sh": 6.0,
-       "sot": 1.0,
-       "co": 1.0,
-       "fo": 14.0,
-       "of": 2.0,
-       "sv": 2.0,
-       "pp": 84.0,
-       "yc": 2.0,
-       "rc": 0.0
-      }
-     },
-     "goals": [
-      {
-       "n": "M. Pellegrino",
-       "t": "h",
-       "m": 80
-      }
-     ],
-     "cards": [
-      {
-       "n": "Sascha Britschgi",
-       "t": "h",
-       "m": 7,
-       "r": false
-      },
-      {
-       "n": "Kristian Thorstvedt",
-       "t": "a",
-       "m": 18,
-       "r": false
-      },
-      {
-       "n": "Tommaso Macchioni",
-       "t": "a",
-       "m": 21,
-       "r": false
-      },
-      {
-       "n": "Lautaro Valenti",
-       "t": "h",
-       "m": 30,
-       "r": false
-      }
-     ]
-    },
-    {
-     "date": "03/01/2026",
-     "home": "Sassuolo",
-     "away": "Parma",
-     "hg": 1,
-     "ag": 1,
-     "ht": [
-      1,
-      1
-     ],
-     "ref": "E. Feliciani",
-     "sx": {
-      "h": {
-       "pos": 53.0,
-       "xg": 0.86,
-       "sh": 11.0,
-       "sot": 3.0,
-       "co": 4.0,
-       "fo": 12.0,
-       "of": 2.0,
-       "sv": 4.0,
-       "pp": 89.0,
-       "yc": 2.0,
-       "rc": 0.0
-      },
-      "a": {
-       "pos": 47.0,
-       "xg": 1.2,
-       "sh": 16.0,
-       "sot": 5.0,
-       "co": 7.0,
-       "fo": 7.0,
-       "of": 0.0,
-       "sv": 2.0,
-       "pp": 85.0,
-       "yc": 1.0,
-       "rc": 0.0
-      }
-     },
-     "goals": [
-      {
-       "n": "K. Thorstvedt",
-       "t": "h",
-       "m": 12
-      },
-      {
-       "n": "M. Pellegrino",
-       "t": "a",
-       "m": 24
-      }
-     ],
-     "cards": [
-      {
-       "n": "Nemanja Matić",
-       "t": "h",
-       "m": 59,
-       "r": false
-      },
-      {
-       "n": "Alessandro Circati",
-       "t": "a",
-       "m": 89,
-       "r": false
-      },
-      {
-       "n": "Sebastian Walukiewicz",
-       "t": "h",
-       "m": 90,
-       "r": false
-      }
-     ]
-    }
-   ],
-   "odds": {
-    "home": {
-     "odd": 1.86,
-     "bookie": "1xBet",
-     "books": {
-      "William Hill": 1.8,
-      "Bet365": 1.85,
-      "BetVictor": 1.8
-     }
-    },
-    "draw": {
-     "odd": 3.8,
-     "bookie": "1xBet",
-     "books": {
-      "William Hill": 3.5,
-      "Bet365": 3.6,
-      "BetVictor": 3.6
-     }
-    },
-    "away": {
-     "odd": 4.69,
-     "bookie": "Pinnacle",
-     "books": {
-      "William Hill": 4.2,
-      "Bet365": 4.2,
-      "BetVictor": 4.2
-     }
-    },
-    "over25": {
-     "odd": 1.92,
-     "bookie": "1xBet",
-     "books": {
-      "Bet365": 1.91,
-      "BetVictor": 1.8
-     }
-    },
-    "under25": {
-     "odd": 2.03,
-     "bookie": "1xBet",
-     "books": {
-      "Bet365": 1.91,
-      "BetVictor": 1.87
-     }
-    },
-    "btts_yes": {
-     "odd": 1.75,
-     "bookie": "Bet365",
-     "books": {
-      "William Hill": 1.7,
-      "Bet365": 1.75,
-      "BetVictor": 1.73
-     }
-    },
-    "btts_no": {
-     "odd": 2.05,
-     "bookie": "William Hill",
-     "books": {
-      "William Hill": 2.05,
-      "Bet365": 2.0,
-      "BetVictor": 2.0
-     }
-    },
-    "cards_over45": {
-     "odd": 2.56,
-     "bookie": "Pinnacle",
-     "books": {}
-    },
-    "cards": {
-     "2.5": {
-      "over": {
-       "odd": 1.29,
-       "bookie": "Pinnacle",
-       "books": {}
-      },
-      "under": {
-       "odd": 3.35,
-       "bookie": "Pinnacle",
-       "books": {}
-      }
-     },
-     "3.5": {
-      "over": {
-       "odd": 1.7,
-       "bookie": "Pinnacle",
-       "books": {
-        "Bet365": 1.67
-       }
-      },
-      "under": {
-       "odd": 2.13,
-       "bookie": "Pinnacle",
-       "books": {
-        "Bet365": 2.1
-       }
-      }
-     },
-     "4.5": {
-      "over": {
-       "odd": 2.56,
-       "bookie": "Pinnacle",
-       "books": {}
-      },
-      "under": {
-       "odd": 1.5,
-       "bookie": "Pinnacle",
-       "books": {}
-      }
-     },
-     "5.5": {
-      "over": null,
-      "under": null
-     },
-     "6.5": {
-      "over": null,
-      "under": null
-     }
-    }
-   }
-  },
   {
    "id": 1550237,
    "kickoff": "2026-12-19T17:00:00",
@@ -3016,11 +1652,10 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 2.4,
-     "defence_hit_pct": 10.0,
+     "goals_lost_pct": 1.7,
+     "defence_hit_pct": 8.0,
      "key_out": [
       "G. Mancini",
-      "Hermoso",
       "N. Molina"
      ]
     },
@@ -3030,13 +1665,13 @@
      "key_out": []
     }
    },
-   "home_pct": 49.2,
-   "draw_pct": 26.4,
-   "away_pct": 24.3,
-   "xg_home": 1.64,
-   "xg_away": 1.09,
-   "over25": 51.4,
-   "btts": 54.5,
+   "home_pct": 50.0,
+   "draw_pct": 26.3,
+   "away_pct": 23.7,
+   "xg_home": 1.65,
+   "xg_away": 1.07,
+   "over25": 51.2,
+   "btts": 54.1,
    "cards5": 32.8,
    "cards": {
     "exp": 3.77,
@@ -4107,12 +2742,6 @@
       "name": "Wesley Franca",
       "type": "Missing Fixture",
       "reason": "Groin Injury"
-     },
-     {
-      "id": 2669,
-      "name": "M. Hermoso",
-      "type": "Questionable",
-      "reason": "Leg Injury"
      }
     ],
     "away": [
@@ -4149,7 +2778,7 @@
      {
       "id": 339883,
       "name": "K. Yildiz",
-      "type": "Questionable",
+      "type": "Missing Fixture",
       "reason": "Illness"
      }
     ]
@@ -4572,21 +3201,20 @@
      ]
     },
     "away": {
-     "goals_lost_pct": 12.3,
+     "goals_lost_pct": 9.5,
      "defence_hit_pct": 0.0,
      "key_out": [
-      "F. Bernardeschi",
       "T. Pobega"
      ]
     }
    },
-   "home_pct": 33.4,
-   "draw_pct": 30.0,
-   "away_pct": 36.6,
+   "home_pct": 32.6,
+   "draw_pct": 29.7,
+   "away_pct": 37.7,
    "xg_home": 1.15,
-   "xg_away": 1.21,
-   "over25": 42.0,
-   "btts": 49.0,
+   "xg_away": 1.25,
+   "over25": 43.0,
+   "btts": 49.8,
    "cards5": 32.2,
    "cards": {
     "exp": 3.74,
@@ -5773,12 +4401,6 @@
       "name": "T. Pobega",
       "type": "Missing Fixture",
       "reason": "Yellow Cards"
-     },
-     {
-      "id": 873,
-      "name": "F. Bernardeschi",
-      "type": "Questionable",
-      "reason": "Ankle Injury"
      }
     ]
    },
@@ -7088,11 +5710,11 @@
      "any": 74.00766297076231
     },
     "away": {
-     "fh": 40.61049338742069,
+     "fh": 40.610493387420696,
      "sh": 50.341469620859044,
      "any": 70.50804381677038
     },
-    "match_fh": 64.91401493159962,
+    "match_fh": 64.91401493159964,
     "match_sh": 78.15182149591664
    },
    "players": {
@@ -10798,21 +9420,22 @@
      ]
     },
     "away": {
-     "goals_lost_pct": 5.9,
-     "defence_hit_pct": 4.0,
+     "goals_lost_pct": 6.1,
+     "defence_hit_pct": 8.0,
      "key_out": [
+      "Amir Rrahmani",
       "K. De Bruyne",
       "S. Beukema"
      ]
     }
    },
-   "home_pct": 35.9,
-   "draw_pct": 28.8,
-   "away_pct": 35.3,
-   "xg_home": 1.28,
-   "xg_away": 1.27,
-   "over25": 46.8,
-   "btts": 52.8,
+   "home_pct": 37.3,
+   "draw_pct": 28.4,
+   "away_pct": 34.2,
+   "xg_home": 1.33,
+   "xg_away": 1.26,
+   "over25": 47.9,
+   "btts": 53.7,
    "cards5": 26.6,
    "cards": {
     "exp": 3.43,
@@ -11837,9 +10460,9 @@
       }
      ],
      "defender": {
-      "id": 1314,
-      "name": "Amir Rrahmani",
-      "sot": 4
+      "id": 47254,
+      "name": "M. Olivera",
+      "sot": 2
      },
      "cap": [
       {
@@ -11867,12 +10490,12 @@
        "inv": 28.8
       },
       {
-       "id": 629,
-       "name": "K. De Bruyne",
-       "pos": "Midfielder",
-       "g": 17.3,
-       "a": 13.2,
-       "inv": 28.2
+       "id": 288006,
+       "name": "R. Højlund",
+       "pos": "Attacker",
+       "g": 24.3,
+       "a": 3.1,
+       "inv": 26.7
       }
      ]
     }
@@ -11912,10 +10535,10 @@
       "reason": "Knee Injury"
      },
      {
-      "id": 552,
-      "name": "David Neres",
+      "id": 629,
+      "name": "K. De Bruyne",
       "type": "Missing Fixture",
-      "reason": "Muscle Injury"
+      "reason": "Ankle Injury"
      },
      {
       "id": 312615,
@@ -11924,28 +10547,28 @@
       "reason": "Muscle Injury"
      },
      {
+      "id": 199089,
+      "name": "L. Lucca",
+      "type": "Missing Fixture",
+      "reason": "Inactive"
+     },
+     {
       "id": 312,
       "name": "A. Meret",
       "type": "Missing Fixture",
       "reason": "Back Injury"
      },
      {
+      "id": 1314,
+      "name": "A. Rrahmani",
+      "type": "Missing Fixture",
+      "reason": "Inactive"
+     },
+     {
       "id": 347395,
       "name": "A. Vergara",
       "type": "Missing Fixture",
       "reason": "Injury"
-     },
-     {
-      "id": 3406,
-      "name": "F. Anguissa",
-      "type": "Questionable",
-      "reason": "Injury"
-     },
-     {
-      "id": 629,
-      "name": "K. De Bruyne",
-      "type": "Questionable",
-      "reason": "Ankle Injury"
      }
     ]
    },
@@ -15526,6 +14149,1135 @@
      "books": {
       "William Hill": 2.38,
       "Bet365": 2.2
+     }
+    },
+    "cards_over45": null,
+    "cards": {
+     "2.5": {
+      "over": null,
+      "under": null
+     },
+     "3.5": {
+      "over": null,
+      "under": null
+     },
+     "4.5": {
+      "over": null,
+      "under": null
+     },
+     "5.5": {
+      "over": null,
+      "under": null
+     },
+     "6.5": {
+      "over": null,
+      "under": null
+     }
+    }
+   }
+  },
+  {
+   "id": 1550255,
+   "kickoff": "2027-01-02T14:00:00",
+   "round": "Regular Season - 17",
+   "home": "Torino",
+   "away": "Venezia",
+   "referee": "",
+   "ref_cards": null,
+   "ref_games": null,
+   "pick": "Home",
+   "model_pick": "Home",
+   "call_reason": "",
+   "low_data": false,
+   "market": {
+    "home": 40.7,
+    "draw": 28.5,
+    "away": 30.8
+   },
+   "injury_effect": {
+    "home": {
+     "goals_lost_pct": 0.0,
+     "defence_hit_pct": 0.0,
+     "key_out": []
+    },
+    "away": {
+     "goals_lost_pct": 0.0,
+     "defence_hit_pct": 0.0,
+     "key_out": []
+    }
+   },
+   "home_pct": 52.6,
+   "draw_pct": 28.1,
+   "away_pct": 19.3,
+   "xg_home": 1.5,
+   "xg_away": 0.81,
+   "over25": 40.7,
+   "btts": 44.1,
+   "cards5": 27.6,
+   "cards": {
+    "exp": 3.49,
+    "home": 1.56,
+    "away": 1.93,
+    "over": {
+     "2.5": 66.6,
+     "3.5": 45.7,
+     "4.5": 27.6,
+     "5.5": 14.9,
+     "6.5": 7.2
+    }
+   },
+   "form": {
+    "home": {
+     "played": 7,
+     "win": 28.57142857142857,
+     "over25": 71.42857142857143,
+     "btts": 85.71428571428571
+    },
+    "away": {
+     "played": 7,
+     "win": 0.0,
+     "over25": 42.857142857142854,
+     "btts": 28.57142857142857
+    }
+   },
+   "venue": {
+    "home": {
+     "games": [
+      {
+       "date": "12/10/2026",
+       "home": "Torino",
+       "away": "Udinese",
+       "hg": 2,
+       "ag": 1,
+       "ht": [
+        1,
+        1
+       ],
+       "ref": "V. Crezzini",
+       "sx": {
+        "h": {
+         "pos": 38.0,
+         "xg": 2.66,
+         "sh": 12.0,
+         "sot": 4.0,
+         "co": 4.0,
+         "fo": 4.0,
+         "of": 7.0,
+         "sv": 0.0,
+         "yc": 0.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 62.0,
+         "xg": 0.79,
+         "sh": 15.0,
+         "sot": 1.0,
+         "co": 3.0,
+         "fo": 10.0,
+         "of": 0.0,
+         "sv": 2.0,
+         "yc": 1.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Daniel Bragança",
+         "t": "h",
+         "m": 36
+        },
+        {
+         "n": "Jurgen Ekkelenkamp",
+         "t": "a",
+         "m": 43
+        },
+        {
+         "n": "Sandro Kulenović",
+         "t": "h",
+         "m": 67
+        }
+       ],
+       "cards": [
+        {
+         "n": "Nicolo Bertola",
+         "t": "a",
+         "m": 89,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "23/10/2026",
+       "home": "Torino",
+       "away": "Monza",
+       "hg": 3,
+       "ag": 2,
+       "ht": [
+        1,
+        0
+       ],
+       "ref": "A. Zanotti",
+       "sx": {
+        "h": {
+         "pos": 51.0,
+         "xg": 1.4,
+         "sh": 17.0,
+         "sot": 7.0,
+         "co": 3.0,
+         "fo": 8.0,
+         "of": 1.0,
+         "sv": 2.0,
+         "yc": 1.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 49.0,
+         "xg": 0.68,
+         "sh": 7.0,
+         "sot": 3.0,
+         "co": 4.0,
+         "fo": 4.0,
+         "of": 2.0,
+         "sv": 4.0,
+         "yc": 0.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Kian Fitz-Jim",
+         "t": "h",
+         "m": 39
+        },
+        {
+         "n": "Gustavo Varela",
+         "t": "a",
+         "m": 47
+        },
+        {
+         "n": "Rafik Belghali",
+         "t": "h",
+         "m": 61
+        },
+        {
+         "n": "Nikola Vlašić",
+         "t": "h",
+         "m": 72
+        }
+       ],
+       "cards": [
+        {
+         "n": "Ardian Ismajli",
+         "t": "h",
+         "m": 34,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "27/10/2026",
+       "home": "Torino",
+       "away": "Como",
+       "hg": 1,
+       "ag": 3,
+       "ht": [
+        1,
+        0
+       ],
+       "ref": "G. Collu",
+       "sx": {
+        "h": {
+         "pos": 28.0,
+         "xg": 1.17,
+         "sh": 11.0,
+         "sot": 5.0,
+         "co": 5.0,
+         "fo": 10.0,
+         "of": 3.0,
+         "sv": 3.0,
+         "yc": 1.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 72.0,
+         "xg": 2.28,
+         "sh": 18.0,
+         "sot": 5.0,
+         "co": 6.0,
+         "fo": 3.0,
+         "of": 3.0,
+         "sv": 4.0,
+         "yc": 0.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Che Adams",
+         "t": "h",
+         "m": 24
+        },
+        {
+         "n": "Jacobo Ramón",
+         "t": "a",
+         "m": 81
+        },
+        {
+         "n": "Nico Paz",
+         "t": "a",
+         "m": 87
+        },
+        {
+         "n": "Martin Baturina",
+         "t": "a",
+         "m": 90
+        }
+       ],
+       "cards": [
+        {
+         "n": "Rafik Belghali",
+         "t": "h",
+         "m": 72,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "07/11/2026",
+       "home": "Torino",
+       "away": "Lecce",
+       "hg": 1,
+       "ag": 1,
+       "ht": [
+        0,
+        0
+       ],
+       "ref": "E. Feliciani",
+       "sx": {
+        "h": {
+         "pos": 64.0,
+         "xg": 0.97,
+         "sh": 9.0,
+         "sot": 2.0,
+         "co": 4.0,
+         "fo": 11.0,
+         "of": 1.0,
+         "sv": 1.0,
+         "yc": 0.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 36.0,
+         "xg": 0.31,
+         "sh": 6.0,
+         "sot": 1.0,
+         "co": 5.0,
+         "fo": 16.0,
+         "of": 0.0,
+         "sv": 2.0,
+         "yc": 2.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [],
+       "cards": [
+        {
+         "n": "Youssef Maleh",
+         "t": "a",
+         "m": 45,
+         "r": false
+        },
+        {
+         "n": "Amar Fatah",
+         "t": "a",
+         "m": 84,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "28/11/2026",
+       "home": "Torino",
+       "away": "Lazio",
+       "hg": 1,
+       "ag": 2,
+       "ht": [
+        0,
+        2
+       ],
+       "ref": "D. Chiffi",
+       "sx": {
+        "h": {
+         "pos": 40.0,
+         "xg": 1.18,
+         "sh": 12.0,
+         "sot": 7.0,
+         "co": 3.0,
+         "fo": 13.0,
+         "of": 4.0,
+         "sv": 2.0,
+         "yc": 1.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 60.0,
+         "xg": 2.49,
+         "sh": 20.0,
+         "sot": 4.0,
+         "co": 8.0,
+         "fo": 11.0,
+         "of": 3.0,
+         "sv": 6.0,
+         "yc": 0.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Oliver Provstgaard",
+         "t": "a",
+         "m": 42
+        },
+        {
+         "n": "Gustav Isaksen",
+         "t": "a",
+         "m": 44
+        },
+        {
+         "n": "Che Adams",
+         "t": "h",
+         "m": 62
+        }
+       ],
+       "cards": [
+        {
+         "n": "Saúl Coco",
+         "t": "h",
+         "m": 87,
+         "r": false
+        }
+       ]
+      }
+     ],
+     "played": 7,
+     "w": 2,
+     "d": 1,
+     "l": 4,
+     "last5": "WWLDL",
+     "gf": 1.29,
+     "ga": 1.86,
+     "cs": 0,
+     "fts": 14,
+     "sh": 11.0,
+     "sot": 4.1,
+     "co": 3.1,
+     "yc": 0.4
+    },
+    "away": {
+     "games": [
+      {
+       "date": "12/10/2026",
+       "home": "Atalanta",
+       "away": "Venezia",
+       "hg": 3,
+       "ag": 1,
+       "ht": [
+        3,
+        1
+       ],
+       "ref": "P. Tremolada",
+       "sx": {
+        "h": {
+         "pos": 36.0,
+         "xg": 2.26,
+         "sh": 22.0,
+         "sot": 11.0,
+         "co": 8.0,
+         "fo": 14.0,
+         "of": 0.0,
+         "sv": 3.0,
+         "yc": 0.0,
+         "rc": 1.0
+        },
+        "a": {
+         "pos": 64.0,
+         "xg": 2.54,
+         "sh": 19.0,
+         "sot": 4.0,
+         "co": 7.0,
+         "fo": 6.0,
+         "of": 5.0,
+         "sv": 7.0,
+         "yc": 2.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Franck Kessié",
+         "t": "h",
+         "m": 4
+        },
+        {
+         "n": "Nikola Krstović",
+         "t": "h",
+         "m": 6
+        },
+        {
+         "n": "Nikola Krstović",
+         "t": "h",
+         "m": 30
+        },
+        {
+         "n": "Antoine Hainaut",
+         "t": "a",
+         "m": 37
+        }
+       ],
+       "cards": [
+        {
+         "n": "Matias Moreno",
+         "t": "a",
+         "m": 18,
+         "r": false
+        },
+        {
+         "n": "Juan Jesus",
+         "t": "a",
+         "m": 42,
+         "r": false
+        },
+        {
+         "n": "Elif  Elmas",
+         "t": "h",
+         "m": 89,
+         "r": true
+        }
+       ]
+      },
+      {
+       "date": "25/10/2026",
+       "home": "Genoa",
+       "away": "Venezia",
+       "hg": 1,
+       "ag": 0,
+       "ht": [
+        1,
+        0
+       ],
+       "ref": "S. Sozza",
+       "sx": {
+        "h": {
+         "pos": 45.0,
+         "xg": 0.41,
+         "sh": 7.0,
+         "sot": 4.0,
+         "co": 2.0,
+         "fo": 12.0,
+         "of": 1.0,
+         "sv": 5.0,
+         "yc": 1.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 55.0,
+         "xg": 1.82,
+         "sh": 19.0,
+         "sot": 5.0,
+         "co": 10.0,
+         "fo": 11.0,
+         "of": 0.0,
+         "sv": 3.0,
+         "yc": 0.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Mikael Ellertsson",
+         "t": "h",
+         "m": 25
+        }
+       ],
+       "cards": [
+        {
+         "n": "Sebastian Otoa",
+         "t": "h",
+         "m": 55,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "01/11/2026",
+       "home": "Como",
+       "away": "Venezia",
+       "hg": 1,
+       "ag": 0,
+       "ht": [
+        1,
+        0
+       ],
+       "ref": "M. Sole Ferrieri Caputi",
+       "sx": {
+        "h": {
+         "pos": 66.0,
+         "xg": 1.63,
+         "sh": 19.0,
+         "sot": 4.0,
+         "co": 8.0,
+         "fo": 5.0,
+         "of": 1.0,
+         "sv": 1.0,
+         "yc": 1.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 34.0,
+         "xg": 0.23,
+         "sh": 7.0,
+         "sot": 1.0,
+         "co": 1.0,
+         "fo": 9.0,
+         "of": 3.0,
+         "sv": 3.0,
+         "yc": 2.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Lucas Da Cunha",
+         "t": "h",
+         "m": 43
+        }
+       ],
+       "cards": [
+        {
+         "n": "Simon Sohm",
+         "t": "a",
+         "m": 39,
+         "r": false
+        },
+        {
+         "n": "Juan Jesus",
+         "t": "a",
+         "m": 41,
+         "r": false
+        },
+        {
+         "n": "Kaiki Bruno",
+         "t": "h",
+         "m": 86,
+         "r": false
+        }
+       ]
+      },
+      {
+       "date": "22/11/2026",
+       "home": "Juventus",
+       "away": "Venezia",
+       "hg": 4,
+       "ag": 0,
+       "ht": [
+        0,
+        0
+       ],
+       "ref": "A. Ruben Arena",
+       "sx": {
+        "h": {
+         "pos": 58.0,
+         "xg": 1.92,
+         "sh": 12.0,
+         "sot": 8.0,
+         "co": 5.0,
+         "fo": 11.0,
+         "of": 2.0,
+         "sv": 1.0,
+         "yc": 0.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 42.0,
+         "xg": 0.85,
+         "sh": 13.0,
+         "sot": 1.0,
+         "co": 2.0,
+         "fo": 11.0,
+         "of": 1.0,
+         "sv": 4.0,
+         "yc": 0.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [
+        {
+         "n": "Nick Woltemade",
+         "t": "h",
+         "m": 53
+        },
+        {
+         "n": "Teun Koopmeiners",
+         "t": "h",
+         "m": 59
+        },
+        {
+         "n": "Juan Cabal",
+         "t": "h",
+         "m": 65
+        },
+        {
+         "n": "Randal Kolo Muani",
+         "t": "h",
+         "m": 71
+        }
+       ],
+       "cards": []
+      },
+      {
+       "date": "12/12/2026",
+       "home": "Cagliari",
+       "away": "Venezia",
+       "hg": 0,
+       "ag": 0,
+       "ht": [
+        0,
+        0
+       ],
+       "ref": "E. Feliciani",
+       "sx": {
+        "h": {
+         "pos": 54.0,
+         "xg": 1.22,
+         "sh": 16.0,
+         "sot": 4.0,
+         "co": 6.0,
+         "fo": 13.0,
+         "of": 3.0,
+         "sv": 1.0,
+         "yc": 1.0,
+         "rc": 0.0
+        },
+        "a": {
+         "pos": 46.0,
+         "xg": 0.46,
+         "sh": 11.0,
+         "sot": 1.0,
+         "co": 6.0,
+         "fo": 10.0,
+         "of": 1.0,
+         "sv": 3.0,
+         "yc": 2.0,
+         "rc": 0.0
+        }
+       },
+       "goals": [],
+       "cards": [
+        {
+         "n": "Redouane Halhal",
+         "t": "a",
+         "m": 60,
+         "r": false
+        },
+        {
+         "n": "Daniel Maldini",
+         "t": "h",
+         "m": 60,
+         "r": false
+        },
+        {
+         "n": "Toma Bašić",
+         "t": "a",
+         "m": 71,
+         "r": false
+        }
+       ]
+      }
+     ],
+     "played": 7,
+     "w": 0,
+     "d": 1,
+     "l": 6,
+     "last5": "LLLLD",
+     "gf": 0.43,
+     "ga": 2.0,
+     "cs": 14,
+     "fts": 71,
+     "sh": 13.3,
+     "sot": 2.6,
+     "co": 4.4,
+     "yc": 1.9
+    }
+   },
+   "goals": {
+    "home": {
+     "fh": 42.355606403722604,
+     "sh": 60.62069748388854,
+     "any": 77.30003986214395
+    },
+    "away": {
+     "fh": 28.296568396383226,
+     "sh": 51.324774404002824,
+     "any": 65.09819290686801
+    },
+    "match_fh": 58.66699166437359,
+    "match_sh": 80.83203566215256
+   },
+   "players": {
+    "home": {
+     "scorers": [
+      {
+       "id": 19524,
+       "name": "C. Adams",
+       "p": 32.0,
+       "gl": 6,
+       "as": 0,
+       "ap": 13,
+       "price": {
+        "odd": 2.6,
+        "bookie": "Bet365",
+        "books": {
+         "Bet365": 2.6
+        }
+       }
+      },
+      {
+       "id": 30414,
+       "name": "G. Simeone",
+       "p": 22.6,
+       "gl": 3,
+       "as": 1,
+       "ap": 15,
+       "price": {
+        "odd": 2.6,
+        "bookie": "Bet365",
+        "books": {
+         "Bet365": 2.6
+        }
+       }
+      }
+     ],
+     "bookings": [
+      {
+       "id": 396637,
+       "name": "P. Comuzzo",
+       "p": 22.8,
+       "yc": 4,
+       "rc": 0,
+       "ap": 14,
+       "price": null
+      },
+      {
+       "id": 343189,
+       "name": "G. Gineitis",
+       "p": 16.3,
+       "yc": 3,
+       "rc": 0,
+       "ap": 14,
+       "price": null
+      }
+     ],
+     "defender": {
+      "id": 396637,
+      "name": "P. Comuzzo",
+      "sot": 3
+     },
+     "cap": [
+      {
+       "id": 30810,
+       "name": "R. Mandragora",
+       "pos": "Midfielder",
+       "g": 20.0,
+       "a": 19.0,
+       "inv": 35.2
+      },
+      {
+       "id": 19524,
+       "name": "C. Adams",
+       "pos": "Attacker",
+       "g": 32.0,
+       "a": 3.7,
+       "inv": 34.5
+      },
+      {
+       "id": 343189,
+       "name": "G. Gineitis",
+       "pos": "Midfielder",
+       "g": 4.4,
+       "a": 27.4,
+       "inv": 30.6
+      },
+      {
+       "id": 30414,
+       "name": "G. Simeone",
+       "pos": "Attacker",
+       "g": 22.6,
+       "a": 8.9,
+       "inv": 29.5
+      }
+     ]
+    },
+    "away": {
+     "scorers": [
+      {
+       "id": 57446,
+       "name": "A. Adams",
+       "p": 20.3,
+       "gl": 2,
+       "as": 0,
+       "ap": 15,
+       "price": {
+        "odd": 3.1,
+        "bookie": "Bet365",
+        "books": {
+         "Bet365": 3.1
+        }
+       }
+      },
+      {
+       "id": 25414,
+       "name": "J. Yeboah",
+       "p": 15.5,
+       "gl": 1,
+       "as": 0,
+       "ap": 15,
+       "price": {
+        "odd": 3.25,
+        "bookie": "Bet365",
+        "books": {
+         "Bet365": 3.25
+        }
+       }
+      }
+     ],
+     "bookings": [
+      {
+       "id": 373825,
+       "name": "J. Schingtienne",
+       "p": 25.9,
+       "yc": 3,
+       "rc": 0,
+       "ap": 7,
+       "price": null
+      },
+      {
+       "id": 774,
+       "name": "Juan Jesus",
+       "p": 25.0,
+       "yc": 4,
+       "rc": 0,
+       "ap": 12,
+       "price": null
+      }
+     ],
+     "defender": {
+      "id": 326183,
+      "name": "R. Halhal",
+      "sot": 2
+     },
+     "cap": [
+      {
+       "id": 275394,
+       "name": "A. Hainaut",
+       "pos": "Midfielder",
+       "g": 10.9,
+       "a": 16.6,
+       "inv": 25.7
+      },
+      {
+       "id": 57446,
+       "name": "A. Adams",
+       "pos": "Attacker",
+       "g": 20.3,
+       "a": 2.9,
+       "inv": 22.5
+      },
+      {
+       "id": 51266,
+       "name": "G. Busio",
+       "pos": "Midfielder",
+       "g": 5.0,
+       "a": 15.3,
+       "inv": 19.5
+      },
+      {
+       "id": 25414,
+       "name": "J. Yeboah",
+       "pos": "Attacker",
+       "g": 15.5,
+       "a": 2.7,
+       "inv": 17.7
+      }
+     ]
+    }
+   },
+   "injuries": {
+    "home": [
+     {
+      "id": 123,
+      "name": "P. Pellegri",
+      "type": "Missing Fixture",
+      "reason": "Jumpers Knee"
+     }
+    ],
+    "away": []
+   },
+   "lineup_confirmed": false,
+   "previous": [
+    {
+     "date": "02/05/2025",
+     "home": "Torino",
+     "away": "Venezia",
+     "hg": 1,
+     "ag": 1,
+     "ht": [
+      0,
+      1
+     ],
+     "ref": "S. Sozza",
+     "sx": {
+      "h": {
+       "pos": 55.0,
+       "xg": 2.13,
+       "sh": 19.0,
+       "sot": 4.0,
+       "co": 5.0,
+       "fo": 7.0,
+       "of": 2.0,
+       "sv": 2.0,
+       "pp": 82.0,
+       "yc": 1.0,
+       "rc": 0.0
+      },
+      "a": {
+       "pos": 45.0,
+       "xg": 0.66,
+       "sh": 7.0,
+       "sot": 3.0,
+       "co": 1.0,
+       "fo": 18.0,
+       "of": 2.0,
+       "sv": 3.0,
+       "pp": 75.0,
+       "yc": 0.0,
+       "rc": 0.0
+      }
+     },
+     "goals": [
+      {
+       "n": "Kike Pérez",
+       "t": "a",
+       "m": 37
+      },
+      {
+       "n": "N. Vlašić",
+       "t": "h",
+       "m": 77
+      }
+     ],
+     "cards": [
+      {
+       "n": "Cesare Casadei",
+       "t": "h",
+       "m": 45,
+       "r": false
+      }
+     ]
+    },
+    {
+     "date": "30/08/2024",
+     "home": "Venezia",
+     "away": "Torino",
+     "hg": 0,
+     "ag": 1,
+     "ht": [
+      0,
+      0
+     ],
+     "ref": "M. Marcenaro",
+     "sx": {
+      "h": {
+       "pos": 42.0,
+       "xg": 0.84,
+       "sh": 13.0,
+       "sot": 4.0,
+       "co": 3.0,
+       "fo": 7.0,
+       "of": 3.0,
+       "sv": 4.0,
+       "pp": 79.0,
+       "yc": 2.0,
+       "rc": 0.0
+      },
+      "a": {
+       "pos": 58.0,
+       "xg": 1.04,
+       "sh": 12.0,
+       "sot": 6.0,
+       "co": 3.0,
+       "fo": 15.0,
+       "of": 3.0,
+       "sv": 4.0,
+       "pp": 84.0,
+       "yc": 4.0,
+       "rc": 0.0
+      }
+     }
+    }
+   ],
+   "odds": {
+    "home": {
+     "odd": 2.42,
+     "bookie": "1xBet",
+     "books": {
+      "William Hill": 2.25,
+      "Bet365": 2.3
+     }
+    },
+    "draw": {
+     "odd": 3.46,
+     "bookie": "1xBet",
+     "books": {
+      "William Hill": 3.25,
+      "Bet365": 3.25
+     }
+    },
+    "away": {
+     "odd": 3.19,
+     "bookie": "1xBet",
+     "books": {
+      "William Hill": 3.0,
+      "Bet365": 3.0
+     }
+    },
+    "over25": {
+     "odd": 2.0,
+     "bookie": "Bet365",
+     "books": {
+      "Bet365": 2.0
+     }
+    },
+    "under25": {
+     "odd": 1.96,
+     "bookie": "1xBet",
+     "books": {
+      "Bet365": 1.8
+     }
+    },
+    "btts_yes": {
+     "odd": 1.75,
+     "bookie": "Bet365",
+     "books": {
+      "William Hill": 1.7,
+      "Bet365": 1.75
+     }
+    },
+    "btts_no": {
+     "odd": 2.05,
+     "bookie": "William Hill",
+     "books": {
+      "William Hill": 2.05,
+      "Bet365": 2.0
      }
     },
     "cards_over45": null,
