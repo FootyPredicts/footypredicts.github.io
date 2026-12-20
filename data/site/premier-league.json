@@ -3,7 +3,7 @@
  "name": "Premier League",
  "country": "England",
  "season": 2026,
- "updated": "2026-12-20T10:52:08.776020+00:00",
+ "updated": "2026-12-20T15:13:55.860627+00:00",
  "matches_used": 915,
  "fixtures": [
   {
@@ -977,7 +977,7 @@
    },
    "goals": {
     "home": {
-     "fh": 60.704259375953775,
+     "fh": 60.70425937595376,
      "sh": 54.365423695517656,
      "any": 82.06755526050816
     },
@@ -1198,12 +1198,6 @@
       "reason": "Hamstring Injury"
      },
      {
-      "id": 343311,
-      "name": "S. Tzimas",
-      "type": "Missing Fixture",
-      "reason": "Knee Injury"
-     },
-     {
       "id": 410125,
       "name": "M. Yalcouye",
       "type": "Missing Fixture",
@@ -1220,6 +1214,12 @@
       "name": "P. Struijk",
       "type": "Questionable",
       "reason": "Injury"
+     },
+     {
+      "id": 343311,
+      "name": "S. Tzimas",
+      "type": "Questionable",
+      "reason": "Knee Injury"
      }
     ],
     "away": [
@@ -3156,7 +3156,7 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 12.2,
+     "goals_lost_pct": 9.8,
      "defence_hit_pct": 0.0,
      "key_out": [
       "E. Le Fée",
@@ -3169,13 +3169,13 @@
      "key_out": []
     }
    },
-   "home_pct": 38.9,
-   "draw_pct": 30.5,
-   "away_pct": 30.6,
-   "xg_home": 1.22,
+   "home_pct": 39.8,
+   "draw_pct": 30.2,
+   "away_pct": 30.0,
+   "xg_home": 1.26,
    "xg_away": 1.06,
-   "over25": 39.8,
-   "btts": 47.1,
+   "over25": 40.7,
+   "btts": 47.7,
    "cards5": 37.4,
    "cards": {
     "exp": 4.02,
@@ -4173,20 +4173,20 @@
        "inv": 33.7
       },
       {
+       "id": 84087,
+       "name": "W. Isidor",
+       "pos": "Attacker",
+       "g": 23.0,
+       "a": 4.1,
+       "inv": 26.1
+      },
+      {
        "id": 119121,
        "name": "T. Hume",
        "pos": "Midfielder",
        "g": 8.8,
        "a": 18.5,
        "inv": 25.7
-      },
-      {
-       "id": 311543,
-       "name": "N. Angulo",
-       "pos": "Midfielder",
-       "g": 10.6,
-       "a": 10.2,
-       "inv": 19.7
       }
      ]
     },
@@ -4317,12 +4317,6 @@
       "reason": "Ankle Injury"
      },
      {
-      "id": 84087,
-      "name": "W. Isidor",
-      "type": "Missing Fixture",
-      "reason": "Muscle Injury"
-     },
-     {
       "id": 284414,
       "name": "R. Mundle",
       "type": "Missing Fixture",
@@ -4339,6 +4333,12 @@
       "name": "G. Xhaka",
       "type": "Missing Fixture",
       "reason": "Calf Injury"
+     },
+     {
+      "id": 84087,
+      "name": "W. Isidor",
+      "type": "Questionable",
+      "reason": "Muscle Injury"
      },
      {
       "id": 20638,
