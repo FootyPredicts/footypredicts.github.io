@@ -920,7 +920,7 @@ def chip(f, i, href="#"):
     tag = "a" if href != "#" else "button"
     attr = (f'href="{href}#m{i}"' if href != "#" else f'role="tab" data-tab="m{i}" aria-controls="m{i}" aria-selected="false"')
     return f"""
-      <{tag} class="chip" {attr}>
+      <{tag} class="chip" data-ko="{f['kickoff']}Z" {attr}>
         <span class="chip-when">{esc(day)} {esc(time_)}</span>
         <span class="chip-teams"><span class="ct">{tlogo(f['home'], 16)}{esc(short(f['home']))}</span> <i>v</i> <span class="ct">{tlogo(f['away'], 16)}{esc(short(f['away']))}</span></span>
         <span class="chip-pick">{esc(short(team))} {p:.0f}%{risk}</span>
@@ -1162,8 +1162,18 @@ def page(title, desc, nav, sub, chips, body, prefix, path=""):
     html = html.replace("__LIVEDATA__", json.dumps({"url": _live_url() if on_live else "", "picks": LIVE_PICKS,
                                                        "league": path.rstrip("/") if (path.rstrip("/") in LEAGUE_ORDER or path.rstrip("/") in EURO_ORDER) else ""}).replace("</", "<\\/"))
     html = html.replace("__DECOR__", DECOR_DEFS).replace("__HEAD__", head_tags(esc(title), esc(desc), path))
+    html = html.replace("</body>", HIDE_PLAYED_JS + "</body>", 1) if "data-ko=" in html else html
     html = html.replace("</body>", FORM_JS + "</body>", 1) if ("fchip" in html or "lt-btn" in html or 'id="ls"' in html) else html
     return html.replace("__BOOKIES__", json.dumps(affiliate_config()).replace("</", "<\\/"))
+
+
+# Safety net: the pages are rebuilt a few times a day, so a match that has already been played can still be on a page.
+# This hides anything that kicked off more than 2h45m ago, in the visitor's browser, with no waiting for the next update.
+HIDE_PLAYED_JS = """<script>(function(){try{var cut=Date.now()-165*60000,gone=0;
+document.querySelectorAll('[data-ko]').forEach(function(e){var t=Date.parse(e.getAttribute('data-ko'));if(t&&t<cut){e.hidden=true;e.style.display='none';gone++;}});
+if(!gone)return;
+document.querySelectorAll('.league-block').forEach(function(b){if(!b.querySelector('.row:not([hidden])'))b.style.display='none';});
+}catch(e){}})();</script>"""
 
 
 FANTASY_TOP = []
@@ -1208,7 +1218,7 @@ def pick_of_day(leagues):
     sc = f["players"][side]["scorers"]
     extra = f' Most likely scorer: <b>{esc(sc[0]["name"])}</b> ({sc[0]["p"]:.0f}%).' if sc else ""
     return f"""
-      <section class="potd">
+      <section class="potd" data-ko="{f['kickoff']}Z">
         <span class="potd-tag">Pick of the day</span>
         <h2><a href="{d['league']}/#m{i}">{esc(f['home'])} <i>v</i> {esc(f['away'])}</a></h2>
         <p><b>{esc(team)}</b> to win, <b>{p:.0f}%</b> chance. Expected goals {f['xg_home']:.1f} to {f['xg_away']:.1f}.{extra}</p>
@@ -1649,7 +1659,7 @@ def build():
             day, time_, _ = kickoff(f)
             team, p, _ = most_likely(f)
             rows.append(f"""
-          <a class="row" href="{d['league']}/#m{i}">
+          <a class="row" data-ko="{f['kickoff']}Z" href="{d['league']}/#m{i}">
             <span class="row-when">{esc(day)} {esc(time_)}</span>
             <span class="row-teams"><span class="rt">{tlogo(f['home'], 20)}{esc(f['home'])}</span> <i>v</i> <span class="rt">{tlogo(f['away'], 20)}{esc(f['away'])}</span></span>
             <span class="row-bar"><span class="tw-h" style="flex:{f['home_pct']}"></span><span class="tw-d" style="flex:{f['draw_pct']}"></span><span class="tw-a" style="flex:{f['away_pct']}"></span></span>
