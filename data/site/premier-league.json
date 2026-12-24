@@ -3,7 +3,7 @@
  "name": "Premier League",
  "country": "England",
  "season": 2026,
- "updated": "2026-12-24T16:26:03.018127+00:00",
+ "updated": "2026-12-24T21:30:05.021175+00:00",
  "matches_used": 920,
  "fixtures": [
   {
@@ -11122,23 +11122,28 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 7.5,
      "defence_hit_pct": 0.0,
-     "key_out": []
+     "key_out": [
+      "J. Rudoni",
+      "T. Awoniyi"
+     ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 1.5,
+     "defence_hit_pct": 4.0,
+     "key_out": [
+      "L. Colwill"
+     ]
     }
    },
-   "home_pct": 20.9,
-   "draw_pct": 20.8,
-   "away_pct": 58.2,
-   "xg_home": 1.35,
-   "xg_away": 2.31,
-   "over25": 70.7,
-   "btts": 67.3,
+   "home_pct": 20.3,
+   "draw_pct": 21.0,
+   "away_pct": 58.7,
+   "xg_home": 1.3,
+   "xg_away": 2.27,
+   "over25": 69.1,
+   "btts": 65.8,
    "cards5": 38.8,
    "cards": {
     "exp": 4.1,
@@ -12081,15 +12086,6 @@
     "home": {
      "scorers": [
       {
-       "id": 8598,
-       "name": "T. Awoniyi",
-       "p": 23.6,
-       "gl": 2,
-       "as": 0,
-       "ap": 9,
-       "price": null
-      },
-      {
        "id": 20372,
        "name": "J. Rudoni",
        "p": 23.3,
@@ -12101,6 +12097,21 @@
         "bookie": "Bet365",
         "books": {
          "Bet365": 4.5
+        }
+       }
+      },
+      {
+       "id": 84128,
+       "name": "Y. Gboho",
+       "p": 20.3,
+       "gl": 1,
+       "as": 0,
+       "ap": 8,
+       "price": {
+        "odd": 3.75,
+        "bookie": "Bet365",
+        "books": {
+         "Bet365": 3.75
         }
        }
       }
@@ -12160,20 +12171,20 @@
        "inv": 29.9
       },
       {
-       "id": 8598,
-       "name": "T. Awoniyi",
-       "pos": "Attacker",
-       "g": 23.6,
-       "a": 4.8,
-       "inv": 27.3
-      },
-      {
        "id": 84128,
        "name": "Y. Gboho",
        "pos": "Attacker",
        "g": 20.3,
        "a": 4.9,
        "inv": 24.2
+      },
+      {
+       "id": 33462,
+       "name": "T. Sakamoto",
+       "pos": "Midfielder",
+       "g": 18.7,
+       "a": 4.1,
+       "inv": 22.1
       }
      ]
     },
@@ -12227,25 +12238,25 @@
        }
       },
       {
-       "id": 152953,
-       "name": "L. Colwill",
-       "p": 25.4,
+       "id": 152982,
+       "name": "C. Palmer",
+       "p": 23.4,
        "yc": 5,
        "rc": 0,
-       "ap": 15,
+       "ap": 16,
        "price": {
-        "odd": 3.75,
+        "odd": 4.75,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.75
+         "Bet365": 4.75
         }
        }
       }
      ],
      "defender": {
-      "id": 152953,
-      "name": "L. Colwill",
-      "sot": 3
+      "id": 366735,
+      "name": "Joshua Kofi Acheampong",
+      "sot": 1
      },
      "cap": [
       {
@@ -12284,8 +12295,70 @@
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 8598,
+      "name": "T. Awoniyi",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 19984,
+      "name": "J. Eccles",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 427,
+      "name": "H. Wright",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 20372,
+      "name": "J. Rudoni",
+      "type": "Questionable",
+      "reason": "Shoulder Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 422780,
+      "name": "A. Anselmino",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 152953,
+      "name": "L. Colwill",
+      "type": "Missing Fixture",
+      "reason": "Yellow Cards"
+     },
+     {
+      "id": 203762,
+      "name": "E. Emegha",
+      "type": "Missing Fixture",
+      "reason": "Hamstring Injury"
+     },
+     {
+      "id": 286894,
+      "name": "J. Gittens",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 341642,
+      "name": "J. Hato",
+      "type": "Missing Fixture",
+      "reason": "Back Injury"
+     },
+     {
+      "id": 19545,
+      "name": "R. James",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [],
