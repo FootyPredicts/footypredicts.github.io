@@ -3,7 +3,7 @@
  "name": "Premier League",
  "country": "England",
  "season": 2026,
- "updated": "2026-12-27T11:49:59.938535+00:00",
+ "updated": "2026-12-27T16:04:34.375982+00:00",
  "matches_used": 927,
  "fixtures": [
   {
@@ -1434,25 +1434,25 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.6,
-     "defence_hit_pct": 2.0,
+     "goals_lost_pct": 1.0,
+     "defence_hit_pct": 4.0,
      "key_out": [
       "Lisandro Martínez"
      ]
     },
     "away": {
-     "goals_lost_pct": 2.3,
+     "goals_lost_pct": 1.2,
      "defence_hit_pct": 0.0,
      "key_out": []
     }
    },
-   "home_pct": 39.6,
-   "draw_pct": 26.5,
-   "away_pct": 33.9,
-   "xg_home": 1.52,
-   "xg_away": 1.39,
-   "over25": 55.6,
-   "btts": 59.6,
+   "home_pct": 38.6,
+   "draw_pct": 26.3,
+   "away_pct": 35.1,
+   "xg_home": 1.51,
+   "xg_away": 1.44,
+   "over25": 56.5,
+   "btts": 60.3,
    "cards5": 32.3,
    "cards": {
     "exp": 3.74,
@@ -2413,17 +2413,17 @@
        }
       },
       {
-       "id": 2467,
-       "name": "Lisandro Martínez",
-       "p": 23.2,
+       "id": 305834,
+       "name": "Andrey Santos",
+       "p": 21.1,
        "yc": 4,
        "rc": 0,
        "ap": 11,
        "price": {
-        "odd": 4.33,
+        "odd": 4.0,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 4.33
+         "Bet365": 4.0
         }
        }
       }
@@ -2583,6 +2583,12 @@
       "reason": "Injury"
      },
      {
+      "id": 2467,
+      "name": "L. Martinez",
+      "type": "Missing Fixture",
+      "reason": "Injury"
+     },
+     {
       "id": 115589,
       "name": "B. Sesko",
       "type": "Missing Fixture",
@@ -2599,21 +2605,9 @@
       "name": "L. Yoro",
       "type": "Missing Fixture",
       "reason": "Hamstring Injury"
-     },
-     {
-      "id": 2467,
-      "name": "L. Martinez",
-      "type": "Questionable",
-      "reason": "Injury"
      }
     ],
     "away": [
-     {
-      "id": 158697,
-      "name": "J. McAtee",
-      "type": "Missing Fixture",
-      "reason": "Muscle Injury"
-     },
      {
       "id": 181806,
       "name": "N. Savona",
@@ -2624,6 +2618,12 @@
       "id": 18931,
       "name": "C. Wood",
       "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 158697,
+      "name": "J. McAtee",
+      "type": "Questionable",
       "reason": "Muscle Injury"
      }
     ]
@@ -3116,7 +3116,7 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 16.6,
+     "goals_lost_pct": 13.9,
      "defence_hit_pct": 0.0,
      "key_out": [
       "J. Mateta",
@@ -3131,13 +3131,13 @@
      ]
     }
    },
-   "home_pct": 11.8,
-   "draw_pct": 22.0,
-   "away_pct": 66.2,
-   "xg_home": 0.7,
+   "home_pct": 12.2,
+   "draw_pct": 22.2,
+   "away_pct": 65.6,
+   "xg_home": 0.73,
    "xg_away": 1.96,
-   "over25": 49.6,
-   "btts": 44.1,
+   "over25": 50.2,
+   "btts": 45.1,
    "cards5": 36.7,
    "cards": {
     "exp": 3.98,
@@ -4059,6 +4059,21 @@
     "home": {
      "scorers": [
       {
+       "id": 2032,
+       "name": "J. Strand Larsen",
+       "p": 15.9,
+       "gl": 3,
+       "as": 1,
+       "ap": 12,
+       "price": {
+        "odd": 3.6,
+        "bookie": "Bet365",
+        "books": {
+         "Bet365": 3.6
+        }
+       }
+      },
+      {
        "id": 184226,
        "name": "Yeremy Pino",
        "p": 11.8,
@@ -4070,21 +4085,6 @@
         "bookie": "Bet365",
         "books": {
          "Bet365": 7.5
-        }
-       }
-      },
-      {
-       "id": 182201,
-       "name": "T. Mitchell",
-       "p": 8.1,
-       "gl": 2,
-       "as": 0,
-       "ap": 13,
-       "price": {
-        "odd": 17.0,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 17.0
         }
        }
       }
@@ -4136,6 +4136,14 @@
        "inv": 22.8
       },
       {
+       "id": 2032,
+       "name": "J. Strand Larsen",
+       "pos": "Attacker",
+       "g": 15.9,
+       "a": 6.3,
+       "inv": 21.2
+      },
+      {
        "id": 307117,
        "name": "D. Osorio",
        "pos": "Midfielder",
@@ -4150,14 +4158,6 @@
        "g": 6.8,
        "a": 12.4,
        "inv": 18.4
-      },
-      {
-       "id": 288102,
-       "name": "A. Wharton",
-       "pos": "Midfielder",
-       "g": 5.8,
-       "a": 5.6,
-       "inv": 11.0
       }
      ]
     },
@@ -4282,12 +4282,6 @@
       "reason": "Injury"
      },
      {
-      "id": 2032,
-      "name": "J. Larsen",
-      "type": "Missing Fixture",
-      "reason": "Ankle Injury"
-     },
-     {
       "id": 25927,
       "name": "J. Mateta",
       "type": "Missing Fixture",
@@ -4312,6 +4306,12 @@
       "reason": "Ankle Injury"
      },
      {
+      "id": 2032,
+      "name": "J. Larsen",
+      "type": "Questionable",
+      "reason": "Ankle Injury"
+     },
+     {
       "id": 182201,
       "name": "T. Mitchell",
       "type": "Questionable",
@@ -4324,12 +4324,6 @@
       "name": "B. Saka",
       "type": "Missing Fixture",
       "reason": "Thigh Injury"
-     },
-     {
-      "id": 416697,
-      "name": "J. Porter",
-      "type": "Questionable",
-      "reason": "Injury"
      }
     ]
    },
@@ -7232,11 +7226,11 @@
      "any": 70.54454375787986
     },
     "away": {
-     "fh": 38.629154593617635,
+     "fh": 38.62915459361762,
      "sh": 47.997062001951086,
-     "any": 68.08535731444053
+     "any": 68.08535731444051
     },
-    "match_fh": 62.78822310607596,
+    "match_fh": 62.78822310607595,
     "match_sh": 74.73755784930309
    },
    "players": {
