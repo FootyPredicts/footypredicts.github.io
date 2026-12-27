@@ -29469,7 +29469,17 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "win",
+   "goals": [
+    {
+     "min": 45,
+     "side": "away",
+     "player": "Alexis Mac Allister",
+     "own": false
+    }
+   ],
+   "by_flagged_side": true,
+   "resolved_at": "2026-12-26T22:06:08Z"
   },
   {
    "id": 1556746,
@@ -29499,7 +29509,10 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-26T22:06:08Z"
   }
  ],
  "summary": {
@@ -29510,8 +29523,8 @@
     "avg_model_chance": 0.464
    },
    "30-60": {
-    "flags": 269,
-    "wins": 115,
+    "flags": 271,
+    "wins": 116,
     "avg_model_chance": 0.463
    },
    "60-75": {
@@ -29526,12 +29539,12 @@
    }
   },
   "flags": 816,
-  "resolved": 814,
-  "wins": 299,
-  "hit_rate": 0.367,
+  "resolved": 816,
+  "wins": 300,
+  "hit_rate": 0.368,
   "avg_model_chance": 0.435,
-  "side_flags": 686,
-  "side_scored": 154,
-  "updated": "2026-12-26T18:24:08Z"
+  "side_flags": 688,
+  "side_scored": 155,
+  "updated": "2026-12-27T00:00:26Z"
  }
 }
