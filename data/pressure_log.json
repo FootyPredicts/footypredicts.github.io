@@ -29747,7 +29747,10 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-27T22:29:15Z"
   },
   {
    "id": 1558721,
@@ -29777,19 +29780,29 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "win",
+   "goals": [
+    {
+     "min": 51,
+     "side": "home",
+     "player": "Simion Michez",
+     "own": false
+    }
+   ],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-27T22:29:15Z"
   }
  ],
  "summary": {
   "by_minute": {
    "0-30": {
-    "flags": 139,
+    "flags": 140,
     "wins": 46,
-    "avg_model_chance": 0.465
+    "avg_model_chance": 0.464
    },
    "30-60": {
-    "flags": 273,
-    "wins": 117,
+    "flags": 274,
+    "wins": 118,
     "avg_model_chance": 0.463
    },
    "60-75": {
@@ -29804,12 +29817,12 @@
    }
   },
   "flags": 824,
-  "resolved": 822,
-  "wins": 301,
-  "hit_rate": 0.366,
+  "resolved": 824,
+  "wins": 302,
+  "hit_rate": 0.367,
   "avg_model_chance": 0.436,
-  "side_flags": 694,
+  "side_flags": 695,
   "side_scored": 156,
-  "updated": "2026-12-27T18:55:14Z"
+  "updated": "2026-12-28T00:23:31Z"
  }
 }
