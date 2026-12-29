@@ -3,7 +3,7 @@
  "name": "Premier League",
  "country": "England",
  "season": 2026,
- "updated": "2026-12-28T19:58:49.616960+00:00",
+ "updated": "2026-12-29T02:56:13.413238+00:00",
  "matches_used": 930,
  "fixtures": [
   {
@@ -26,7 +26,7 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 1.7,
+     "goals_lost_pct": 0.0,
      "defence_hit_pct": 0.0,
      "key_out": []
     },
@@ -38,13 +38,13 @@
      ]
     }
    },
-   "home_pct": 24.8,
+   "home_pct": 25.2,
    "draw_pct": 28.7,
-   "away_pct": 46.5,
-   "xg_home": 0.98,
+   "away_pct": 46.1,
+   "xg_home": 1.0,
    "xg_away": 1.43,
-   "over25": 43.3,
-   "btts": 48.5,
+   "over25": 43.8,
+   "btts": 49.0,
    "cards5": 42.0,
    "cards": {
     "exp": 4.27,
@@ -1069,6 +1069,12 @@
       "reason": "Calf Injury"
      },
      {
+      "id": 18886,
+      "name": "M. Dubravka",
+      "type": "Missing Fixture",
+      "reason": "Injury"
+     },
+     {
       "id": 63577,
       "name": "M. Mudryk",
       "type": "Missing Fixture",
@@ -1091,12 +1097,6 @@
       "name": "X. Simons",
       "type": "Missing Fixture",
       "reason": "Knee Injury - ACL"
-     },
-     {
-      "id": 81573,
-      "name": "O. Marmoush",
-      "type": "Questionable",
-      "reason": "Lacking Match Fitness"
      }
     ],
     "away": [
@@ -6220,20 +6220,21 @@
      ]
     },
     "away": {
-     "goals_lost_pct": 1.5,
-     "defence_hit_pct": 4.0,
+     "goals_lost_pct": 2.0,
+     "defence_hit_pct": 6.0,
      "key_out": [
+      "D. Muñoz",
       "Jair"
      ]
     }
    },
-   "home_pct": 47.2,
-   "draw_pct": 26.8,
-   "away_pct": 26.0,
-   "xg_home": 1.59,
+   "home_pct": 48.1,
+   "draw_pct": 26.6,
+   "away_pct": 25.3,
+   "xg_home": 1.62,
    "xg_away": 1.12,
-   "over25": 50.9,
-   "btts": 54.7,
+   "over25": 51.5,
+   "btts": 54.9,
    "cards5": 42.2,
    "cards": {
     "exp": 4.29,
@@ -7375,12 +7376,6 @@
       "reason": "Knock"
      },
      {
-      "id": 6056,
-      "name": "N. Dominguez",
-      "type": "Missing Fixture",
-      "reason": "Muscle Injury"
-     },
-     {
       "id": 181806,
       "name": "N. Savona",
       "type": "Missing Fixture",
@@ -7391,6 +7386,24 @@
       "name": "C. Wood",
       "type": "Missing Fixture",
       "reason": "Muscle Injury"
+     },
+     {
+      "id": 6056,
+      "name": "N. Dominguez",
+      "type": "Questionable",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 13736,
+      "name": "D. Munoz",
+      "type": "Questionable",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 1095,
+      "name": "X. Schlager",
+      "type": "Questionable",
+      "reason": "Knee Injury"
      }
     ]
    },
