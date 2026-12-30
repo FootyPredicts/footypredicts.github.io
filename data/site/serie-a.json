@@ -3,7 +3,7 @@
  "name": "Serie A",
  "country": "Italy",
  "season": 2026,
- "updated": "2026-12-30T16:58:14.367128+00:00",
+ "updated": "2026-12-30T22:46:24.790455+00:00",
  "matches_used": 920,
  "fixtures": [
   {
@@ -31,18 +31,20 @@
      "key_out": []
     },
     "away": {
-     "goals_lost_pct": 2.1,
+     "goals_lost_pct": 6.5,
      "defence_hit_pct": 0.0,
-     "key_out": []
+     "key_out": [
+      "Junior Messias"
+     ]
     }
    },
-   "home_pct": 34.9,
-   "draw_pct": 33.5,
-   "away_pct": 31.6,
+   "home_pct": 35.9,
+   "draw_pct": 33.9,
+   "away_pct": 30.2,
    "xg_home": 1.0,
-   "xg_away": 0.94,
-   "over25": 30.8,
-   "btts": 39.7,
+   "xg_away": 0.9,
+   "over25": 29.7,
+   "btts": 38.6,
    "cards5": 31.4,
    "cards": {
     "exp": 3.69,
@@ -967,17 +969,17 @@
        }
       },
       {
-       "id": 56396,
-       "name": "Junior Messias",
-       "p": 13.2,
-       "gl": 3,
-       "as": 1,
-       "ap": 16,
+       "id": 288769,
+       "name": "T. Baldanzi",
+       "p": 9.7,
+       "gl": 1,
+       "as": 2,
+       "ap": 10,
        "price": {
-        "odd": 4.33,
+        "odd": 4.5,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 4.33
+         "Bet365": 4.5
         }
        }
       }
@@ -1082,6 +1084,12 @@
       "name": "L. Colombo",
       "type": "Missing Fixture",
       "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 56396,
+      "name": "Junior Messias",
+      "type": "Missing Fixture",
+      "reason": "Calf Injury"
      },
      {
       "id": 592741,
@@ -1633,23 +1641,26 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 3.8,
      "defence_hit_pct": 0.0,
      "key_out": []
     },
     "away": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 2.3,
+     "defence_hit_pct": 6.0,
+     "key_out": [
+      "D. Doekhi",
+      "J. Šutalo"
+     ]
     }
    },
-   "home_pct": 21.0,
-   "draw_pct": 24.4,
-   "away_pct": 54.6,
-   "xg_home": 1.08,
-   "xg_away": 1.85,
-   "over25": 56.2,
-   "btts": 56.5,
+   "home_pct": 22.1,
+   "draw_pct": 24.8,
+   "away_pct": 53.1,
+   "xg_home": 1.1,
+   "xg_away": 1.81,
+   "over25": 55.7,
+   "btts": 56.7,
    "cards5": 41.9,
    "cards": {
     "exp": 4.26,
@@ -2656,12 +2667,12 @@
        "price": null
       },
       {
-       "id": 474591,
-       "name": "C. Inao Oulaï",
-       "p": 23.7,
-       "yc": 3,
-       "rc": 1,
-       "ap": 11,
+       "id": 424277,
+       "name": "Viery",
+       "p": 23.5,
+       "yc": 4,
+       "rc": 0,
+       "ap": 12,
        "price": null
       }
      ],
@@ -2802,13 +2813,80 @@
    "injuries": {
     "home": [
      {
+      "id": 474591,
+      "name": "C. Inao Oulai",
+      "type": "Missing Fixture",
+      "reason": "Red Card"
+     },
+     {
+      "id": 1084,
+      "name": "M. Pongracic",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
       "id": 31507,
       "name": "R. Sottil",
       "type": "Missing Fixture",
       "reason": "Back Injury"
+     },
+     {
+      "id": 490779,
+      "name": "V. Valdepenas",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 18748,
+      "name": "P. Goncalves",
+      "type": "Questionable",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 136087,
+      "name": "F. Parisi",
+      "type": "Questionable",
+      "reason": "Knee Injury - ACL"
      }
     ],
-    "away": []
+    "away": [
+     {
+      "id": 37117,
+      "name": "D. Doekhi",
+      "type": "Missing Fixture",
+      "reason": "Calf Injury"
+     },
+     {
+      "id": 63934,
+      "name": "A. Furlanetto",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 405241,
+      "name": "A. Przyborek",
+      "type": "Missing Fixture",
+      "reason": "Inactive"
+     },
+     {
+      "id": 286474,
+      "name": "M. Cancellieri",
+      "type": "Questionable",
+      "reason": "Leg Injury"
+     },
+     {
+      "id": 30784,
+      "name": "N. Rovella",
+      "type": "Questionable",
+      "reason": "Inactive"
+     },
+     {
+      "id": 14701,
+      "name": "J. Sutalo",
+      "type": "Questionable",
+      "reason": "Muscle Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
@@ -3358,23 +3436,30 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 6.9,
+     "defence_hit_pct": 6.0,
+     "key_out": [
+      "A. Ismajli",
+      "R. Belghali",
+      "R. Mandragora"
+     ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 10.1,
+     "defence_hit_pct": 4.0,
+     "key_out": [
+      "J. Yeboah",
+      "Juan Jesus"
+     ]
     }
    },
-   "home_pct": 52.8,
-   "draw_pct": 28.2,
-   "away_pct": 19.0,
-   "xg_home": 1.49,
-   "xg_away": 0.8,
-   "over25": 40.1,
-   "btts": 43.5,
+   "home_pct": 52.5,
+   "draw_pct": 28.8,
+   "away_pct": 18.7,
+   "xg_home": 1.45,
+   "xg_away": 0.76,
+   "over25": 37.8,
+   "btts": 41.6,
    "cards5": 28.8,
    "cards": {
     "exp": 3.55,
@@ -4124,17 +4209,17 @@
        }
       },
       {
-       "id": 30810,
-       "name": "R. Mandragora",
-       "p": 23.1,
+       "id": 30414,
+       "name": "G. Simeone",
+       "p": 22.6,
        "gl": 3,
-       "as": 2,
-       "ap": 11,
+       "as": 1,
+       "ap": 16,
        "price": {
-        "odd": 4.0,
+        "odd": 2.62,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 4.0
+         "Bet365": 2.62
         }
        }
       }
@@ -4166,14 +4251,6 @@
      },
      "cap": [
       {
-       "id": 30810,
-       "name": "R. Mandragora",
-       "pos": "Midfielder",
-       "g": 23.1,
-       "a": 18.1,
-       "inv": 37.0
-      },
-      {
        "id": 19524,
        "name": "C. Adams",
        "pos": "Attacker",
@@ -4196,6 +4273,14 @@
        "g": 22.6,
        "a": 8.6,
        "inv": 29.3
+      },
+      {
+       "id": 270507,
+       "name": "C. Casadei",
+       "pos": "Attacker",
+       "g": 16.5,
+       "a": 4.7,
+       "inv": 20.4
       }
      ]
     },
@@ -4217,31 +4302,22 @@
        }
       },
       {
-       "id": 25414,
-       "name": "J. Yeboah",
-       "p": 14.6,
-       "gl": 1,
-       "as": 0,
-       "ap": 15,
+       "id": 275394,
+       "name": "A. Hainaut",
+       "p": 9.8,
+       "gl": 2,
+       "as": 3,
+       "ap": 16,
        "price": {
-        "odd": 3.4,
+        "odd": 7.5,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.4
+         "Bet365": 7.5
         }
        }
       }
      ],
      "bookings": [
-      {
-       "id": 774,
-       "name": "Juan Jesus",
-       "p": 28.1,
-       "yc": 5,
-       "rc": 0,
-       "ap": 13,
-       "price": null
-      },
       {
        "id": 373825,
        "name": "J. Schingtienne",
@@ -4249,6 +4325,15 @@
        "yc": 3,
        "rc": 0,
        "ap": 7,
+       "price": null
+      },
+      {
+       "id": 421807,
+       "name": "M. Moreno",
+       "p": 21.8,
+       "yc": 4,
+       "rc": 0,
+       "ap": 14,
        "price": null
       }
      ],
@@ -4283,12 +4368,12 @@
        "inv": 22.2
       },
       {
-       "id": 25414,
-       "name": "J. Yeboah",
-       "pos": "Attacker",
-       "g": 14.6,
-       "a": 2.5,
-       "inv": 16.8
+       "id": 1266,
+       "name": "T. Bašić",
+       "pos": "Midfielder",
+       "g": 9.3,
+       "a": 2.9,
+       "inv": 11.9
       }
      ]
     }
@@ -4296,13 +4381,80 @@
    "injuries": {
     "home": [
      {
-      "id": 123,
-      "name": "P. Pellegri",
+      "id": 303362,
+      "name": "R. Belghali",
       "type": "Missing Fixture",
-      "reason": "Jumpers Knee"
+      "reason": "Shoulder Injury"
+     },
+     {
+      "id": 56266,
+      "name": "F. Israel",
+      "type": "Missing Fixture",
+      "reason": "Shoulder Injury"
+     },
+     {
+      "id": 30810,
+      "name": "R. Mandragora",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 1631,
+      "name": "R. Rodriguez",
+      "type": "Missing Fixture",
+      "reason": "Inactive"
+     },
+     {
+      "id": 2495,
+      "name": "D. Zapata",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 14329,
+      "name": "A. Ismajli",
+      "type": "Questionable",
+      "reason": "Thigh Injury"
      }
     ],
-    "away": []
+    "away": [
+     {
+      "id": 14704,
+      "name": "B. Franjic",
+      "type": "Missing Fixture",
+      "reason": "Shoulder Injury"
+     },
+     {
+      "id": 774,
+      "name": "Juan Jesus",
+      "type": "Missing Fixture",
+      "reason": "Yellow Cards"
+     },
+     {
+      "id": 107153,
+      "name": "K. Perez",
+      "type": "Missing Fixture",
+      "reason": "Illness"
+     },
+     {
+      "id": 1014,
+      "name": "S. Sohm",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 26095,
+      "name": "M. Sverko",
+      "type": "Missing Fixture",
+      "reason": "Hip Injury"
+     },
+     {
+      "id": 25414,
+      "name": "J. Yeboah",
+      "type": "Missing Fixture",
+      "reason": "Illness"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
@@ -6709,7 +6861,7 @@
    "goals": {
     "home": {
      "fh": 41.672853368479146,
-     "sh": 56.204583738283254,
+     "sh": 56.20458373828324,
      "any": 74.45538333914354
     },
     "away": {
@@ -12473,11 +12625,11 @@
     },
     "away": {
      "fh": 47.32481114544844,
-     "sh": 57.093799905689146,
-     "any": 77.39907807000999
+     "sh": 57.09379990568914,
+     "any": 77.39907807000998
     },
     "match_fh": 61.47435851735929,
-    "match_sh": 75.71678015139398
+    "match_sh": 75.71678015139396
    },
    "players": {
     "home": {

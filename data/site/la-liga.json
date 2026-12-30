@@ -3,7 +3,7 @@
  "name": "La Liga",
  "country": "Spain",
  "season": 2026,
- "updated": "2026-12-30T16:58:07.789610+00:00",
+ "updated": "2026-12-30T22:46:18.068117+00:00",
  "matches_used": 932,
  "fixtures": [
   {
@@ -26,23 +26,28 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 0.8,
+     "defence_hit_pct": 2.0,
+     "key_out": [
+      "F. Lejeune"
+     ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 7.6,
+     "defence_hit_pct": 2.0,
+     "key_out": [
+      "D. Hancko",
+      "Álex Baena"
+     ]
     }
    },
-   "home_pct": 21.9,
-   "draw_pct": 25.4,
-   "away_pct": 52.6,
-   "xg_home": 1.05,
-   "xg_away": 1.74,
-   "over25": 52.9,
-   "btts": 54.6,
+   "home_pct": 23.7,
+   "draw_pct": 26.4,
+   "away_pct": 49.9,
+   "xg_home": 1.06,
+   "xg_away": 1.64,
+   "over25": 50.8,
+   "btts": 53.8,
    "cards5": 50.7,
    "cards": {
     "exp": 4.79,
@@ -1037,17 +1042,17 @@
        }
       },
       {
-       "id": 182219,
-       "name": "Álex Baena",
-       "p": 28.3,
-       "gl": 7,
-       "as": 4,
-       "ap": 16,
+       "id": 563,
+       "name": "Álex Grimaldo",
+       "p": 27.9,
+       "gl": 8,
+       "as": 2,
+       "ap": 17,
        "price": {
-        "odd": 3.6,
+        "odd": 4.5,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.6
+         "Bet365": 4.5
         }
        }
       }
@@ -1095,27 +1100,77 @@
        "inv": 45.5
       },
       {
-       "id": 182219,
-       "name": "Álex Baena",
-       "pos": "Midfielder",
-       "g": 28.3,
-       "a": 21.4,
-       "inv": 43.7
-      },
-      {
        "id": 563,
        "name": "Álex Grimaldo",
        "pos": "Defender",
        "g": 27.9,
        "a": 11.3,
        "inv": 36.1
+      },
+      {
+       "id": 323935,
+       "name": "G. Simeone",
+       "pos": "Attacker",
+       "g": 21.6,
+       "a": 16.4,
+       "inv": 34.5
       }
      ]
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 11379,
+      "name": "A. Batalla",
+      "type": "Missing Fixture",
+      "reason": "Broken Fibula"
+     },
+     {
+      "id": 1847,
+      "name": "Luiz Felipe",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 18895,
+      "name": "F. Lejeune",
+      "type": "Questionable",
+      "reason": "Muscle Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 182219,
+      "name": "A. Baena",
+      "type": "Missing Fixture",
+      "reason": "Groin Injury"
+     },
+     {
+      "id": 7712,
+      "name": "M. Hjulmand",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 18767,
+      "name": "A. Lookman",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 8492,
+      "name": "A. Sorloth",
+      "type": "Missing Fixture",
+      "reason": "Calf Injury"
+     },
+     {
+      "id": 30399,
+      "name": "D. Hancko",
+      "type": "Questionable",
+      "reason": "Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
