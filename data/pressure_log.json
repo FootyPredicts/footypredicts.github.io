@@ -30582,7 +30582,10 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "loss",
+   "goals": [],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-30T23:48:23Z"
   },
   {
    "id": 1557545,
@@ -30612,15 +30615,31 @@
      "xg": null
     }
    },
-   "result": "open"
+   "result": "win",
+   "goals": [
+    {
+     "min": 10,
+     "side": "home",
+     "player": "Harvey Barnes",
+     "own": false
+    },
+    {
+     "min": 20,
+     "side": "home",
+     "player": "Harvey Barnes",
+     "own": false
+    }
+   ],
+   "by_flagged_side": false,
+   "resolved_at": "2026-12-30T23:48:23Z"
   }
  ],
  "summary": {
   "by_minute": {
    "0-30": {
-    "flags": 159,
-    "wins": 53,
-    "avg_model_chance": 0.462
+    "flags": 161,
+    "wins": 54,
+    "avg_model_chance": 0.463
    },
    "30-60": {
     "flags": 276,
@@ -30639,12 +30658,12 @@
    }
   },
   "flags": 847,
-  "resolved": 845,
-  "wins": 311,
+  "resolved": 847,
+  "wins": 312,
   "hit_rate": 0.368,
   "avg_model_chance": 0.436,
-  "side_flags": 712,
+  "side_flags": 714,
   "side_scored": 163,
-  "updated": "2026-12-30T19:43:32Z"
+  "updated": "2026-12-31T01:42:48Z"
  }
 }
