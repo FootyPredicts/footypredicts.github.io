@@ -3,7 +3,7 @@
  "name": "Serie A",
  "country": "Italy",
  "season": 2026,
- "updated": "2026-12-31T13:10:30.767857+00:00",
+ "updated": "2026-12-31T17:08:56.186749+00:00",
  "matches_used": 920,
  "fixtures": [
   {
@@ -6902,7 +6902,7 @@
    "goals": {
     "home": {
      "fh": 41.672853368479146,
-     "sh": 56.20458373828324,
+     "sh": 56.204583738283254,
      "any": 74.45538333914354
     },
     "away": {
@@ -7459,23 +7459,28 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 2.5,
+     "defence_hit_pct": 4.0,
+     "key_out": [
+      "Carlos Augusto"
+     ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 9.9,
      "defence_hit_pct": 0.0,
-     "key_out": []
+     "key_out": [
+      "D. Berardi",
+      "Vasilije Adžić"
+     ]
     }
    },
-   "home_pct": 78.9,
-   "draw_pct": 12.4,
-   "away_pct": 8.7,
-   "xg_home": 3.34,
-   "xg_away": 1.14,
-   "over25": 82.4,
-   "btts": 65.9,
+   "home_pct": 79.1,
+   "draw_pct": 12.6,
+   "away_pct": 8.3,
+   "xg_home": 3.26,
+   "xg_away": 1.07,
+   "over25": 80.6,
+   "btts": 63.5,
    "cards5": 24.9,
    "cards": {
     "exp": 3.34,
@@ -8349,15 +8354,6 @@
      ],
      "bookings": [
       {
-       "id": 10238,
-       "name": "Carlos Augusto",
-       "p": 19.8,
-       "yc": 4,
-       "rc": 0,
-       "ap": 12,
-       "price": null
-      },
-      {
        "id": 30558,
        "name": "N. Barella",
        "p": 14.1,
@@ -8365,12 +8361,21 @@
        "rc": 0,
        "ap": 15,
        "price": null
+      },
+      {
+       "id": 31009,
+       "name": "A. Bastoni",
+       "p": 12.1,
+       "yc": 2,
+       "rc": 0,
+       "ap": 12,
+       "price": null
       }
      ],
      "defender": {
-      "id": 10238,
-      "name": "Carlos Augusto",
-      "sot": 4
+      "id": 5,
+      "name": "M. Akanji",
+      "sot": 2
      },
      "cap": [
       {
@@ -8410,21 +8415,6 @@
     "away": {
      "scorers": [
       {
-       "id": 30537,
-       "name": "D. Berardi",
-       "p": 18.3,
-       "gl": 2,
-       "as": 0,
-       "ap": 14,
-       "price": {
-        "odd": 4.5,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 4.5
-        }
-       }
-      },
-      {
        "id": 2215,
        "name": "A. Laurienté",
        "p": 17.0,
@@ -8438,18 +8428,24 @@
          "Bet365": 5.0
         }
        }
+      },
+      {
+       "id": 215,
+       "name": "S. Esposito",
+       "p": 16.4,
+       "gl": 3,
+       "as": 1,
+       "ap": 13,
+       "price": {
+        "odd": 4.0,
+        "bookie": "Bet365",
+        "books": {
+         "Bet365": 4.0
+        }
+       }
       }
      ],
      "bookings": [
-      {
-       "id": 30537,
-       "name": "D. Berardi",
-       "p": 17.0,
-       "yc": 4,
-       "rc": 0,
-       "ap": 14,
-       "price": null
-      },
       {
        "id": 129119,
        "name": "I. Van der Brempt",
@@ -8457,6 +8453,15 @@
        "yc": 2,
        "rc": 0,
        "ap": 8,
+       "price": null
+      },
+      {
+       "id": 37651,
+       "name": "J. Idzes",
+       "p": 14.2,
+       "yc": 2,
+       "rc": 0,
+       "ap": 10,
        "price": null
       }
      ],
@@ -8483,50 +8488,69 @@
        "inv": 22.5
       },
       {
-       "id": 339872,
-       "name": "Vasilije Adžić",
+       "id": 39143,
+       "name": "K. Thorstvedt",
        "pos": "Midfielder",
-       "g": 14.5,
-       "a": 8.4,
-       "inv": 21.7
+       "g": 15.0,
+       "a": 2.4,
+       "inv": 17.1
       },
       {
-       "id": 30537,
-       "name": "D. Berardi",
+       "id": 126690,
+       "name": "K. Bowie",
        "pos": "Attacker",
-       "g": 18.3,
-       "a": 2.7,
-       "inv": 20.5
+       "g": 11.6,
+       "a": 6.2,
+       "inv": 17.1
       }
      ]
     }
    },
    "injuries": {
-    "home": [],
-    "away": [
+    "home": [
      {
-      "id": 342055,
-      "name": "E. Pieragnolo",
+      "id": 10238,
+      "name": "C. Augusto",
       "type": "Missing Fixture",
-      "reason": "Jumpers Knee"
+      "reason": "Calf Injury"
      },
      {
-      "id": 41371,
-      "name": "Fali Candé",
+      "id": 31010,
+      "name": "F. Dimarco",
       "type": "Missing Fixture",
-      "reason": "Jumpers Knee"
+      "reason": "Thigh Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 339872,
+      "name": "V. Adzic",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 30537,
+      "name": "D. Berardi",
+      "type": "Missing Fixture",
+      "reason": "Yellow Cards"
      },
      {
       "id": 291780,
       "name": "D. Boloca",
       "type": "Missing Fixture",
-      "reason": "Muscle Bruise"
+      "reason": "Muscle Injury"
      },
      {
-      "id": 59513,
-      "name": "Y. Paz",
+      "id": 328046,
+      "name": "I. Kone",
       "type": "Missing Fixture",
-      "reason": "Jumpers Knee"
+      "reason": "Broken Leg"
+     },
+     {
+      "id": 290546,
+      "name": "F. Leysen",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
      }
     ]
    },
@@ -12740,11 +12764,11 @@
     },
     "away": {
      "fh": 47.32481114544844,
-     "sh": 57.09379990568914,
-     "any": 77.39907807000998
+     "sh": 57.093799905689146,
+     "any": 77.39907807000999
     },
     "match_fh": 61.47435851735929,
-    "match_sh": 75.71678015139396
+    "match_sh": 75.71678015139398
    },
    "players": {
     "home": {
