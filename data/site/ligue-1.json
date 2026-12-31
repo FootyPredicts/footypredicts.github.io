@@ -3,7 +3,7 @@
  "name": "Ligue 1",
  "country": "France",
  "season": 2026,
- "updated": "2026-12-31T17:08:59.480397+00:00",
+ "updated": "2026-12-31T22:51:57.772225+00:00",
  "matches_used": 741,
  "fixtures": [
   {
@@ -33,16 +33,16 @@
      ]
     },
     "away": {
-     "goals_lost_pct": 0.1,
+     "goals_lost_pct": 0.2,
      "defence_hit_pct": 0.0,
      "key_out": []
     }
    },
-   "home_pct": 30.1,
+   "home_pct": 30.2,
    "draw_pct": 24.6,
    "away_pct": 45.2,
    "xg_home": 1.43,
-   "xg_away": 1.79,
+   "xg_away": 1.78,
    "over25": 62.3,
    "btts": 64.1,
    "cards5": 34.1,
@@ -1183,7 +1183,7 @@
      {
       "id": 943,
       "name": "U. Garcia",
-      "type": "Questionable",
+      "type": "Missing Fixture",
       "reason": "Groin Injury"
      }
     ]
@@ -4959,21 +4959,22 @@
      ]
     },
     "away": {
-     "goals_lost_pct": 5.7,
-     "defence_hit_pct": 4.0,
+     "goals_lost_pct": 5.9,
+     "defence_hit_pct": 6.0,
      "key_out": [
       "D. Namaso",
-      "L. Sy"
+      "L. Sy",
+      "S. Diomandé"
      ]
     }
    },
-   "home_pct": 53.6,
-   "draw_pct": 28.3,
-   "away_pct": 18.0,
-   "xg_home": 1.48,
+   "home_pct": 54.4,
+   "draw_pct": 28.0,
+   "away_pct": 17.6,
+   "xg_home": 1.51,
    "xg_away": 0.75,
-   "over25": 38.5,
-   "btts": 41.7,
+   "over25": 39.3,
+   "btts": 42.0,
    "cards5": 34.1,
    "cards": {
     "exp": 3.84,
@@ -6134,6 +6135,12 @@
       "reason": "Knee Injury"
      },
      {
+      "id": 162466,
+      "name": "S. Diomande",
+      "type": "Questionable",
+      "reason": "Hamstring Injury"
+     },
+     {
       "id": 19625,
       "name": "D. Namaso",
       "type": "Questionable",
@@ -6481,20 +6488,20 @@
      ]
     },
     "away": {
-     "goals_lost_pct": 1.6,
+     "goals_lost_pct": 1.0,
      "defence_hit_pct": 7.0,
      "key_out": [
       "B. Samba"
      ]
     }
    },
-   "home_pct": 25.6,
-   "draw_pct": 23.0,
-   "away_pct": 51.4,
+   "home_pct": 25.5,
+   "draw_pct": 22.9,
+   "away_pct": 51.6,
    "xg_home": 1.39,
-   "xg_away": 2.02,
-   "over25": 66.3,
-   "btts": 66.0,
+   "xg_away": 2.04,
+   "over25": 66.6,
+   "btts": 66.1,
    "cards5": 36.6,
    "cards": {
     "exp": 3.97,
@@ -7774,18 +7781,6 @@
     ],
     "away": [
      {
-      "id": 24147,
-      "name": "M. Camara",
-      "type": "Missing Fixture",
-      "reason": "Ankle Injury"
-     },
-     {
-      "id": 456765,
-      "name": "H. Do Marcolino",
-      "type": "Missing Fixture",
-      "reason": "Ankle Injury"
-     },
-     {
       "id": 272460,
       "name": "Q. Merlin",
       "type": "Missing Fixture",
@@ -7796,6 +7791,18 @@
       "name": "B. Samba",
       "type": "Missing Fixture",
       "reason": "Hip Injury"
+     },
+     {
+      "id": 24147,
+      "name": "M. Camara",
+      "type": "Questionable",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 456765,
+      "name": "H. Do Marcolino",
+      "type": "Questionable",
+      "reason": "Ankle Injury"
      }
     ]
    },
@@ -7965,23 +7972,27 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 0.5,
+     "defence_hit_pct": 2.0,
+     "key_out": [
+      "H. Voyer"
+     ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 12.5,
      "defence_hit_pct": 0.0,
-     "key_out": []
+     "key_out": [
+      "E. Nuamah"
+     ]
     }
    },
-   "home_pct": 28.1,
-   "draw_pct": 27.3,
-   "away_pct": 44.7,
-   "xg_home": 1.17,
-   "xg_away": 1.53,
-   "over25": 50.6,
-   "btts": 55.0,
+   "home_pct": 30.9,
+   "draw_pct": 28.7,
+   "away_pct": 40.5,
+   "xg_home": 1.16,
+   "xg_away": 1.37,
+   "over25": 46.3,
+   "btts": 52.2,
    "cards5": 41.5,
    "cards": {
     "exp": 4.23,
@@ -8939,21 +8950,6 @@
     "away": {
      "scorers": [
       {
-       "id": 350856,
-       "name": "E. Nuamah",
-       "p": 28.0,
-       "gl": 4,
-       "as": 1,
-       "ap": 12,
-       "price": {
-        "odd": 3.1,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 3.1
-        }
-       }
-      },
-      {
        "id": 519,
        "name": "C. Tolisso",
        "p": 15.4,
@@ -8967,24 +8963,24 @@
          "Bet365": 3.5
         }
        }
+      },
+      {
+       "id": 396380,
+       "name": "Z. Athekame",
+       "p": 15.1,
+       "gl": 3,
+       "as": 3,
+       "ap": 14,
+       "price": {
+        "odd": 6.5,
+        "bookie": "Bet365",
+        "books": {
+         "Bet365": 6.5
+        }
+       }
       }
      ],
      "bookings": [
-      {
-       "id": 350856,
-       "name": "E. Nuamah",
-       "p": 18.2,
-       "yc": 3,
-       "rc": 0,
-       "ap": 12,
-       "price": {
-        "odd": 5.5,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 5.5
-        }
-       }
-      },
       {
        "id": 396380,
        "name": "Z. Athekame",
@@ -8997,6 +8993,21 @@
         "bookie": "Bet365",
         "books": {
          "Bet365": 5.0
+        }
+       }
+      },
+      {
+       "id": 519,
+       "name": "C. Tolisso",
+       "p": 13.5,
+       "yc": 2,
+       "rc": 0,
+       "ap": 14,
+       "price": {
+        "odd": 7.0,
+        "bookie": "Bet365",
+        "books": {
+         "Bet365": 7.0
         }
        }
       }
@@ -9016,35 +9027,133 @@
        "inv": 35.2
       },
       {
-       "id": 350856,
-       "name": "E. Nuamah",
-       "pos": "Attacker",
-       "g": 28.0,
-       "a": 9.6,
-       "inv": 34.9
-      },
-      {
-       "id": 66387,
-       "name": "P. Šulc",
-       "pos": "Midfielder",
-       "g": 12.4,
-       "a": 25.5,
-       "inv": 34.7
-      },
-      {
        "id": 396380,
        "name": "Z. Athekame",
        "pos": "Defender",
        "g": 15.1,
        "a": 17.8,
        "inv": 30.2
+      },
+      {
+       "id": 33321,
+       "name": "Keito Nakamura",
+       "pos": "Attacker",
+       "g": 14.7,
+       "a": 9.9,
+       "inv": 23.2
+      },
+      {
+       "id": 368230,
+       "name": "J. Duranville",
+       "pos": "Attacker",
+       "g": 12.0,
+       "a": 4.4,
+       "inv": 15.9
       }
      ]
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 608142,
+      "name": "A. Bourabaa",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 19250,
+      "name": "B. Brahimi",
+      "type": "Missing Fixture",
+      "reason": "Coach's Decision"
+     },
+     {
+      "id": 24259,
+      "name": "E. Quarshie",
+      "type": "Missing Fixture",
+      "reason": "Coach's Decision"
+     },
+     {
+      "id": 102,
+      "name": "D. Sidibe",
+      "type": "Missing Fixture",
+      "reason": "Foot Injury"
+     },
+     {
+      "id": 290215,
+      "name": "R. Torrente",
+      "type": "Questionable",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 174605,
+      "name": "H. Voyer",
+      "type": "Questionable",
+      "reason": "Foot Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 20762,
+      "name": "R. Descamps",
+      "type": "Missing Fixture",
+      "reason": "Injury"
+     },
+     {
+      "id": 392671,
+      "name": "L. Diarra",
+      "type": "Missing Fixture",
+      "reason": "Injury"
+     },
+     {
+      "id": 409794,
+      "name": "A. Gomes Rodriguez",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 68,
+      "name": "C. Mata",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 162590,
+      "name": "T. Morton",
+      "type": "Missing Fixture",
+      "reason": "Groin Injury"
+     },
+     {
+      "id": 350856,
+      "name": "E. Nuamah",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 86,
+      "name": "L. Openda",
+      "type": "Missing Fixture",
+      "reason": "Leg Injury"
+     },
+     {
+      "id": 412049,
+      "name": "M. Ouedraogo",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 66387,
+      "name": "P. Sulc",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 162189,
+      "name": "M. Bidstrup",
+      "type": "Questionable",
+      "reason": "Foot Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [],
@@ -9216,23 +9325,28 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 5.2,
      "defence_hit_pct": 0.0,
-     "key_out": []
+     "key_out": [
+      "Tiago Santos"
+     ]
     },
     "away": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 3.2,
+     "defence_hit_pct": 8.0,
+     "key_out": [
+      "G. Antwi",
+      "I. Doukouré"
+     ]
     }
    },
-   "home_pct": 48.9,
-   "draw_pct": 27.2,
-   "away_pct": 23.9,
-   "xg_home": 1.57,
-   "xg_away": 1.03,
-   "over25": 47.9,
-   "btts": 51.7,
+   "home_pct": 50.6,
+   "draw_pct": 26.9,
+   "away_pct": 22.5,
+   "xg_home": 1.6,
+   "xg_away": 0.99,
+   "over25": 48.0,
+   "btts": 51.2,
    "cards5": 34.8,
    "cards": {
     "exp": 3.88,
@@ -10094,17 +10208,17 @@
        }
       },
       {
-       "id": 379329,
-       "name": "Tiago Santos",
-       "p": 24.3,
+       "id": 386287,
+       "name": "E. Mbappé",
+       "p": 22.1,
        "gl": 2,
        "as": 0,
-       "ap": 6,
+       "ap": 12,
        "price": {
-        "odd": 6.5,
+        "odd": 4.0,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 6.5
+         "Bet365": 4.0
         }
        }
       }
@@ -10142,9 +10256,9 @@
       }
      ],
      "defender": {
-      "id": 379329,
-      "name": "Tiago Santos",
-      "sot": 6
+      "id": 312964,
+      "name": "N. Ngoy",
+      "sot": 3
      },
      "cap": [
       {
@@ -10172,12 +10286,12 @@
        "inv": 31.5
       },
       {
-       "id": 379329,
-       "name": "Tiago Santos",
-       "pos": "Defender",
-       "g": 24.3,
-       "a": 3.2,
-       "inv": 26.7
+       "id": 129695,
+       "name": "D. Bakwa",
+       "pos": "Attacker",
+       "g": 17.1,
+       "a": 10.1,
+       "inv": 25.5
       }
      ]
     },
@@ -10284,18 +10398,60 @@
    "injuries": {
     "home": [
      {
+      "id": 375598,
+      "name": "N. Mukau",
+      "type": "Missing Fixture",
+      "reason": "Red Card"
+     },
+     {
+      "id": 133110,
+      "name": "T. Nianzou",
+      "type": "Missing Fixture",
+      "reason": "Leg Injury"
+     },
+     {
+      "id": 379329,
+      "name": "T. Santos",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
       "id": 306979,
       "name": "H. Igamane",
-      "type": "Missing Fixture",
-      "reason": "Jumpers Knee"
+      "type": "Questionable",
+      "reason": "Knee Injury - ACL"
      }
     ],
     "away": [
      {
+      "id": 398000,
+      "name": "G. Antwi",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 380939,
+      "name": "F. Balde",
+      "type": "Missing Fixture",
+      "reason": "Leg Injury"
+     },
+     {
+      "id": 271542,
+      "name": "I. Doukoure",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 308678,
+      "name": "D. Essugo",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
       "id": 390742,
       "name": "J. Panichelli",
       "type": "Missing Fixture",
-      "reason": "Jumpers Knee"
+      "reason": "Knee Injury - ACL"
      }
     ]
    },

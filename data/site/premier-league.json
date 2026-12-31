@@ -3,7 +3,7 @@
  "name": "Premier League",
  "country": "England",
  "season": 2026,
- "updated": "2026-12-31T17:08:46.432698+00:00",
+ "updated": "2026-12-31T22:51:44.436897+00:00",
  "matches_used": 940,
  "fixtures": [
   {
@@ -9364,22 +9364,21 @@
      ]
     },
     "away": {
-     "goals_lost_pct": 16.0,
-     "defence_hit_pct": 8.0,
+     "goals_lost_pct": 15.3,
+     "defence_hit_pct": 4.0,
      "key_out": [
-      "L. Coyle",
       "N. Mendy",
       "O. McBurnie"
      ]
     }
    },
-   "home_pct": 31.3,
-   "draw_pct": 33.6,
-   "away_pct": 35.0,
-   "xg_home": 0.93,
-   "xg_away": 1.0,
-   "over25": 30.5,
-   "btts": 39.4,
+   "home_pct": 30.1,
+   "draw_pct": 33.9,
+   "away_pct": 36.1,
+   "xg_home": 0.9,
+   "xg_away": 1.01,
+   "over25": 29.8,
+   "btts": 38.7,
    "cards5": 41.8,
    "cards": {
     "exp": 4.26,
@@ -10573,12 +10572,6 @@
      }
     ],
     "away": [
-     {
-      "id": 20073,
-      "name": "L. Coyle",
-      "type": "Missing Fixture",
-      "reason": "Concussion"
-     },
      {
       "id": 284500,
       "name": "T. Iroegbunam",
@@ -12545,23 +12538,25 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 1.4,
      "defence_hit_pct": 0.0,
      "key_out": []
     },
     "away": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 0.2,
+     "defence_hit_pct": 4.0,
+     "key_out": [
+      "D. Burn"
+     ]
     }
    },
-   "home_pct": 45.9,
-   "draw_pct": 23.8,
-   "away_pct": 30.3,
-   "xg_home": 1.89,
+   "home_pct": 47.1,
+   "draw_pct": 23.5,
+   "away_pct": 29.4,
+   "xg_home": 1.94,
    "xg_away": 1.51,
-   "over25": 66.0,
-   "btts": 66.9,
+   "over25": 66.8,
+   "btts": 67.3,
    "cards5": 52.3,
    "cards": {
     "exp": 4.87,
@@ -13704,17 +13699,17 @@
        }
       },
       {
-       "id": 18961,
-       "name": "D. Burn",
-       "p": 29.0,
-       "yc": 4,
-       "rc": 1,
-       "ap": 13,
+       "id": 723,
+       "name": "Joelinton",
+       "p": 25.1,
+       "yc": 3,
+       "rc": 0,
+       "ap": 8,
        "price": {
-        "odd": 2.5,
+        "odd": 2.3,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 2.5
+         "Bet365": 2.3
         }
        }
       }
@@ -13761,8 +13756,64 @@
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 422780,
+      "name": "A. Anselmino",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 203762,
+      "name": "E. Emegha",
+      "type": "Missing Fixture",
+      "reason": "Hamstring Injury"
+     },
+     {
+      "id": 341642,
+      "name": "J. Hato",
+      "type": "Missing Fixture",
+      "reason": "Back Injury"
+     },
+     {
+      "id": 19545,
+      "name": "R. James",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 383018,
+      "name": "M. Palestra",
+      "type": "Missing Fixture",
+      "reason": "Injury"
+     },
+     {
+      "id": 1469,
+      "name": "D. Welbeck",
+      "type": "Missing Fixture",
+      "reason": "Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 18961,
+      "name": "D. Burn",
+      "type": "Missing Fixture",
+      "reason": "Red Card"
+     },
+     {
+      "id": 329640,
+      "name": "E. Jaouen",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 158694,
+      "name": "V. Livramento",
+      "type": "Missing Fixture",
+      "reason": "Hamstring Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
@@ -15460,8 +15511,52 @@
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 2291,
+      "name": "M. Kovacic",
+      "type": "Missing Fixture",
+      "reason": "Inactive"
+     }
+    ],
+    "away": [
+     {
+      "id": 19145,
+      "name": "T. Adarabioyo",
+      "type": "Missing Fixture",
+      "reason": "Calf Injury"
+     },
+     {
+      "id": 18886,
+      "name": "M. Dubravka",
+      "type": "Missing Fixture",
+      "reason": "Injury"
+     },
+     {
+      "id": 63577,
+      "name": "M. Mudryk",
+      "type": "Missing Fixture",
+      "reason": "Calf Injury"
+     },
+     {
+      "id": 336564,
+      "name": "W. Odobert",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 266657,
+      "name": "Savio",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 162016,
+      "name": "X. Simons",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [

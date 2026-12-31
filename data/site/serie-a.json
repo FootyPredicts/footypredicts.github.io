@@ -3,7 +3,7 @@
  "name": "Serie A",
  "country": "Italy",
  "season": 2026,
- "updated": "2026-12-31T17:08:56.186749+00:00",
+ "updated": "2026-12-31T22:51:54.473090+00:00",
  "matches_used": 920,
  "fixtures": [
   {
@@ -8866,23 +8866,25 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 3.3,
      "defence_hit_pct": 0.0,
      "key_out": []
     },
     "away": {
      "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "defence_hit_pct": 7.0,
+     "key_out": [
+      "M. Carnesecchi"
+     ]
     }
    },
-   "home_pct": 23.9,
+   "home_pct": 24.8,
    "draw_pct": 24.8,
-   "away_pct": 51.3,
-   "xg_home": 1.18,
+   "away_pct": 50.4,
+   "xg_home": 1.22,
    "xg_away": 1.81,
-   "over25": 57.4,
-   "btts": 58.7,
+   "over25": 58.3,
+   "btts": 59.7,
    "cards5": 19.7,
    "cards": {
     "exp": 3.04,
@@ -9890,20 +9892,20 @@
        "inv": 34.8
       },
       {
-       "id": 19185,
-       "name": "K. Davis",
-       "pos": "Attacker",
-       "g": 16.5,
-       "a": 19.1,
-       "inv": 32.4
-      },
-      {
        "id": 22007,
        "name": "H. Kamara",
        "pos": "Midfielder",
        "g": 14.3,
        "a": 19.3,
        "inv": 30.9
+      },
+      {
+       "id": 1134,
+       "name": "V. Bayo",
+       "pos": "Attacker",
+       "g": 10.4,
+       "a": 9.4,
+       "inv": 18.8
       }
      ]
     },
@@ -10002,8 +10004,34 @@
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 19185,
+      "name": "K. Davis",
+      "type": "Missing Fixture",
+      "reason": "Hamstring Injury"
+     },
+     {
+      "id": 162907,
+      "name": "A. Zanoli",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 30417,
+      "name": "M. Carnesecchi",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 137976,
+      "name": "I. Hien",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
@@ -10445,18 +10473,18 @@
      "key_out": []
     },
     "away": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 3.1,
      "defence_hit_pct": 0.0,
      "key_out": []
     }
    },
-   "home_pct": 70.8,
-   "draw_pct": 20.8,
-   "away_pct": 8.3,
+   "home_pct": 71.3,
+   "draw_pct": 20.7,
+   "away_pct": 8.0,
    "xg_home": 1.95,
-   "xg_away": 0.53,
-   "over25": 45.1,
-   "btts": 35.9,
+   "xg_away": 0.51,
+   "over25": 44.7,
+   "btts": 35.0,
    "cards5": 25.4,
    "cards": {
     "exp": 3.36,
@@ -11382,19 +11410,63 @@
        "inv": 13.4
       },
       {
-       "id": 6662,
-       "name": "S. Pierotti",
-       "pos": "Attacker",
-       "g": 7.9,
-       "a": 2.9,
-       "inv": 10.5
+       "id": 455316,
+       "name": "Tiago Gabriel",
+       "pos": "Defender",
+       "g": 5.7,
+       "a": 4.4,
+       "inv": 9.9
       }
      ]
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 877,
+      "name": "M. Kean",
+      "type": "Missing Fixture",
+      "reason": "Leg Injury"
+     },
+     {
+      "id": 443162,
+      "name": "J. Rodriguez",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 354533,
+      "name": "J. Addai",
+      "type": "Questionable",
+      "reason": "Muscle Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 335071,
+      "name": "M. Berisha",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 126974,
+      "name": "O. Gandelman",
+      "type": "Missing Fixture",
+      "reason": "Back Injury"
+     },
+     {
+      "id": 46170,
+      "name": "I. Ilic",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 6662,
+      "name": "S. Pierotti",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
@@ -11897,23 +11969,27 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 2.0,
      "defence_hit_pct": 0.0,
      "key_out": []
     },
     "away": {
-     "goals_lost_pct": 0.0,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 6.4,
+     "defence_hit_pct": 8.0,
+     "key_out": [
+      "Amir Rrahmani",
+      "K. De Bruyne",
+      "S. Beukema"
+     ]
     }
    },
-   "home_pct": 15.5,
-   "draw_pct": 29.0,
-   "away_pct": 55.6,
-   "xg_home": 0.63,
-   "xg_away": 1.43,
-   "over25": 33.9,
-   "btts": 36.4,
+   "home_pct": 17.6,
+   "draw_pct": 30.4,
+   "away_pct": 52.0,
+   "xg_home": 0.67,
+   "xg_away": 1.34,
+   "over25": 32.4,
+   "btts": 36.8,
    "cards5": 31.0,
    "cards": {
     "exp": 3.67,
@@ -12902,19 +12978,19 @@
        "price": null
       },
       {
-       "id": 347395,
-       "name": "A. Vergara",
-       "p": 14.8,
+       "id": 130423,
+       "name": "B. Gilmour",
+       "p": 14.5,
        "yc": 2,
        "rc": 0,
-       "ap": 8,
+       "ap": 13,
        "price": null
       }
      ],
      "defender": {
-      "id": 1314,
-      "name": "Amir Rrahmani",
-      "sot": 4
+      "id": 47254,
+      "name": "M. Olivera",
+      "sot": 2
      },
      "cap": [
       {
@@ -12942,19 +13018,87 @@
        "inv": 29.8
       },
       {
-       "id": 629,
-       "name": "K. De Bruyne",
-       "pos": "Midfielder",
-       "g": 17.9,
+       "id": 544,
+       "name": "N. Lang",
+       "pos": "Attacker",
+       "g": 17.2,
        "a": 13.7,
-       "inv": 29.2
+       "inv": 28.6
       }
      ]
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 48193,
+      "name": "P. Almqvist",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 499380,
+      "name": "S. Britschgi",
+      "type": "Missing Fixture",
+      "reason": "Inactive"
+     },
+     {
+      "id": 21090,
+      "name": "Diego Carlos",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 6221,
+      "name": "L. Valenti",
+      "type": "Missing Fixture",
+      "reason": "Coach's Decision"
+     }
+    ],
+    "away": [
+     {
+      "id": 37604,
+      "name": "S. Beukema",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 31226,
+      "name": "A. Buongiorno",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 629,
+      "name": "K. De Bruyne",
+      "type": "Missing Fixture",
+      "reason": "Ankle Injury"
+     },
+     {
+      "id": 312615,
+      "name": "Giovane",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 312,
+      "name": "A. Meret",
+      "type": "Missing Fixture",
+      "reason": "Back Injury"
+     },
+     {
+      "id": 1314,
+      "name": "A. Rrahmani",
+      "type": "Missing Fixture",
+      "reason": "Inactive"
+     },
+     {
+      "id": 347395,
+      "name": "A. Vergara",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
@@ -13343,7 +13487,7 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.0,
+     "goals_lost_pct": 5.3,
      "defence_hit_pct": 0.0,
      "key_out": []
     },
@@ -13353,13 +13497,13 @@
      "key_out": []
     }
    },
-   "home_pct": 29.2,
-   "draw_pct": 29.4,
-   "away_pct": 41.4,
-   "xg_home": 1.08,
+   "home_pct": 27.6,
+   "draw_pct": 29.6,
+   "away_pct": 42.7,
+   "xg_home": 1.02,
    "xg_away": 1.33,
-   "over25": 43.3,
-   "btts": 49.6,
+   "over25": 41.8,
+   "btts": 48.1,
    "cards5": 37.6,
    "cards": {
     "exp": 4.03,
@@ -14430,8 +14574,82 @@
     }
    },
    "injuries": {
-    "home": [],
-    "away": []
+    "home": [
+     {
+      "id": 295223,
+      "name": "R. Alhassane",
+      "type": "Missing Fixture",
+      "reason": "Illness"
+     },
+     {
+      "id": 15811,
+      "name": "A. Dovbyk",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
+      "id": 349185,
+      "name": "J. Enem",
+      "type": "Missing Fixture",
+      "reason": "Achilles Tendon Injury"
+     },
+     {
+      "id": 44814,
+      "name": "L. Ferguson",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 311291,
+      "name": "T. Gillier",
+      "type": "Missing Fixture",
+      "reason": "Upper-Body Injury"
+     },
+     {
+      "id": 47985,
+      "name": "E. Holm",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 30488,
+      "name": "R. Orsolini",
+      "type": "Missing Fixture",
+      "reason": "Chest Injury"
+     }
+    ],
+    "away": [
+     {
+      "id": 125674,
+      "name": "J. Cabal",
+      "type": "Missing Fixture",
+      "reason": "Thigh Injury"
+     },
+     {
+      "id": 15573,
+      "name": "K. Grabara",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury - ACL"
+     },
+     {
+      "id": 30533,
+      "name": "M. Locatelli",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     },
+     {
+      "id": 333,
+      "name": "A. Milik",
+      "type": "Missing Fixture",
+      "reason": "Inactive"
+     },
+     {
+      "id": 116,
+      "name": "K. Thuram",
+      "type": "Missing Fixture",
+      "reason": "Knee Injury"
+     }
+    ]
    },
    "lineup_confirmed": false,
    "previous": [
