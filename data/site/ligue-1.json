@@ -3,7 +3,7 @@
  "name": "Ligue 1",
  "country": "France",
  "season": 2026,
- "updated": "2027-01-01T13:43:19.500683+00:00",
+ "updated": "2027-01-01T17:19:42.995349+00:00",
  "matches_used": 741,
  "fixtures": [
   {
@@ -2527,8 +2527,8 @@
     },
     "away": {
      "fh": 40.650803403594004,
-     "sh": 54.6214141772984,
-     "any": 73.06817388741601
+     "sh": 54.62141417729841,
+     "any": 73.06817388741602
     },
     "match_fh": 71.4399178796993,
     "match_sh": 81.06987437345352
@@ -3312,18 +3312,18 @@
      ]
     },
     "away": {
-     "goals_lost_pct": 0.9,
+     "goals_lost_pct": 1.9,
      "defence_hit_pct": 0.0,
      "key_out": []
     }
    },
-   "home_pct": 62.0,
-   "draw_pct": 23.6,
-   "away_pct": 14.4,
+   "home_pct": 62.2,
+   "draw_pct": 23.5,
+   "away_pct": 14.3,
    "xg_home": 1.86,
-   "xg_away": 0.79,
-   "over25": 49.5,
-   "btts": 46.9,
+   "xg_away": 0.78,
+   "over25": 49.3,
+   "btts": 46.6,
    "cards5": 27.1,
    "cards": {
     "exp": 3.47,
@@ -4355,17 +4355,17 @@
        }
       },
       {
-       "id": 385569,
-       "name": "E. Biumla",
-       "p": 21.1,
+       "id": 271540,
+       "name": "O. Camara",
+       "p": 15.8,
        "yc": 3,
        "rc": 0,
-       "ap": 6,
+       "ap": 13,
        "price": {
-        "odd": 3.5,
+        "odd": 3.1,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.5
+         "Bet365": 3.1
         }
        }
       }
@@ -4434,6 +4434,12 @@
     ],
     "away": [
      {
+      "id": 385569,
+      "name": "E. Biumla",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
       "id": 655113,
       "name": "B. Diatta",
       "type": "Missing Fixture",
@@ -4443,12 +4449,6 @@
       "id": 570586,
       "name": "M. Gernigon",
       "type": "Missing Fixture",
-      "reason": "Muscle Injury"
-     },
-     {
-      "id": 385569,
-      "name": "E. Biumla",
-      "type": "Questionable",
       "reason": "Muscle Injury"
      }
     ]
@@ -6488,11 +6488,10 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 6.8,
+     "goals_lost_pct": 4.1,
      "defence_hit_pct": 0.0,
      "key_out": [
-      "J. Le Douaron",
-      "R. Ripart"
+      "J. Le Douaron"
      ]
     },
     "away": {
@@ -6503,13 +6502,13 @@
      ]
     }
    },
-   "home_pct": 25.5,
+   "home_pct": 26.3,
    "draw_pct": 22.9,
-   "away_pct": 51.6,
-   "xg_home": 1.39,
+   "away_pct": 50.8,
+   "xg_home": 1.43,
    "xg_away": 2.04,
-   "over25": 66.6,
-   "btts": 66.1,
+   "over25": 67.3,
+   "btts": 66.9,
    "cards5": 36.6,
    "cards": {
     "exp": 3.97,
@@ -7751,12 +7750,6 @@
       "reason": "Injury"
      },
      {
-      "id": 859,
-      "name": "P. Gozzi",
-      "type": "Missing Fixture",
-      "reason": "Hamstring Injury"
-     },
-     {
       "id": 670620,
       "name": "Y. Kone",
       "type": "Missing Fixture",
@@ -7778,12 +7771,6 @@
       "id": 395810,
       "name": "Y. Titi",
       "type": "Missing Fixture",
-      "reason": "Muscle Injury"
-     },
-     {
-      "id": 21451,
-      "name": "R. Ripart",
-      "type": "Questionable",
       "reason": "Muscle Injury"
      }
     ],
@@ -10185,7 +10172,7 @@
    },
    "goals": {
     "home": {
-     "fh": 39.89582679022069,
+     "fh": 39.8958267902207,
      "sh": 57.45234544354534,
      "any": 74.42708400868993
     },
