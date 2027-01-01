@@ -3,7 +3,7 @@
  "name": "Serie A",
  "country": "Italy",
  "season": 2026,
- "updated": "2027-01-01T17:19:39.273544+00:00",
+ "updated": "2027-01-01T22:53:31.165671+00:00",
  "matches_used": 920,
  "fixtures": [
   {
@@ -16,8 +16,8 @@
    "ref_cards": 2.71,
    "ref_games": 14,
    "pick": "Draw",
-   "model_pick": "Home",
-   "call_reason": "too close to call",
+   "model_pick": "Draw",
+   "call_reason": "",
    "low_data": false,
    "market": {
     "home": 35.0,
@@ -26,7 +26,7 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 3.8,
+     "goals_lost_pct": 7.3,
      "defence_hit_pct": 0.0,
      "key_out": [
       "M&apos;Bala Nzola"
@@ -40,13 +40,13 @@
      ]
     }
    },
-   "home_pct": 34.8,
-   "draw_pct": 34.3,
-   "away_pct": 31.0,
-   "xg_home": 0.97,
+   "home_pct": 33.6,
+   "draw_pct": 34.7,
+   "away_pct": 31.7,
+   "xg_home": 0.93,
    "xg_away": 0.9,
-   "over25": 28.7,
-   "btts": 37.8,
+   "over25": 27.8,
+   "btts": 37.1,
    "cards5": 26.0,
    "cards": {
     "exp": 3.4,
@@ -878,17 +878,17 @@
        }
       },
       {
-       "id": 31318,
-       "name": "M&apos;Bala Nzola",
-       "p": 20.0,
-       "gl": 2,
-       "as": 0,
-       "ap": 8,
+       "id": 626704,
+       "name": "P. Mendy",
+       "p": 16.6,
+       "gl": 1,
+       "as": 2,
+       "ap": 14,
        "price": {
-        "odd": 3.4,
+        "odd": 3.1,
         "bookie": "Bet365",
         "books": {
-         "Bet365": 3.4
+         "Bet365": 3.1
         }
        }
       }
@@ -956,12 +956,12 @@
        "inv": 26.1
       },
       {
-       "id": 31318,
-       "name": "M&apos;Bala Nzola",
-       "pos": "Attacker",
-       "g": 20.0,
-       "a": 4.2,
-       "inv": 23.4
+       "id": 394183,
+       "name": "A. Romano",
+       "pos": "Midfielder",
+       "g": 12.5,
+       "a": 2.9,
+       "inv": 15.1
       }
      ]
     },
@@ -1092,16 +1092,16 @@
       "reason": "Calf Injury"
      },
      {
+      "id": 31318,
+      "name": "M. Nzola",
+      "type": "Missing Fixture",
+      "reason": "Inactive"
+     },
+     {
       "id": 188319,
       "name": "K. Carlos",
       "type": "Questionable",
       "reason": "Thigh Injury"
-     },
-     {
-      "id": 31318,
-      "name": "M. Nzola",
-      "type": "Questionable",
-      "reason": "Injury"
      }
     ],
     "away": [
@@ -1686,7 +1686,7 @@
      ]
     },
     "away": {
-     "goals_lost_pct": 2.3,
+     "goals_lost_pct": 3.2,
      "defence_hit_pct": 6.0,
      "key_out": [
       "D. Doekhi",
@@ -1694,13 +1694,13 @@
      ]
     }
    },
-   "home_pct": 21.4,
-   "draw_pct": 24.4,
-   "away_pct": 54.2,
+   "home_pct": 21.7,
+   "draw_pct": 24.6,
+   "away_pct": 53.7,
    "xg_home": 1.09,
-   "xg_away": 1.85,
-   "over25": 56.3,
-   "btts": 56.9,
+   "xg_away": 1.83,
+   "over25": 55.9,
+   "btts": 56.7,
    "cards5": 41.9,
    "cards": {
     "exp": 4.26,
@@ -2927,16 +2927,16 @@
       "reason": "Inactive"
      },
      {
+      "id": 30784,
+      "name": "N. Rovella",
+      "type": "Missing Fixture",
+      "reason": "Muscle Injury"
+     },
+     {
       "id": 286474,
       "name": "M. Cancellieri",
       "type": "Questionable",
       "reason": "Leg Injury"
-     },
-     {
-      "id": 30784,
-      "name": "N. Rovella",
-      "type": "Questionable",
-      "reason": "Inactive"
      },
      {
       "id": 14701,
@@ -4506,12 +4506,6 @@
     ],
     "away": [
      {
-      "id": 14704,
-      "name": "B. Franjic",
-      "type": "Missing Fixture",
-      "reason": "Shoulder Injury"
-     },
-     {
       "id": 774,
       "name": "Juan Jesus",
       "type": "Missing Fixture",
@@ -4796,8 +4790,8 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 1.7,
-     "defence_hit_pct": 8.0,
+     "goals_lost_pct": 2.3,
+     "defence_hit_pct": 10.0,
      "key_out": [
       "G. Mancini",
       "Hermoso",
@@ -4805,20 +4799,21 @@
      ]
     },
     "away": {
-     "goals_lost_pct": 1.2,
-     "defence_hit_pct": 4.0,
+     "goals_lost_pct": 1.8,
+     "defence_hit_pct": 6.0,
      "key_out": [
-      "A. Oyono"
+      "A. Oyono",
+      "I. Monterisi"
      ]
     }
    },
-   "home_pct": 67.8,
-   "draw_pct": 15.3,
+   "home_pct": 68.0,
+   "draw_pct": 15.2,
    "away_pct": 16.9,
-   "xg_home": 3.27,
-   "xg_away": 1.71,
-   "over25": 87.4,
-   "btts": 79.2,
+   "xg_home": 3.32,
+   "xg_away": 1.74,
+   "over25": 88.0,
+   "btts": 79.7,
    "cards5": 41.0,
    "cards": {
     "exp": 4.21,
@@ -5961,16 +5956,16 @@
    "injuries": {
     "home": [
      {
+      "id": 2669,
+      "name": "M. Hermoso",
+      "type": "Missing Fixture",
+      "reason": "Leg Injury"
+     },
+     {
       "id": 30425,
       "name": "G. Mancini",
       "type": "Missing Fixture",
       "reason": "Ankle Injury"
-     },
-     {
-      "id": 2669,
-      "name": "M. Hermoso",
-      "type": "Questionable",
-      "reason": "Leg Injury"
      },
      {
       "id": 6503,
@@ -5991,6 +5986,12 @@
       "name": "A. Oyono",
       "type": "Missing Fixture",
       "reason": "Ankle Injury"
+     },
+     {
+      "id": 180586,
+      "name": "I. Monterisi",
+      "type": "Questionable",
+      "reason": "Back Injury"
      }
     ]
    },
@@ -6163,7 +6164,7 @@
      "key_out": []
     },
     "away": {
-     "goals_lost_pct": 7.8,
+     "goals_lost_pct": 7.4,
      "defence_hit_pct": 4.0,
      "key_out": [
       "A. Rabiot",
@@ -6171,13 +6172,13 @@
      ]
     }
    },
-   "home_pct": 22.1,
-   "draw_pct": 23.9,
-   "away_pct": 54.0,
+   "home_pct": 22.0,
+   "draw_pct": 23.8,
+   "away_pct": 54.2,
    "xg_home": 1.16,
-   "xg_away": 1.91,
-   "over25": 59.3,
-   "btts": 59.4,
+   "xg_away": 1.92,
+   "over25": 59.5,
+   "btts": 59.5,
    "cards5": 30.8,
    "cards": {
     "exp": 3.66,
@@ -7281,12 +7282,6 @@
       "reason": "Hip Injury"
      },
      {
-      "id": 46731,
-      "name": "P. Estupinan",
-      "type": "Missing Fixture",
-      "reason": "Knee Injury"
-     },
-     {
       "id": 56473,
       "name": "M. Gabbia",
       "type": "Missing Fixture",
@@ -7610,11 +7605,9 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 2.5,
-     "defence_hit_pct": 4.0,
-     "key_out": [
-      "Carlos Augusto"
-     ]
+     "goals_lost_pct": 1.1,
+     "defence_hit_pct": 0.0,
+     "key_out": []
     },
     "away": {
      "goals_lost_pct": 9.9,
@@ -7625,13 +7618,13 @@
      ]
     }
    },
-   "home_pct": 79.1,
-   "draw_pct": 12.6,
-   "away_pct": 8.3,
-   "xg_home": 3.26,
-   "xg_away": 1.07,
-   "over25": 80.6,
-   "btts": 63.5,
+   "home_pct": 80.4,
+   "draw_pct": 12.0,
+   "away_pct": 7.6,
+   "xg_home": 3.31,
+   "xg_away": 1.03,
+   "over25": 80.7,
+   "btts": 62.2,
    "cards5": 24.9,
    "cards": {
     "exp": 3.34,
@@ -8505,6 +8498,15 @@
      ],
      "bookings": [
       {
+       "id": 10238,
+       "name": "Carlos Augusto",
+       "p": 19.8,
+       "yc": 4,
+       "rc": 0,
+       "ap": 12,
+       "price": null
+      },
+      {
        "id": 30558,
        "name": "N. Barella",
        "p": 14.1,
@@ -8518,27 +8520,12 @@
          "Bet365": 6.0
         }
        }
-      },
-      {
-       "id": 31009,
-       "name": "A. Bastoni",
-       "p": 12.1,
-       "yc": 2,
-       "rc": 0,
-       "ap": 12,
-       "price": {
-        "odd": 6.0,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 6.0
-        }
-       }
       }
      ],
      "defender": {
-      "id": 5,
-      "name": "M. Akanji",
-      "sot": 2
+      "id": 10238,
+      "name": "Carlos Augusto",
+      "sot": 4
      },
      "cap": [
       {
@@ -8683,12 +8670,6 @@
    },
    "injuries": {
     "home": [
-     {
-      "id": 10238,
-      "name": "C. Augusto",
-      "type": "Missing Fixture",
-      "reason": "Calf Injury"
-     },
      {
       "id": 31010,
       "name": "F. Dimarco",
@@ -10213,12 +10194,6 @@
       "name": "K. Davis",
       "type": "Missing Fixture",
       "reason": "Hamstring Injury"
-     },
-     {
-      "id": 162907,
-      "name": "A. Zanoli",
-      "type": "Missing Fixture",
-      "reason": "Thigh Injury"
      }
     ],
     "away": [
@@ -13752,7 +13727,7 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 5.3,
+     "goals_lost_pct": 2.6,
      "defence_hit_pct": 0.0,
      "key_out": []
     },
@@ -13762,13 +13737,13 @@
      "key_out": []
     }
    },
-   "home_pct": 27.6,
-   "draw_pct": 29.6,
-   "away_pct": 42.7,
-   "xg_home": 1.02,
+   "home_pct": 28.5,
+   "draw_pct": 29.5,
+   "away_pct": 42.0,
+   "xg_home": 1.05,
    "xg_away": 1.33,
-   "over25": 41.8,
-   "btts": 48.1,
+   "over25": 42.5,
+   "btts": 48.9,
    "cards5": 37.6,
    "cards": {
     "exp": 4.03,
@@ -14899,12 +14874,6 @@
       "name": "E. Holm",
       "type": "Missing Fixture",
       "reason": "Thigh Injury"
-     },
-     {
-      "id": 30488,
-      "name": "R. Orsolini",
-      "type": "Missing Fixture",
-      "reason": "Chest Injury"
      }
     ],
     "away": [

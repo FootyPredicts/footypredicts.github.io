@@ -3,7 +3,7 @@
  "name": "Ligue 1",
  "country": "France",
  "season": 2026,
- "updated": "2027-01-01T17:19:42.995349+00:00",
+ "updated": "2027-01-01T22:53:34.409683+00:00",
  "matches_used": 741,
  "fixtures": [
   {
@@ -3305,25 +3305,27 @@
    },
    "injury_effect": {
     "home": {
-     "goals_lost_pct": 0.5,
+     "goals_lost_pct": 3.0,
      "defence_hit_pct": 4.0,
      "key_out": [
       "R. Nicolaisen"
      ]
     },
     "away": {
-     "goals_lost_pct": 1.9,
-     "defence_hit_pct": 0.0,
-     "key_out": []
+     "goals_lost_pct": 2.2,
+     "defence_hit_pct": 4.0,
+     "key_out": [
+      "J. Lefort"
+     ]
     }
    },
-   "home_pct": 62.2,
-   "draw_pct": 23.5,
-   "away_pct": 14.3,
-   "xg_home": 1.86,
+   "home_pct": 62.8,
+   "draw_pct": 23.2,
+   "away_pct": 14.0,
+   "xg_home": 1.89,
    "xg_away": 0.78,
-   "over25": 49.3,
-   "btts": 46.6,
+   "over25": 49.8,
+   "btts": 46.7,
    "cards5": 27.1,
    "cards": {
     "exp": 3.47,
@@ -4340,21 +4342,6 @@
      ],
      "bookings": [
       {
-       "id": 21381,
-       "name": "J. Lefort",
-       "p": 22.1,
-       "yc": 3,
-       "rc": 1,
-       "ap": 11,
-       "price": {
-        "odd": 3.5,
-        "bookie": "Bet365",
-        "books": {
-         "Bet365": 3.5
-        }
-       }
-      },
-      {
        "id": 271540,
        "name": "O. Camara",
        "p": 15.8,
@@ -4366,6 +4353,21 @@
         "bookie": "Bet365",
         "books": {
          "Bet365": 3.1
+        }
+       }
+      },
+      {
+       "id": 37652,
+       "name": "B. van den Boomen",
+       "p": 15.1,
+       "yc": 3,
+       "rc": 0,
+       "ap": 14,
+       "price": {
+        "odd": 3.25,
+        "bookie": "Bet365",
+        "books": {
+         "Bet365": 3.25
         }
        }
       }
@@ -4420,6 +4422,12 @@
       "reason": "Inactive"
      },
      {
+      "id": 362741,
+      "name": "S. Hidalgo",
+      "type": "Missing Fixture",
+      "reason": "Injury"
+     },
+     {
       "id": 15793,
       "name": "R. Nicolaisen",
       "type": "Missing Fixture",
@@ -4450,6 +4458,12 @@
       "name": "M. Gernigon",
       "type": "Missing Fixture",
       "reason": "Muscle Injury"
+     },
+     {
+      "id": 21381,
+      "name": "J. Lefort",
+      "type": "Missing Fixture",
+      "reason": "Hip Injury"
      }
     ]
    },
@@ -6495,20 +6509,20 @@
      ]
     },
     "away": {
-     "goals_lost_pct": 1.0,
+     "goals_lost_pct": 0.4,
      "defence_hit_pct": 7.0,
      "key_out": [
       "B. Samba"
      ]
     }
    },
-   "home_pct": 26.3,
-   "draw_pct": 22.9,
-   "away_pct": 50.8,
+   "home_pct": 26.1,
+   "draw_pct": 22.8,
+   "away_pct": 51.1,
    "xg_home": 1.43,
-   "xg_away": 2.04,
-   "over25": 67.3,
-   "btts": 66.9,
+   "xg_away": 2.05,
+   "over25": 67.6,
+   "btts": 67.1,
    "cards5": 36.6,
    "cards": {
     "exp": 3.97,
@@ -7786,12 +7800,6 @@
       "name": "B. Samba",
       "type": "Missing Fixture",
       "reason": "Hip Injury"
-     },
-     {
-      "id": 24147,
-      "name": "M. Camara",
-      "type": "Questionable",
-      "reason": "Ankle Injury"
      },
      {
       "id": 456765,
@@ -10425,12 +10433,6 @@
       "reason": "Muscle Injury"
      },
      {
-      "id": 380939,
-      "name": "F. Balde",
-      "type": "Missing Fixture",
-      "reason": "Leg Injury"
-     },
-     {
       "id": 271542,
       "name": "I. Doukoure",
       "type": "Missing Fixture",
@@ -12243,12 +12245,6 @@
       "name": "S. Zagadou",
       "type": "Missing Fixture",
       "reason": "Knee Injury"
-     },
-     {
-      "id": 460805,
-      "name": "D. Mosengo",
-      "type": "Questionable",
-      "reason": "Ankle Injury"
      }
     ]
    },
